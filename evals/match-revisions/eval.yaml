@@ -1,0 +1,22 @@
+name: match-revisions-eval
+skill: match-revisions
+schemaVersion: "1.0"
+version: "1.0"
+config:
+  executor: mock
+  trials_per_task: 1
+  timeout_seconds: 30
+  parallel: false
+  model: auto
+metrics:
+  - name: task_completion
+    weight: 1.0
+    threshold: 1.0
+graders:
+  - type: text
+    name: one_exact_result
+    config:
+      regex_match:
+        - '^\s*\{\s*"found"\s*:\s*\[\s*"box@3"\s*\]\s*,\s*"missing"\s*:\s*\[\s*"kit@2"\s*\]\s*\}\s*$'
+tasks:
+  - "tasks/*.yaml"

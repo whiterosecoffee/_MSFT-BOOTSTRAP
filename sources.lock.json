@@ -1,0 +1,596 @@
+{
+  "format": 1,
+  "observed": "2026-12-28",
+  "repositories": {
+    "MicrosoftDocs/mcp": {
+      "group": "Learn",
+      "purpose": "Generate a skill from official documentation and retrieve fresh code examples.",
+      "track": "core",
+      "ref": "main",
+      "revision": "866ce7dc865ce2097309b0e400c8b83502674d5f",
+      "tree": "851ed5205c78e36558551b2e8a8aaaaf7b02ff76",
+      "license_hint": "CC-BY-4.0",
+      "entrypoints": [
+        "skills/microsoft-skill-creator/SKILL.md",
+        "skills/microsoft-skill-creator/references/skill-templates.md",
+        "cli/README.md",
+        "skills/microsoft-docs/SKILL.md",
+        "skills/microsoft-code-reference/SKILL.md"
+      ]
+    },
+    "MicrosoftDocs/Agent-Skills": {
+      "group": "Learn",
+      "purpose": "Explore Azure service skills generated from Microsoft Learn.",
+      "track": "core",
+      "ref": "main",
+      "revision": "245898aba94172cac5b2853283b207299ad8dd01",
+      "tree": "d42c653232f481dcc0caca5235851e30bdc8ce9a",
+      "license_hint": "CC-BY-4.0",
+      "entrypoints": [
+        "README.md",
+        "skills/microsoft-foundry/SKILL.md",
+        "skills/microsoft-foundry-local/SKILL.md"
+      ]
+    },
+    "microsoft/skills": {
+      "group": "Authoring",
+      "purpose": "Create, validate and evaluate SDK-specific coding skills.",
+      "track": "core",
+      "ref": "main",
+      "revision": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+      "tree": "3fdb56daf6c01cd26c92da470e6ec294972c936c",
+      "license_hint": "MIT",
+      "entrypoints": [
+        ".github/skills/skill-creator/SKILL.md",
+        ".github/skills/skill-creator/scripts/init_skill.py",
+        ".github/skills/skill-creator/scripts/quick_validate.py",
+        "tests/README.md",
+        ".github/plugins/microsoft-365-agents-toolkit/skills/m365-agent-evaluator/SKILL.md",
+        ".github/plugins/deep-wiki/README.md",
+        ".github/plugins/azure-sdk-python/skills/agent-framework-azure-ai-py/SKILL.md"
+      ]
+    },
+    "microsoft/agent-framework": {
+      "group": "Execution",
+      "purpose": "Build typed workflows, load file skills and compare progress with final results.",
+      "track": "core",
+      "ref": "main",
+      "revision": "0a4e3ab5584aeb0db0d44340daa52047159e0da7",
+      "tree": "7a4d15ae652c68bbccaa33f6dac55a9e4190f6f3",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "skills/agent-framework-builder-python/SKILL.md",
+        "skills/agent-framework-builder-dotnet/SKILL.md",
+        "python/samples/02-agents/skills/README.md",
+        "python/samples/05-end-to-end/workflow_evaluation/README.md",
+        "python/samples/05-end-to-end/evaluation/foundry_evals/README.md",
+        "dotnet/samples/02-agents/AgentSkills/README.md",
+        "declarative-agents/agent-samples/README.md",
+        "python/samples/01-get-started/05c_first_graph_workflow.py",
+        "python/samples/03-workflows/control-flow/intermediate_vs_terminal_outputs.py",
+        "python/samples/02-agents/context_providers/cross_session_observer.py",
+        "python/samples/03-workflows/declarative/student_teacher/workflow.yaml",
+        "python/packages/declarative/README.md"
+      ]
+    },
+    "microsoft/AgentSchema": {
+      "group": "Contracts",
+      "purpose": "Check the agent manifest and the selected agent type separately.",
+      "track": "core",
+      "ref": "main",
+      "revision": "b7833d1ff6888d655643de2f11355e791133b939",
+      "tree": "a8f8c4772f1e9a50d230cc8a541d46ded1f6d902",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "schemas/v1.0/AgentManifest.yaml",
+        "schemas/v1.0/AgentDefinition.yaml",
+        "schemas/v1.0/PropertySchema.yaml",
+        "schemas/v1.0/PromptAgent.yaml",
+        "examples/analyst/analyst_manifest.yaml"
+      ]
+    },
+    "microsoft/Agent-Framework-Samples": {
+      "group": "Execution",
+      "purpose": "Compare workflow, evaluation and tracing examples.",
+      "track": "core",
+      "ref": "main",
+      "revision": "5b854b7e1c3838f17f41bcf2412ef79d7662db37",
+      "tree": "49c5501aa064cda8c795a62524ecce4b94346f1b",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "08.EvaluationAndTracing/README.md",
+        "02.CreateYourFirstAgent/README.md",
+        "07.Workflow/README.md",
+        "08.EvaluationAndTracing/python/multi_workflow_foundrylocal_devui/main.py"
+      ]
+    },
+    "microsoft/waza": {
+      "group": "Evaluation",
+      "purpose": "Use Waza to define trials, graders, evidence and controlled comparisons.",
+      "track": "core",
+      "ref": "main",
+      "revision": "63ec49e3d05355cee376883b9e8bbb84e6c248a6",
+      "tree": "1fa1e080b6943ede31b31dcc6732894664144f95",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "site/src/content/docs/quick-start.mdx",
+        "examples/code-explainer/eval.yaml",
+        "examples/controlled-comparison/design.json",
+        "schemas/eval.schema.json",
+        "schemas/task.schema.json"
+      ]
+    },
+    "microsoft/hve-core": {
+      "group": "Authoring",
+      "purpose": "Build and review reusable instructions, agents and skills with HVE Core.",
+      "track": "core",
+      "ref": "main",
+      "revision": "9568b52ea42d65d97e4e37cf90b2054b110c4f6c",
+      "tree": "88182caaec8072a87ac1d91445522a6dab600bb7",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "plugins/base/skills/hve-builder/SKILL.md",
+        "plugins/planning/skills/ai-evaluation/SKILL.md",
+        "evals/README.md"
+      ]
+    },
+    "microsoft/agentic-agile-template": {
+      "group": "Authoring",
+      "purpose": "Frame a story with testable acceptance criteria.",
+      "track": "core",
+      "ref": "main",
+      "revision": "15efb47845ee5f39b256b01dae5b39facdfb4c8c",
+      "tree": "483b53600e988b492c32dd73d22840c5f07ce151",
+      "license_hint": "MIT",
+      "entrypoints": [
+        ".github/ISSUE_TEMPLATE/agentic-story.md",
+        "AGENTS.md",
+        "MANIFESTO.md"
+      ]
+    },
+    "OfficeDev/microsoft-365-agents-toolkit": {
+      "group": "Microsoft 365",
+      "purpose": "Scaffold a declarative agent containing a skill.",
+      "track": "optional",
+      "ref": "dev",
+      "revision": "b77d77de19b591dfe0d6662e04883772bc65492d",
+      "tree": "29f9aa5036fe8495a5ba815c53d226a49766d7e5",
+      "license_hint": "NOASSERTION",
+      "entrypoints": [
+        "templates/vsc/common/declarative-agent-with-skill/appPackage/declarativeAgent.json.tpl",
+        "templates/vsc/common/declarative-agent-with-skill/appPackage/skills/hello-atk/SKILL.md",
+        "templates/vsc/common/declarative-agent-with-skill/m365agents.yml.tpl"
+      ]
+    },
+    "microsoft/m365-agent-templates": {
+      "group": "Microsoft 365",
+      "purpose": "Use real template structures with adversarial and multi-turn evaluation sets.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "d981551c891b16e439c1643133e95e1fbb971fdd",
+      "tree": "56afbb3b2d3cdceab6d01ebbf54309d89984e6b3",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "Request Tracker/README.md",
+        "Request Tracker/Eval Sets/06-negative-cases.csv",
+        "Request Tracker/Eval Sets/07-multi-turn-conversations.csv"
+      ]
+    },
+    "microsoft/azure-skills": {
+      "group": "Authoring",
+      "purpose": "Use Azure-specific guidance for Foundry agents, datasets and regression review.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "e64f40c83efc03501dd1d264bc6d8a5df3eff10f",
+      "tree": "6b9cb1ab036a9181e71ba002299a40297d6d1264",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "skills/microsoft-foundry/SKILL.md",
+        "skills/microsoft-foundry/foundry-agent/eval-datasets/eval-datasets.md",
+        "skills/microsoft-foundry/foundry-agent/observe/references/continuous-eval.md"
+      ]
+    },
+    "Azure-Samples/azd-ai-starter-basic": {
+      "group": "Execution",
+      "purpose": "Inspect a Foundry starter project before any Azure provisioning.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "5bf59a056c41ff37801dea334ba6a141e2dc5f67",
+      "tree": "083a667f342eebf63541d451d962758eb4fcb097",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "Azure/azure-sdk-for-python": {
+      "group": "Evaluation",
+      "purpose": "Use the Azure AI evaluation SDK and agent samples. Scope is limited to two SDK folders.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "9b1f2b0858d9f9b9f8c6018eeadb2edbf5fc9b8c",
+      "tree": "82cc16e4fe2186fe7f9206449fbae61f40b8c9bc",
+      "subtrees": {
+        "sdk/ai": "8d8bb41bc4f59f43906c2e3f30e493bc60414b6d",
+        "sdk/evaluation": "a63210ce8129c73bd931b80eebe6d44d7f537bb0"
+      },
+      "license_hint": "MIT",
+      "entrypoints": [
+        "sdk/evaluation/azure-ai-evaluation/samples/README.md",
+        "sdk/ai/azure-ai-projects/samples/evaluations/README.md",
+        "sdk/ai/azure-ai-agents/README.md"
+      ]
+    },
+    "Azure-Samples/agent-skills-dotnet-demo": {
+      "group": "Execution",
+      "purpose": "Look up historical .NET skill examples. Use the maintained framework samples for new work.",
+      "track": "historical",
+      "ref": "main",
+      "revision": "6eb76d77b3c2990ddef8724b5571f5467b78ee27",
+      "tree": "ab5235abdccf9a3a6303ea1afc8973c7ef136524",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "skills/meeting-notes/SKILL.md",
+        "skills/data-analyzer/SKILL.md",
+        "azure.yaml"
+      ]
+    },
+    "Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent": {
+      "group": "Execution",
+      "purpose": "Compare two agent providers in a .NET app. Check reuse terms first.",
+      "track": "check-terms",
+      "ref": "main",
+      "revision": "5f31d5fd70256f29c9a4738a7352bc1969922b13",
+      "tree": "74f927872a850b158720aa36d5a1b424be177371",
+      "license_hint": "unknown",
+      "entrypoints": [
+        "Program.cs",
+        "Services/AgentFrameworkProvider.cs",
+        "Services/FoundryAgentProvider.cs"
+      ]
+    },
+    "microsoft/ai-agents-for-beginners": {
+      "group": "Learning",
+      "purpose": "Walk through tool use, retrieval, memory and multi-agent lessons.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "f0de570ad689264df1af32b379bc1c1fce498363",
+      "tree": "59a687e610edb074bfa039b1f4e2199a2d3bbcd3",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        "05-agentic-rag/README.md",
+        "12-context-engineering/README.md",
+        "13-agent-memory/README.md"
+      ]
+    },
+    "github/spec-kit": {
+      "group": "Authoring",
+      "purpose": "Compare spec-driven planning and tasks. Separate GitHub project.",
+      "track": "comparison",
+      "ref": "main",
+      "revision": "571736d35db0f0611f2faf90bc0703f2eb632670",
+      "tree": "ee672ba8f24f5fb295ba61d39609052d8cc542cf",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "templates/spec-template.md",
+        "templates/plan-template.md",
+        "templates/tasks-template.md"
+      ]
+    },
+    "github/awesome-copilot": {
+      "group": "Authoring",
+      "purpose": "Browse community contributions as comparisons only.",
+      "track": "comparison",
+      "ref": "main",
+      "revision": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+      "tree": "b8316cb3e1a1d8d9c2710a2e20165a51f2eea1ad",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        ".schemas/collection.schema.json",
+        ".schemas/tools.schema.json",
+        "agents/atlassian-requirements-to-jira.agent.md"
+      ]
+    },
+    "microsoft/mcp-interactiveUI-samples": {
+      "group": "Tools",
+      "purpose": "Exercise approvals and interactive MCP responses.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "8c2cb6eed8d916dd4d8af355c55133be98da95fd",
+      "tree": "46c63050d2d31ab533568109c643d7148fe8ad17",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "oai-apps-sdk/approvals-box/node/src/mcp-server.ts",
+        "mcp-apps/trey-research/node/appPackage/declarativeAgent.json",
+        "mcp-apps/trey-research/node/appPackage/ai-plugin.json"
+      ]
+    },
+    "microsoft/skills-for-copilot-studio": {
+      "group": "Microsoft 365",
+      "purpose": "Inspect Copilot Studio authoring and card examples.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "9c42d3a612c6e06389b6e5b4eed579aaed1a8b63",
+      "tree": "0419de1702938af5a45ac13dd48afe93f3ca1200",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "skills/add-adaptive-card/card-templates.md",
+        "skills/add-adaptive-card/SKILL.md"
+      ]
+    },
+    "microsoft/mcp-for-beginners": {
+      "group": "Learning",
+      "purpose": "Practice MCP servers, clients and interactive apps.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "40306c75de1246bba17e5876abf37453b1b94637",
+      "tree": "65c9c9c2e72ed634ce2d22b33bf1d1d38c52a115",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        "03-GettingStarted/15-mcp-apps/code/typescript/my-app/server.ts",
+        "03-GettingStarted/15-mcp-apps/code/typescript/my-app/src/mcp-app.ts",
+        "03-GettingStarted/15-mcp-apps/code/typescript/my-app/server.test.mjs"
+      ]
+    },
+    "Azure/opendigitaltwins-dtdl": {
+      "group": "Modeling",
+      "purpose": "Represent twin identity and relationships. DTDL alone cannot execute behavior.",
+      "track": "optional",
+      "ref": "master",
+      "revision": "d19669a438a63be377c3cfc2fcabeac2e16ad55b",
+      "tree": "5b9f7dfeae353f2e4f7e87f98eb12f256b211ab1",
+      "license_hint": "CC-BY-4.0",
+      "entrypoints": [
+        "DTMI/README.md",
+        "DTDL/v3/DTDL.v3.md",
+        "DTDL/v3/metamodel/DTDL.v3.ModelRDF-SHACL.json",
+        "DTDL/v3/spec/Requirement-ClassInterfacePropertiesExtendsSelfReferenceV3.json"
+      ]
+    },
+    "microsoft/graphrag": {
+      "group": "Modeling",
+      "purpose": "Investigate graph-based retrieval and extraction when evidence spans documents.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+      "tree": "cf58f35b8a262d62a8bc7ce3f197eb97a7beab80",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "docs/index/default_dataflow.md",
+        "packages/graphrag/graphrag/config/init_content.py",
+        "packages/graphrag/graphrag/prompts/index/extract_graph.py",
+        "packages/graphrag/graphrag/data_model/schemas.py",
+        "tests/verbs/test_extract_graph.py"
+      ]
+    },
+    "microsoft/AdaptiveCards": {
+      "group": "Tools",
+      "purpose": "Check card payloads against versioned schemas.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "14ec47bea7210323245fff3308d1a83e83a59189",
+      "tree": "e71f89a82a189d103f759e66db5abbc0bb869f1f",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "schemas/1.5.0/adaptive-card.json",
+        "README.md"
+      ]
+    },
+    "microsoft/Agent365-Samples": {
+      "group": "Microsoft 365",
+      "purpose": "Explore how agents integrate with Agent 365.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "a4a00f011503b5b18b2ab7f116c6ec4f37e9c9c3",
+      "tree": "034b6c5c400c077c697a46c7481f6a2394f53b13",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "python/agent-framework/sample-agent/agent.py",
+        "python/claude/sample-agent/agent.py"
+      ]
+    },
+    "microsoft/Agents": {
+      "group": "Microsoft 365",
+      "purpose": "Check configuration against the SDK schema.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "5457edb9e25900b261b402e0a6858a58caa52bea",
+      "tree": "df59236820ed0b57a430f167c2fd6eb26781ab26",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "schema/agents-configuration.schema.json",
+        "schema/examples/minimal.json",
+        "schema/README.md"
+      ]
+    },
+    "Azure-Samples/digital-twins-samples": {
+      "group": "Modeling",
+      "purpose": "Inspect concrete Azure Digital Twins instances and relationships.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "b5558b7b320388b3a21018c1f15ac4cc16275523",
+      "tree": "dad3ef3e18e59c29ca956b158b471db5acd94518",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "AdtSampleApp/SampleClientApp/Models/Room.json",
+        "AdtSampleApp/SampleClientApp/Models/Floor.json"
+      ]
+    },
+    "microsoft/Agents-for-js": {
+      "group": "Microsoft 365",
+      "purpose": "Compare the JavaScript agent SDK and card actions.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "f538d9672845eed1d34571d05264a593d78c7e89",
+      "tree": "851fc54cf1c877cfb49d16747c9665f881916285",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "samples/teams/cardActions.ts",
+        "README.md"
+      ]
+    },
+    "Azure/opendigitaltwins-building": {
+      "group": "Modeling",
+      "purpose": "Compare an older building ontology only.",
+      "track": "historical",
+      "ref": "master",
+      "revision": "9b6f5d8371f9428a2f79e68d717cdd490c0cbe24",
+      "tree": "2f0873f92c408f1bb61b0d531f1d5a3c445643d7",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "Ontology/Capability/Sensor/Sensor.json",
+        "Ontology/Capability/Capability.json",
+        "Ontology/Information/PropertySet/CapabilityPropertySet.json"
+      ]
+    },
+    "Azure-Samples/remote-mcp-functions-javascript": {
+      "group": "Tools",
+      "purpose": "Inspect a remote MCP service and companion UI.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "553d2096dc7413a44d331db636fa786e73fab7b8",
+      "tree": "4f8e050f4822c96741c7de27b5882cab15c81fc4",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "src/functions/weatherMcpApp.js",
+        "src/app/src/weather-app.ts",
+        "azure.yaml"
+      ]
+    },
+    "microsoft/wiqd": {
+      "group": "Microsoft 365",
+      "purpose": "Inspect Work IQ developer extensions and skill schema.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "8e35c573e629dd8f95027ce23f61ea9b1325fe51",
+      "tree": "2b7c23236df7e059d7cd535aab65ff0fb68ff76c",
+      "license_hint": "NOASSERTION",
+      "entrypoints": [
+        "schemas/wiqd-extension.schema.json",
+        "plugins/wiqd/skills/wiqd/SKILL.md"
+      ]
+    },
+    "microsoft/fabric-samples": {
+      "group": "Modeling",
+      "purpose": "Review Fabric ontology examples for linked entities.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "0fa6e469fb2192a1d5b78e641efccc2070361a7c",
+      "tree": "af629fc4af4db694e57e17bf6354433d8f412491",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "docs-samples/iq/ontology/new-experience/dimproducts.csv",
+        "docs-samples/iq/ontology/new-experience/factshipments.csv"
+      ]
+    },
+    "Azure-Samples/azure-ai-content-understanding-python": {
+      "group": "Modeling",
+      "purpose": "Examine field extraction and confidence in Python.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "19f1a9d68ef5de66abef056564f32e4bc49f4067",
+      "tree": "536a7e6aa56fb723eb4967796c86d98e3ad553b5",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "analyzer_templates/invoice_field_source.json",
+        "analyzer_templates/call_recording_analytics_text.json",
+        "analyzer_templates/call_recording_analytics.json"
+      ]
+    },
+    "Azure-Samples/azure-ai-content-understanding-dotnet": {
+      "group": "Modeling",
+      "purpose": "Compare field extraction examples and integration tests in .NET.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "e3ee850666667b47d630404b4a50200e5bf7201b",
+      "tree": "2ab2bbd5b0ca16dcc31281d31ccef2bd57b62beb",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "FieldExtraction/Services/FieldExtractionService.cs",
+        "FieldExtraction/README.md",
+        "AzureAiContentUnderstanding.Tests/FieldExtractionIntegrationTest.cs"
+      ]
+    },
+    "microsoft/foundry-dev-tools": {
+      "group": "Tools",
+      "purpose": "Evaluate Foundry developer tooling for VS Code.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "46d109d8264b97108b62ae8610eb0c37cfebed7f",
+      "tree": "c46a836f0f75125974aa047cc1a89c002fd51dfb",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md"
+      ]
+    },
+    "microsoft/mcp": {
+      "group": "Tools",
+      "purpose": "Look up Microsoft MCP servers, tool integration examples and tests.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "091634fb2aee8f56f60d11c5213fd67e0fafa019",
+      "tree": "dd43e61445a55ef34b26f06ca4fdf148a469dbd9",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        "docs/testing-with-vally.md"
+      ]
+    },
+    "microsoft/cat-agent-skills": {
+      "group": "Microsoft 365",
+      "purpose": "Compare Copilot Studio skill submissions and evaluation design.",
+      "track": "comparison",
+      "ref": "main",
+      "revision": "00aec0a5a4a69417b52e60a35785104a87dde729",
+      "tree": "f0e00a1b31fdec060cff3e81c03656c5de350e67",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "submissions/_template/SKILL.md",
+        "submissions/agent-evaluation-designer/SKILL.md"
+      ]
+    },
+    "Azure-Samples/AI-Gateway": {
+      "group": "Tools",
+      "purpose": "Study API Management patterns for tool and model routing.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "caa5f145a8fa60714e3063663601b26f86a288f2",
+      "tree": "9921a4915b6ac098fbd0fb9512313f03b6d6638d",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        ".github/skills/mcp-builder/SKILL.md"
+      ]
+    },
+    "Azure-Samples/azureai-samples": {
+      "group": "Evaluation",
+      "purpose": "Review community-led Azure AI samples, simulators and graders.",
+      "track": "comparison",
+      "ref": "main",
+      "revision": "52c51ba6f9458745322f5ab2f1b19c1281393fe8",
+      "tree": "896d429c3dfe2d3d2caf24a2eab600ee177367f3",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "scenarios/evaluate/README.md",
+        "scenarios/evaluate/Simulators/README.md"
+      ]
+    },
+    "microsoft/Agent365-devTools": {
+      "group": "Microsoft 365",
+      "purpose": "Explore the CLI setup and workflow guidance.",
+      "track": "optional",
+      "ref": "main",
+      "revision": "acaa86431a138a0ea556749dc4fa0899915b052c",
+      "tree": "4dbf4bd2f870c48021029aa6949daa21522f7339",
+      "license_hint": "MIT",
+      "entrypoints": [
+        "README.md",
+        "docs/agent365-guided-setup/README.md",
+        "docs/ai-workflows/README.md"
+      ]
+    }
+  }
+}

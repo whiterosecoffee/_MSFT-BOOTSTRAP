@@ -1,0 +1,70 @@
+{
+  "id": "msft-bootstrap",
+  "version": "0.2.0",
+  "purpose": "Reproduce upstream behavior, then test one portable capability with frozen inputs and explicit failure cases.",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "parent": null,
+  "objectives": {
+    "strategic": "Assess portability before adoption",
+    "immediate": "Separate discovery, validation and behavior"
+  },
+  "status": "Local deterministic compatibility checks passed for the selected path. Consumer differences remain. No live model or deployment.",
+  "children": {
+    "catalog": {
+      "input": "GitHub project and revision",
+      "output": "Searchable public source locations and observed drift",
+      "implementation": [
+        "inventory.py",
+        "sources.py",
+        "stage.py"
+      ],
+      "index": "CATALOG.md",
+      "imports": ".gitmodules",
+      "microsoft": "upstream/",
+      "comparisons": "comparisons/github/",
+      "verify": "python3 -B inventory.py --verify"
+    },
+    "baseline": {
+      "input": "Pinned files and matching SDK",
+      "output": "Independent observations for each upstream check",
+      "location": "reference/",
+      "expected_files": 315,
+      "verify": "python3 -B sources.py verify"
+    },
+    "match-revisions": {
+      "input": "Requested and available versioned keys",
+      "output": "Matched and missing keys in request order",
+      "asset": "skills/match-revisions/SKILL.md"
+    },
+    "workflow": {
+      "input": "Reviewed example and expected outcome",
+      "output": "One attributed result, comparisons and elapsed time",
+      "implementation": "graph.py"
+    },
+    "evaluation": {
+      "input": "Skill and test prompts",
+      "output": "Schema-checked Waza scenario and future observed model scores",
+      "asset": "evals/match-revisions/eval.yaml"
+    }
+  },
+  "guidance": "AGENTS.md",
+  "design": "feature-design.md",
+  "review": "review.md",
+  "next": [
+    "Review drift as a separate candidate.",
+    "Use withheld cases to compare actual skill selection and task quality against an unassisted baseline when a model trial is authorized."
+  ],
+  "evidence": {
+    "catalog": "sources.lock.json",
+    "asset_digests": "baseline.lock.json",
+    "controls": "verify.py",
+    "full_skill_scan": "scan_learn.py",
+    "replay": "review.md",
+    "snapshot_date": "2026-12-28"
+  },
+  "dependencies": [
+    "requirements-1.26.txt",
+    "requirements-1.29.txt"
+  ]
+}

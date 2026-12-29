@@ -1,0 +1,10 @@
+id: stale-offer
+name: Refuse a substitute revision
+inputs:
+  prompt: >-
+    Within one scope, compare requests ["kit@2","box@3"] with offers
+    ["box@3","kit@1"]. Return only JSON with found first and missing second.
+expected:
+  output_contains:
+    - '"kit@2"'
+    - '"box@3"'

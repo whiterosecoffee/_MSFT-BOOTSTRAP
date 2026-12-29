@@ -1,0 +1,2 @@
+-r dependencies.txt
+agent-framework-core==1.26.0

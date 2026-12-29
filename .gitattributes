@@ -1,0 +1,4 @@
+*.py text eol=lf
+*.md text eol=lf
+corpus/** binary linguist-generated
+reference/** -text linguist-vendored
