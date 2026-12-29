@@ -1,0 +1,25 @@
+{
+  "id": "microsoft-reference",
+  "parent": "../state.json",
+  "version": "1.0.0",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "purpose": "Keep additional upstream references separate from the Learn applications.",
+  "objectives": {
+    "primary": "Preserve previous sources",
+    "next": "Review revision changes in isolation"
+  },
+  "status": "41 source pins, 90,325 paths and 315 bundled files preserved.",
+  "index": "CATALOG.md",
+  "input": "Upstream repository and exact revision",
+  "output": "Searchable code locations and verified files",
+  "evidence": {
+    "pins": "sources.lock.json",
+    "files": "baseline.lock.json",
+    "original_tree": "6680c197755eb21c0a493e16f435e9fbaf26d40b"
+  },
+  "review": "review.md",
+  "next": [
+    "Review source drift separately from the application set."
+  ]
+}

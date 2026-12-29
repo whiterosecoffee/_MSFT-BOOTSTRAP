@@ -1,0 +1,23 @@
+{
+  "id": "compatibility-testing",
+  "parent": "../state.json",
+  "version": "1.0.0",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "purpose": "Measure independent implementations against clean controls.",
+  "objectives": {
+    "primary": "Observe behavior and detect regressions",
+    "next": "Exercise new cases without altering upstream samples"
+  },
+  "status": "Client and skill checks reproduced locally.",
+  "children": {
+    "twin-01": "twin-01/state.json",
+    "skills-lab": "skills-lab/state.json"
+  },
+  "input": "Frozen source and synthetic cases",
+  "output": "Checks with observed differences and scope",
+  "review": "../review.md",
+  "next": [
+    "Review the limits of each result before extending it."
+  ]
+}

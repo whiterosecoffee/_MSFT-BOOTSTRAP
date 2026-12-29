@@ -1,19 +1,15 @@
-# Maintenance and review
+# Review a change
 
-## What each check means
+1. Check the scope and its local index. A Learn listing, an implementation and a successful test are separate facts. Preserve original listing names and record redirects, archived sources and license gaps.
+2. Run the three read-only commands below in a Git checkout. Inspect any tree, revision, file-set or byte mismatch before continuing. A source archive can verify included files and inventories, but lacks the parent Git index.
+3. For application changes, copy the verified source to a temporary workspace, reproduce the unmodified control, then run the candidate with the same inputs. Include a failure case and a deliberately changed behavior. Compare requests and rendered results separately.
+4. Check for external effects and skipped cases. Report the tested surface and scope of any performance measurement. Archive status, current support, live model quality and portability require their own evidence.
+5. Review a candidate update in isolation. Update the affected pin, inventory, changes in provenance and results together. Preserve previous snapshots through Git history.
 
-- `inventory.py --verify` reconstructs Git trees from the path, object ID and mode in each compressed JSONL partition. A raw entry stores these three values in that order. It also checks catalog entry points, submodule URLs and, in a Git checkout, the recorded Git links against the pinned revisions. This verifies inventory identity independently of downloading every blob.
-- `sources.py verify` checks the exact file set and SHA-256 digests. `fetch` fills missing files and refuses to replace unexpected bytes. The original license and notice files are part of this check.
-- `verify.py` compares SDK samples, skill loading, authoring checks, two layers of manifest validation and Waza schema shape. It also measures a direct operation and the typed workflow. It fails on errors in the selected path. Use `--strict` to fail on any listed difference too. Inspect the observations even on success. The Waza example is a schema-checked mock configuration. Its grader was checked locally with matching and nonmatching output. No Waza CLI or model run is claimed.
-- `scan_learn.py` reads each package separately with the SDK. It records the original validator verdict, then tests the validator against a disposable copy that omits the compatibility line only. That diagnostic copy must never be used as a skill or promoted. A load checks discovery and readable instructions. It does not test remote links, authentication or tool behavior.
-- Inspect release-specific latency as a local observation. One warm-up precedes the recorded trials at each size, order alternates, and graph construction is outside the timer. A single run on one machine does not rank SDK releases.
+```sh
+python3 -B bootstrap/catalog.py
+python3 -B reference/inventory.py --verify
+python3 -B reference/sources.py verify
+```
 
-## Updating one source
-
-1. Use `python3 sources.py drift` on a networked Git client. It compares the recorded default branches to GitHub without updating files. Exit 0 means unchanged, 1 means differences and 2 means at least one lookup failed. The connected GitHub API is another way to resolve the exact default branch and commit. Check releases separately from HEAD.
-2. To inspect an existing pin, run `python3 sources.py checkout MicrosoftDocs/mcp ../upstream-cache`. It fetches a detached single revision outside the project. Each repository stays independent. A large repository can require substantial disk space.
-3. To stage a new pin, verify its full SHA against the official repository and obtain a separate checkout containing it. Run `python3 stage.py MicrosoftDocs/mcp ../candidate-checkout FULL_COMMIT_SHA ../review-output` with a fresh output directory. It uses Git objects, ignores working-tree edits, writes the path delta, a replacement partition and a proposed source entry. For materialized sources it recomputes selected asset hashes. Missing files block the proposed asset list. Inspect new relevant files, licensing, renamed paths, branch changes and release notes manually. The Learn skills subtree includes new files automatically.
-4. Review each added, moved or changed file before use. Keep the current locks and frozen copy intact. In an isolated candidate, replace only the selected repository keys and update the corresponding Git link, partition, catalog paths, date and reviewed entry points. For included files, fetch into a fresh directory with `sources.py fetch --to .local/candidate`, verify the bytes and apply the reviewed file changes to `reference/`. Recheck sample bytes against each claimed SDK release. Update the release pins, dependencies and tests if needed.
-5. Reproduce the unmodified control, rerun affected tests and check the composite output. Compare contrary cases and the plain implementation. Record regressions, unresolved differences and the person responsible for any acceptance. Promote reviewed changes together. Revert by selecting the previous lock, partition and snapshot.
-
-No scheduler, connection, deployment or spending permission is installed. The local candidate builder expects trusted repository attribution from the caller.
+[Learn updates](bootstrap/README.md) · [Source maintenance](reference/review.md) · [Client comparison](compatibility/twin-01/README.md) · [Skill evaluation](compatibility/skills-lab/review.md)

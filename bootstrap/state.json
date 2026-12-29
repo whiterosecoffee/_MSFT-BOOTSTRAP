@@ -1,0 +1,26 @@
+{
+  "id": "bootstrap",
+  "version": "1.0.0",
+  "parent": "../state.json",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "purpose": "Preserve the Microsoft Learn AI application set at reviewed revisions.",
+  "objectives": {
+    "primary": "Recover clean originals",
+    "next": "Review upstream drift before adopting updates"
+  },
+  "status": "16 trees verified, including 13 application templates. A12 is the tested control.",
+  "index": "index.json",
+  "children": {
+    "templates": "templates/",
+    "blocks": "blocks/",
+    "originals": "originals/"
+  },
+  "input": "Learn listings and upstream revisions",
+  "output": "Git links, file inventories and selected unchanged source files",
+  "evidence": "catalog.py",
+  "review": "../review.md",
+  "next": [
+    "Inspect changed Learn listings and GitHub archive states separately from commit drift."
+  ]
+}

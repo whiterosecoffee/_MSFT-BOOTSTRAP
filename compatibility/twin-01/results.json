@@ -1,0 +1,352 @@
+{
+  "control": {
+    "application": "A12",
+    "source": "azure-openai-chat-frontend",
+    "revision": "617e50fd4928402c7d803311dc0545ec70b7ef0b",
+    "tree": "51cddc8fa8c4f0c96a3460b3f37bb17a71ec7e4a"
+  },
+  "environment": {
+    "chromium": "138.0.7204.0",
+    "playwright": "1.62.0",
+    "python": "3.12.16",
+    "node": "v24.24.0"
+  },
+  "scope": "Local browser with synthetic NDJSON and two upstream recorded responses. No Azure or live inference.",
+  "checks": [
+    "POST method, path, content type and full parsed JSON body",
+    "ordered visible roles, text, error messages, suggestion count, draft and reset availability",
+    "input disabled during request and enabled after completion",
+    "no browser exceptions or external requests"
+  ],
+  "matched": 27,
+  "total": 27,
+  "sequential_load_turns": 12,
+  "observations": [
+    {
+      "step": "initial",
+      "equal": true,
+      "entries": 0,
+      "suggestions": 3,
+      "messages_sent": 0
+    },
+    {
+      "step": "suggestion",
+      "equal": true,
+      "entries": 0,
+      "suggestions": 3,
+      "messages_sent": 0
+    },
+    {
+      "step": "refund",
+      "equal": true,
+      "entries": 2,
+      "suggestions": 0,
+      "messages_sent": 1
+    },
+    {
+      "step": "follow-up",
+      "equal": true,
+      "entries": 4,
+      "suggestions": 0,
+      "messages_sent": 3
+    },
+    {
+      "step": "reset",
+      "equal": true,
+      "entries": 0,
+      "suggestions": 3,
+      "messages_sent": 0
+    },
+    {
+      "step": "after-reset",
+      "equal": true,
+      "entries": 2,
+      "suggestions": 0,
+      "messages_sent": 1
+    },
+    {
+      "step": "filtered",
+      "equal": true,
+      "entries": 4,
+      "suggestions": 0,
+      "messages_sent": 3
+    },
+    {
+      "step": "unavailable",
+      "equal": true,
+      "entries": 6,
+      "suggestions": 0,
+      "messages_sent": 5
+    },
+    {
+      "step": "recovery",
+      "equal": true,
+      "entries": 8,
+      "suggestions": 0,
+      "messages_sent": 7
+    },
+    {
+      "step": "clear",
+      "equal": true,
+      "entries": 0,
+      "suggestions": 3,
+      "messages_sent": 0
+    },
+    {
+      "step": "empty",
+      "equal": true,
+      "entries": 0,
+      "suggestions": 0,
+      "messages_sent": 0
+    },
+    {
+      "step": "restart",
+      "equal": true,
+      "entries": 0,
+      "suggestions": 3,
+      "messages_sent": 0
+    },
+    {
+      "step": "repeat-1",
+      "equal": true,
+      "entries": 2,
+      "suggestions": 0,
+      "messages_sent": 1
+    },
+    {
+      "step": "repeat-2",
+      "equal": true,
+      "entries": 4,
+      "suggestions": 0,
+      "messages_sent": 3
+    },
+    {
+      "step": "repeat-3",
+      "equal": true,
+      "entries": 6,
+      "suggestions": 0,
+      "messages_sent": 5
+    },
+    {
+      "step": "repeat-4",
+      "equal": true,
+      "entries": 8,
+      "suggestions": 0,
+      "messages_sent": 7
+    },
+    {
+      "step": "repeat-5",
+      "equal": true,
+      "entries": 10,
+      "suggestions": 0,
+      "messages_sent": 9
+    },
+    {
+      "step": "repeat-6",
+      "equal": true,
+      "entries": 12,
+      "suggestions": 0,
+      "messages_sent": 11
+    },
+    {
+      "step": "repeat-7",
+      "equal": true,
+      "entries": 14,
+      "suggestions": 0,
+      "messages_sent": 13
+    },
+    {
+      "step": "repeat-8",
+      "equal": true,
+      "entries": 16,
+      "suggestions": 0,
+      "messages_sent": 15
+    },
+    {
+      "step": "repeat-9",
+      "equal": true,
+      "entries": 18,
+      "suggestions": 0,
+      "messages_sent": 17
+    },
+    {
+      "step": "repeat-10",
+      "equal": true,
+      "entries": 20,
+      "suggestions": 0,
+      "messages_sent": 19
+    },
+    {
+      "step": "repeat-11",
+      "equal": true,
+      "entries": 22,
+      "suggestions": 0,
+      "messages_sent": 21
+    },
+    {
+      "step": "repeat-12",
+      "equal": true,
+      "entries": 24,
+      "suggestions": 0,
+      "messages_sent": 23
+    }
+  ],
+  "recorded_checks": [
+    {
+      "case": "partial",
+      "equal": true,
+      "steps": 0,
+      "citations": [],
+      "follow_up_choices": 0,
+      "messages_sent": 1
+    },
+    {
+      "case": "rental",
+      "equal": true,
+      "steps": 5,
+      "citations": [
+        "1. support.md"
+      ],
+      "follow_up_choices": 3,
+      "messages_sent": 1
+    },
+    {
+      "case": "follow-up",
+      "equal": true,
+      "steps": 5,
+      "citations": [
+        "1. support.md"
+      ],
+      "follow_up_choices": 3,
+      "messages_sent": 3
+    }
+  ],
+  "recorded_frames": {
+    "/partial": 8,
+    "How to search and book rentals?": 208
+  },
+  "wire_example": {
+    "original": {
+      "method": "POST",
+      "path": "/fixture/chat",
+      "content_type": "application/json",
+      "body": {
+        "messages": [
+          {
+            "content": "What is the refund policy?\n\n",
+            "role": "user"
+          },
+          {
+            "content": "Returns are accepted.\n\n",
+            "role": "assistant"
+          },
+          {
+            "content": "Is there a deadline?",
+            "role": "user"
+          }
+        ],
+        "context": {
+          "retrieval_mode": "hybrid",
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true,
+          "top": 3,
+          "exclude_category": "",
+          "prompt_template": "",
+          "prompt_template_prefix": "",
+          "prompt_template_suffix": "",
+          "approach": "rrr"
+        },
+        "stream": true
+      }
+    },
+    "twin": {
+      "method": "POST",
+      "path": "/fixture/chat",
+      "content_type": "application/json",
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "What is the refund policy?\n\n"
+          },
+          {
+            "role": "assistant",
+            "content": "Returns are accepted.\n\n"
+          },
+          {
+            "role": "user",
+            "content": "Is there a deadline?"
+          }
+        ],
+        "context": {
+          "retrieval_mode": "hybrid",
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true,
+          "top": 3,
+          "exclude_category": "",
+          "prompt_template": "",
+          "prompt_template_prefix": "",
+          "prompt_template_suffix": "",
+          "approach": "rrr"
+        },
+        "stream": true
+      }
+    }
+  },
+  "negative_control": {
+    "change": "Remove prior message separators in a temporary twin",
+    "detected": [
+      "follow-up"
+    ],
+    "same_rendered_view": true,
+    "altered_request": {
+      "method": "POST",
+      "path": "/fixture/chat",
+      "content_type": "application/json",
+      "body": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "What is the refund policy?"
+          },
+          {
+            "role": "assistant",
+            "content": "Returns are accepted."
+          },
+          {
+            "role": "user",
+            "content": "Is there a deadline?"
+          }
+        ],
+        "context": {
+          "retrieval_mode": "hybrid",
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true,
+          "top": 3,
+          "exclude_category": "",
+          "prompt_template": "",
+          "prompt_template_prefix": "",
+          "prompt_template_suffix": "",
+          "approach": "rrr"
+        },
+        "stream": true
+      }
+    }
+  },
+  "timings": {
+    "metric": "Local click to ready, including browser automation. One run, no speed ranking.",
+    "original": {
+      "median_ms": 236.1,
+      "max_ms": 330.5,
+      "turns": 18
+    },
+    "twin": {
+      "median_ms": 67.6,
+      "max_ms": 121.7,
+      "turns": 18
+    }
+  }
+}

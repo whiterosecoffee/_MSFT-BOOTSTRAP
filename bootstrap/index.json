@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "observed": "2026-12-28",
+  "learn": "https://learn.microsoft.com/en-us/azure/developer/ai/intelligent-app-templates",
+  "applications": [
+    {
+      "id": "A01",
+      "language": ".NET",
+      "name": "Search and chat over documents",
+      "source": "azure-search-openai-demo-csharp",
+      "learn_repo": "Azure-Samples/azure-search-openai-demo-csharp",
+      "entrypoints": [
+        "app/backend/Program.cs",
+        "app/backend/Services/ReadRetrieveReadChatService.cs"
+      ]
+    },
+    {
+      "id": "A02",
+      "language": ".NET",
+      "name": "Contoso retail assistant",
+      "source": "contoso-chat-csharp-prompty",
+      "learn_repo": "Azure-Samples/contoso-chat-csharp-prompty",
+      "entrypoints": [
+        "src/ContosoChatAPI/ContosoChatAPI/Program.cs",
+        "src/ContosoChatAPI/ContosoChatAPI/Services/ChatService.cs"
+      ]
+    },
+    {
+      "id": "A03",
+      "language": ".NET",
+      "name": "Transcribe and summarize incident reports",
+      "source": "summarization-openai-csharp-prompty",
+      "learn_repo": "Azure-Samples/summarization-openai-csharp-prompty",
+      "entrypoints": [
+        "src/SummarizationAPI/SummarizationAPI/Program.cs",
+        "src/SummarizationAPI/SummarizationAPI/Services/SummarizationService.cs"
+      ]
+    },
+    {
+      "id": "A04",
+      "language": "Python",
+      "name": "Search and chat over documents",
+      "source": "azure-search-openai-demo",
+      "learn_repo": "Azure-Samples/azure-search-openai-demo",
+      "entrypoints": [
+        "app/backend/app.py",
+        "app/backend/approaches/chatreadretrieveread.py"
+      ]
+    },
+    {
+      "id": "A05",
+      "language": "Python",
+      "name": "Contoso creative writer",
+      "source": "contoso-creative-writer",
+      "learn_repo": "Azure-Samples/agent-openai-python-prompty",
+      "entrypoints": [
+        "src/api/main.py",
+        "src/api/orchestrator.py"
+      ]
+    },
+    {
+      "id": "A06",
+      "language": "Python",
+      "name": "Contoso retail assistant",
+      "source": "contoso-chat",
+      "learn_repo": "Azure-Samples/contoso-chat",
+      "entrypoints": [
+        "src/api/main.py",
+        "src/api/contoso_chat/chat_request.py"
+      ]
+    },
+    {
+      "id": "A07",
+      "language": "Python",
+      "name": "Transcribe and summarize incident reports",
+      "source": "summarization-openai-python-promptflow",
+      "learn_repo": "Azure-Samples/summarization-openai-python-promptflow",
+      "entrypoints": [
+        "src/app.py",
+        "src/summarizationapp/summarize.py"
+      ]
+    },
+    {
+      "id": "A08",
+      "language": "Python",
+      "name": "Analyze orders with an assistant",
+      "source": "assistant-data-openai-python-promptflow",
+      "learn_repo": "Azure-Samples/assistant-data-openai-python-promptflow",
+      "entrypoints": [
+        "src/copilot_sdk_flow/entry.py",
+        "src/copilot_sdk_flow/chat.py"
+      ]
+    },
+    {
+      "id": "A09",
+      "language": "Java",
+      "name": "Search and chat over documents",
+      "source": "azure-search-openai-demo-java",
+      "learn_repo": "Azure-Samples/azure-search-openai-demo-java",
+      "entrypoints": [
+        "app/backend/src/main/java/com/microsoft/openai/samples/rag/Application.java",
+        "app/backend/src/main/java/com/microsoft/openai/samples/rag/chat/langchain4j/ChatController.java"
+      ]
+    },
+    {
+      "id": "A10",
+      "language": "Java",
+      "name": "Multi-agent banking assistant",
+      "source": "agent-openai-java-banking-assistant",
+      "learn_repo": "Azure-Samples/agent-openai-java-banking-assistant",
+      "entrypoints": [
+        "app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/CopilotApplication.java",
+        "app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/controller/ChatController.java"
+      ]
+    },
+    {
+      "id": "A11",
+      "language": "JavaScript",
+      "name": "Search and chat over documents",
+      "source": "azure-search-openai-javascript",
+      "learn_repo": "Azure-Samples/azure-search-openai-javascript",
+      "entrypoints": [
+        "packages/search/src/app.ts",
+        "packages/search/src/routes/root.ts"
+      ]
+    },
+    {
+      "id": "A12",
+      "language": "JavaScript",
+      "name": "Azure OpenAI chat frontend",
+      "source": "azure-openai-chat-frontend",
+      "learn_repo": "Azure-Samples/azure-openai-chat-frontend",
+      "entrypoints": [
+        "index.html",
+        "src/components/chat-component.ts"
+      ]
+    },
+    {
+      "id": "A13",
+      "language": "JavaScript",
+      "name": "Serverless chat with LangChain.js",
+      "source": "serverless-chat-langchainjs",
+      "learn_repo": "Azure-Samples/serverless-chat-langchainjs",
+      "entrypoints": [
+        "packages/api/src/functions/chats-post.ts",
+        "packages/webapp/src/components/chat.ts"
+      ]
+    }
+  ],
+  "building_blocks": [
+    {
+      "id": "B01",
+      "capability": "aca-balance",
+      "name": "Container Apps load balancing",
+      "language": ".NET",
+      "guide": "https://learn.microsoft.com/en-us/dotnet/ai/get-started-app-chat-scaling-with-azure-container-apps",
+      "guide_status": "redirect",
+      "source": "openai-aca-lb",
+      "entrypoints": [
+        "src/Program.cs",
+        "src/RetryMiddleware.cs",
+        "src/YarpConfiguration.cs"
+      ],
+      "application": "A01",
+      "provenance": "The retired .NET tutorial names this load balancer and the C# chat sample.",
+      "historical_guide": "https://github.com/dotnet/docs/blob/96153cdc749eb4f491d126e8d6c099590c355fb6/docs/ai/get-started-app-chat-scaling-with-azure-container-apps.md"
+    },
+    {
+      "id": "B02",
+      "capability": "document-permissions",
+      "name": "Filter documents by user permissions",
+      "language": "Python",
+      "guide": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-document-security-trim",
+      "guide_status": "direct",
+      "source": "azure-search-openai-demo",
+      "entrypoints": [
+        "scripts/manageacl.py",
+        "scripts/verify_search_index_acls.py",
+        "app/backend/core/authentication.py",
+        "docs/login_and_acl.md"
+      ],
+      "application": "A04",
+      "provenance": "The guide uses the Python chat application and its ACL utilities."
+    },
+    {
+      "id": "B03",
+      "capability": "aca-balance",
+      "name": "Container Apps load balancing",
+      "language": "Python",
+      "guide": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-scaling-with-azure-container-apps",
+      "guide_status": "redirect",
+      "source": "openai-aca-lb",
+      "entrypoints": [
+        "src/Program.cs",
+        "src/RetryMiddleware.cs",
+        "src/YarpConfiguration.cs"
+      ],
+      "application": "A04",
+      "provenance": "The Python integration script names this load balancer.",
+      "application_path": "scripts/load-balance-aca-setup.sh"
+    },
+    {
+      "id": "B04",
+      "capability": "load-test",
+      "name": "Exercise chat requests with Locust",
+      "language": "Python",
+      "guide": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-app-load-test-locust",
+      "guide_status": "direct",
+      "source": "azure-search-openai-demo",
+      "entrypoints": [
+        "locustfile.py"
+      ],
+      "application": "A04",
+      "provenance": "The guide points to the workload in the Python chat repository."
+    },
+    {
+      "id": "B05",
+      "capability": "keyless",
+      "name": "Use the Responses API with Entra ID",
+      "language": "Python",
+      "guide": "https://learn.microsoft.com/en-us/azure/developer/ai/get-started-azure-openai-starter-kit?pivots=python",
+      "guide_status": "direct",
+      "source": "azure-openai-starter",
+      "entrypoints": [
+        "src/python/responses_example_entra.py",
+        "src/python/requirements.txt",
+        "tests/test_python_credentials.py"
+      ],
+      "application": null,
+      "provenance": "The Learn guide names the starter and its keyless Python example. GitHub reports no license. Preserve a source pin and file index only."
+    },
+    {
+      "id": "B06",
+      "capability": "apim-balance",
+      "name": "API Management load balancing",
+      "language": "JavaScript",
+      "guide": "https://learn.microsoft.com/en-us/azure/developer/javascript/ai/get-started-app-chat-scaling-with-azure-api-management",
+      "guide_status": "redirect",
+      "source": "openai-apim-lb",
+      "entrypoints": [
+        "apim-policy.xml",
+        "infra/modules/apim/policies/api_policy.xml",
+        "docs/how-the-policy-works.md",
+        "infra/main.bicep"
+      ],
+      "application": "A11",
+      "provenance": "Historical sample matched by scenario. The current link goes to an overview. The sample contains the gateway policy, with a separate JavaScript client in A11."
+    }
+  ],
+  "sources": {
+    "openai-aca-lb": {
+      "repo": "Azure-Samples/openai-aca-lb",
+      "ref": "main",
+      "sha": "dd7831a93cc2474e15af38f6cbec834bfb7b8ff8",
+      "tree": "fd7d4b4bbc0a787470c45f3cb41515c248a59103",
+      "archived": true,
+      "license": "MIT",
+      "date": "2024-06-07T02:07:33Z",
+      "gitlink": "bootstrap/blocks/openai-aca-lb",
+      "inventory": "paths/openai-aca-lb.jsonl",
+      "paths": 78,
+      "bytes": 745161,
+      "originals": [
+        "src/Program.cs",
+        "src/RetryMiddleware.cs",
+        "src/YarpConfiguration.cs",
+        "src/BackendConfig.cs",
+        "src/openai-loadbalancer.csproj",
+        "infra/main.bicep",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "azure-openai-starter": {
+      "repo": "Azure-Samples/azure-openai-starter",
+      "ref": "main",
+      "sha": "b2da5ff262369c01c389c6d29cf7cd989c72c537",
+      "tree": "7aec169b73557d9b871eae58f5e814a44549967d",
+      "archived": false,
+      "license": "undetermined",
+      "date": "2026-11-06T20:33:34Z",
+      "gitlink": "bootstrap/blocks/azure-openai-starter",
+      "inventory": "paths/azure-openai-starter.jsonl",
+      "paths": 69,
+      "bytes": 1509280,
+      "originals": []
+    },
+    "openai-apim-lb": {
+      "repo": "Azure-Samples/openai-apim-lb",
+      "ref": "main",
+      "sha": "8e19727b795e19cf27453a34c9e7a83f6c089276",
+      "tree": "505a82137e809f428353cdc97f015a4a2e038873",
+      "archived": true,
+      "license": "MIT",
+      "date": "2026-08-23T01:29:54Z",
+      "gitlink": "bootstrap/blocks/openai-apim-lb",
+      "inventory": "paths/openai-apim-lb.jsonl",
+      "paths": 45,
+      "bytes": 804671,
+      "originals": [
+        "apim-policy.xml",
+        "infra/modules/apim/policies/api_policy.xml",
+        "docs/how-the-policy-works.md",
+        "infra/main.bicep",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "azure-search-openai-demo-csharp": {
+      "repo": "Azure-Samples/azure-search-openai-demo-csharp",
+      "ref": "main",
+      "sha": "3aaa94555e5273791274d2af10e991874276905e",
+      "tree": "434f5a3c48ff19f01ade3651ed6c07cfbb55f042",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-10-28T16:55:50Z",
+      "gitlink": "bootstrap/templates/azure-search-openai-demo-csharp",
+      "inventory": "paths/azure-search-openai-demo-csharp.jsonl",
+      "paths": 289,
+      "bytes": 6730810,
+      "originals": [
+        "app/backend/Program.cs",
+        "app/backend/Services/ReadRetrieveReadChatService.cs",
+        "LICENSE",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "contoso-chat-csharp-prompty": {
+      "repo": "Azure-Samples/contoso-chat-csharp-prompty",
+      "ref": "main",
+      "sha": "e391028e8f149657bfc5ee1757a69e09777dd039",
+      "tree": "652955496353f86ccd60e775019cebf55b552739",
+      "archived": true,
+      "license": "MIT",
+      "date": "2024-10-15T22:19:03Z",
+      "gitlink": "bootstrap/templates/contoso-chat-csharp-prompty",
+      "inventory": "paths/contoso-chat-csharp-prompty.jsonl",
+      "paths": 85,
+      "bytes": 520528,
+      "originals": [
+        "src/ContosoChatAPI/ContosoChatAPI/Program.cs",
+        "src/ContosoChatAPI/ContosoChatAPI/Services/ChatService.cs",
+        "src/ContosoChatAPI/ContosoChatAPI/chat.prompty",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "summarization-openai-csharp-prompty": {
+      "repo": "Azure-Samples/summarization-openai-csharp-prompty",
+      "ref": "main",
+      "sha": "8cf3c29a465832ea8650a04ffa1198766083e78a",
+      "tree": "a045a4ecd2274a5da476c8c9bc34b340417af204",
+      "archived": true,
+      "license": "MIT",
+      "date": "2024-08-08T15:56:00Z",
+      "gitlink": "bootstrap/templates/summarization-openai-csharp-prompty",
+      "inventory": "paths/summarization-openai-csharp-prompty.jsonl",
+      "paths": 85,
+      "bytes": 114375746,
+      "originals": [
+        "src/SummarizationAPI/SummarizationAPI/Program.cs",
+        "src/SummarizationAPI/SummarizationAPI/Services/SummarizationService.cs",
+        "src/SummarizationAPI/SummarizationAPI/summarize.prompty",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "azure-search-openai-demo": {
+      "repo": "Azure-Samples/azure-search-openai-demo",
+      "ref": "main",
+      "sha": "9e8fe4299478c9d9512028e8483581bc79ab577d",
+      "tree": "746e0c97e9e14805ca0edccff966e43b281d5e7e",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-12-22T02:36:54Z",
+      "gitlink": "bootstrap/templates/azure-search-openai-demo",
+      "inventory": "paths/azure-search-openai-demo.jsonl",
+      "paths": 663,
+      "bytes": 84303686,
+      "originals": [
+        "app/backend/app.py",
+        "app/backend/approaches/chatreadretrieveread.py",
+        "scripts/manageacl.py",
+        "scripts/verify_search_index_acls.py",
+        "app/backend/core/authentication.py",
+        "docs/login_and_acl.md",
+        "scripts/load-balance-aca-setup.sh",
+        "locustfile.py",
+        "LICENSE",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "contoso-creative-writer": {
+      "repo": "Azure-Samples/contoso-creative-writer",
+      "ref": "main",
+      "sha": "cf6387c349f100f8fd7ba6a48ba86f3b3952ccf8",
+      "tree": "59f2af9159e21c78a28742b677683db50f21d742",
+      "archived": false,
+      "license": "MIT",
+      "date": "2025-06-11T17:03:35Z",
+      "gitlink": "bootstrap/templates/contoso-creative-writer",
+      "inventory": "paths/contoso-creative-writer.jsonl",
+      "paths": 187,
+      "bytes": 37900555,
+      "originals": [
+        "src/api/main.py",
+        "src/api/orchestrator.py",
+        "src/api/agents/writer/writer.prompty",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "contoso-chat": {
+      "repo": "Azure-Samples/contoso-chat",
+      "ref": "main",
+      "sha": "028921fe3209db3216075d34ced6c109de132533",
+      "tree": "3f7fe487813e2ab62f299c75c63f88f49892013a",
+      "archived": true,
+      "license": "MIT",
+      "date": "2025-03-24T23:09:21Z",
+      "gitlink": "bootstrap/templates/contoso-chat",
+      "inventory": "paths/contoso-chat.jsonl",
+      "paths": 203,
+      "bytes": 12739368,
+      "originals": [
+        "src/api/main.py",
+        "src/api/contoso_chat/chat_request.py",
+        "src/api/contoso_chat/chat.prompty",
+        "LICENSE",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "summarization-openai-python-promptflow": {
+      "repo": "Azure-Samples/summarization-openai-python-promptflow",
+      "ref": "main",
+      "sha": "2ae116a2fab5ee830d7fd31aa5c229f8a108a7af",
+      "tree": "d5b4618490aeb3e42a72a6756c28b10b7199f451",
+      "archived": true,
+      "license": "MIT",
+      "date": "2024-10-08T19:28:14Z",
+      "gitlink": "bootstrap/templates/summarization-openai-python-promptflow",
+      "inventory": "paths/summarization-openai-python-promptflow.jsonl",
+      "paths": 68,
+      "bytes": 38314997,
+      "originals": [
+        "src/app.py",
+        "src/summarizationapp/summarize.py",
+        "src/summarizationapp/summarize.prompty",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "assistant-data-openai-python-promptflow": {
+      "repo": "Azure-Samples/assistant-data-openai-python-promptflow",
+      "ref": "main",
+      "sha": "74419084b6a9e394d30dd5f097324e5f4f054886",
+      "tree": "7e81643e465b4e0f6cec044b53515f2746173eb1",
+      "archived": true,
+      "license": "MIT",
+      "date": "2024-08-08T14:28:04Z",
+      "gitlink": "bootstrap/templates/assistant-data-openai-python-promptflow",
+      "inventory": "paths/assistant-data-openai-python-promptflow.jsonl",
+      "paths": 67,
+      "bytes": 5584479,
+      "originals": [
+        "src/copilot_sdk_flow/entry.py",
+        "src/copilot_sdk_flow/chat.py",
+        "src/copilot_sdk_flow/agent_arch/orchestrator.py",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "azure-search-openai-demo-java": {
+      "repo": "Azure-Samples/azure-search-openai-demo-java",
+      "ref": "main",
+      "sha": "c803990ba638447e7630b26f19a9d7a74cd0b423",
+      "tree": "7e994238125cfe812157a98487d6a7c71c507ff8",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-11-04T20:42:19Z",
+      "gitlink": "bootstrap/templates/azure-search-openai-demo-java",
+      "inventory": "paths/azure-search-openai-demo-java.jsonl",
+      "paths": 436,
+      "bytes": 35996451,
+      "originals": [
+        "app/backend/src/main/java/com/microsoft/openai/samples/rag/Application.java",
+        "app/backend/src/main/java/com/microsoft/openai/samples/rag/chat/langchain4j/ChatController.java",
+        "deploy/aca/azure.yaml",
+        "deploy/aks/azure.yaml",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md"
+      ]
+    },
+    "agent-openai-java-banking-assistant": {
+      "repo": "Azure-Samples/agent-openai-java-banking-assistant",
+      "ref": "main",
+      "sha": "deb8fa669ec1a88caf5b1c9d5558a9f6330867b3",
+      "tree": "64dedb39f09176efd19df32886009151d08cff21",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-02-09T16:19:03Z",
+      "gitlink": "bootstrap/templates/agent-openai-java-banking-assistant",
+      "inventory": "paths/agent-openai-java-banking-assistant.jsonl",
+      "paths": 259,
+      "bytes": 8567765,
+      "originals": [
+        "app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/CopilotApplication.java",
+        "app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/controller/ChatController.java",
+        "LICENSE",
+        "LICENSE.md",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "azure-search-openai-javascript": {
+      "repo": "Azure-Samples/azure-search-openai-javascript",
+      "ref": "main",
+      "sha": "a3cd81f2f2e9e02d65d1940f59f075ed14d4a88c",
+      "tree": "b34e07566645df35b4408e12bc9e88afd7d6c592",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-10-28T18:17:08Z",
+      "gitlink": "bootstrap/templates/azure-search-openai-javascript",
+      "inventory": "paths/azure-search-openai-javascript.jsonl",
+      "paths": 253,
+      "bytes": 2145207,
+      "originals": [
+        "packages/search/src/app.ts",
+        "packages/search/src/routes/root.ts",
+        "packages/webapp/src/api/index.ts",
+        "LICENSE",
+        "README.md",
+        "azure.yaml"
+      ]
+    },
+    "azure-openai-chat-frontend": {
+      "repo": "Azure-Samples/azure-openai-chat-frontend",
+      "ref": "main",
+      "sha": "617e50fd4928402c7d803311dc0545ec70b7ef0b",
+      "tree": "51cddc8fa8c4f0c96a3460b3f37bb17a71ec7e4a",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-09-11T21:06:14Z",
+      "gitlink": "bootstrap/templates/azure-openai-chat-frontend",
+      "inventory": "paths/azure-openai-chat-frontend.jsonl",
+      "paths": 88,
+      "bytes": 358163,
+      "originals": [
+        ".devcontainer/devcontainer.json",
+        ".devcontainer/postCreateCommand.sh",
+        ".github/CODE_OF_CONDUCT.md",
+        ".github/ISSUE_TEMPLATE.md",
+        ".github/PULL_REQUEST_TEMPLATE.md",
+        ".github/dependabot.yml",
+        ".github/workflows/azure-dev-validation.yml",
+        ".github/workflows/azure-dev.yml",
+        ".gitignore",
+        ".lintstagedrc",
+        "CONTRIBUTING.md",
+        "LICENSE.md",
+        "README.md",
+        "SECURITY.md",
+        "azure.yaml",
+        "docs/assets/architecture.png",
+        "icon.svg",
+        "index.html",
+        "infra/abbreviations.json",
+        "infra/core/host/staticwebapp.bicep",
+        "infra/core/monitor/applicationinsights.bicep",
+        "infra/core/monitor/loganalytics.bicep",
+        "infra/core/monitor/monitoring.bicep",
+        "infra/core/security/role.bicep",
+        "infra/main.bicep",
+        "infra/main.parameters.json",
+        "package-lock.json",
+        "package.json",
+        "playwright.config.ts",
+        "src/components/chat-action-button.ts",
+        "src/components/chat-component.ts",
+        "src/components/chat-controller.ts",
+        "src/components/chat-history-controller.ts",
+        "src/components/chat-stage.ts",
+        "src/components/chat-thread-component.ts",
+        "src/components/citation-list.ts",
+        "src/components/document-previewer.ts",
+        "src/components/link-icon.ts",
+        "src/components/loading-indicator.ts",
+        "src/components/tab-component.ts",
+        "src/components/teaser-list-component.ts",
+        "src/components/voice-input-button.ts",
+        "src/config/global-config.js",
+        "src/core/http/index.ts",
+        "src/core/index.ts",
+        "src/core/parser/index.ts",
+        "src/core/stream/data-format/ndjson.ts",
+        "src/core/stream/index.ts",
+        "src/index.ts",
+        "src/styles/chat-action-button.ts",
+        "src/styles/chat-component.ts",
+        "src/styles/chat-stage.ts",
+        "src/styles/chat-thread-component.ts",
+        "src/styles/citation-list.ts",
+        "src/styles/link-icon.ts",
+        "src/styles/loading-indicator.ts",
+        "src/styles/tab-component.ts",
+        "src/styles/teaser-list-component.ts",
+        "src/styles/voice-input-button.ts",
+        "src/svg/branding/brand-logo.svg",
+        "src/svg/bubblequestion-icon.svg",
+        "src/svg/cancel-icon.svg",
+        "src/svg/chevron-up-icon.svg",
+        "src/svg/close-icon.svg",
+        "src/svg/copy-icon.svg",
+        "src/svg/delete-icon.svg",
+        "src/svg/history-dismiss-icon.svg",
+        "src/svg/history-icon.svg",
+        "src/svg/lightbulb-icon.svg",
+        "src/svg/mic-icon.svg",
+        "src/svg/mic-record-on-icon.svg",
+        "src/svg/question-icon.svg",
+        "src/svg/readme.md",
+        "src/svg/send-icon.svg",
+        "src/svg/spinner-icon.svg",
+        "src/svg/success-icon.svg",
+        "src/types.d.ts",
+        "src/utils/index.ts",
+        "src/vite-env.d.ts",
+        "swa-cli.config.json",
+        "tests/e2e/frontendchatapp.spec.ts",
+        "tests/e2e/hars/citation-content.har",
+        "tests/e2e/hars/default-ask-response.har",
+        "tests/e2e/hars/default-chat-response-nostream.har",
+        "tests/e2e/hars/default-chat-response-stream.har",
+        "tests/e2e/hars/error-chat-response-stream.har",
+        "tsconfig.json",
+        "vite.config.js"
+      ]
+    },
+    "serverless-chat-langchainjs": {
+      "repo": "Azure-Samples/serverless-chat-langchainjs",
+      "ref": "main",
+      "sha": "263977144b2304fefb5a9740f85e110bfafe3c59",
+      "tree": "d0e501d1cef5124191f6f36afbfd984f45a99918",
+      "archived": false,
+      "license": "MIT",
+      "date": "2026-12-10T09:38:41Z",
+      "gitlink": "bootstrap/templates/serverless-chat-langchainjs",
+      "inventory": "paths/serverless-chat-langchainjs.jsonl",
+      "paths": 115,
+      "bytes": 12141432,
+      "originals": [
+        "packages/api/src/functions/chats-post.ts",
+        "packages/webapp/src/components/chat.ts",
+        "LICENSE",
+        "README.md",
+        "azure.yaml"
+      ]
+    }
+  }
+}

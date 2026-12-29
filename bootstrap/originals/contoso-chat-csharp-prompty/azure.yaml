@@ -1,0 +1,8 @@
+name: contoso-chat-csharp-prompty
+metadata:
+  template: contoso-chat-csharp-prompty@0.0.1
+services:
+  api:
+    host: containerapp
+    language: csharp
+    project: src/ContosoChatAPI/ContosoChatAPI

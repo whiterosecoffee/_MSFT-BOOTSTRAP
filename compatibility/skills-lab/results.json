@@ -1,0 +1,60 @@
+{
+  "1.26.0": {
+    "verified_files": 315,
+    "selected_route": "pass",
+    "observations": [
+      "wrapper_final_only",
+      "wrapper_separate_reasoning",
+      "unit-converter:readable_but_rejected",
+      "microsoft-skill-creator:readable_but_rejected",
+      "manifest_alone_incomplete",
+      "blank_scaffold_needs_edit"
+    ],
+    "malformed_results_rejected": [
+      "progress_only",
+      "duplicate",
+      "wrong_executor",
+      "flattened",
+      "other_run"
+    ],
+    "model_quality": "unmeasured",
+    "skill_scan": {
+      "files": 201,
+      "sdk_load": 201,
+      "quick_validate": 0,
+      "probe_pass": 201,
+      "observations": {
+        "Unexpected key(s) in SKILL.md frontmatter: compatibility": 201
+      }
+    }
+  },
+  "1.29.0": {
+    "verified_files": 315,
+    "selected_route": "pass",
+    "observations": [
+      "wrapper_final_only",
+      "wrapper_separate_reasoning",
+      "unit-converter:readable_but_rejected",
+      "microsoft-skill-creator:readable_but_rejected",
+      "manifest_alone_incomplete",
+      "blank_scaffold_needs_edit"
+    ],
+    "malformed_results_rejected": [
+      "progress_only",
+      "duplicate",
+      "wrong_executor",
+      "flattened",
+      "other_run"
+    ],
+    "model_quality": "unmeasured",
+    "skill_scan": {
+      "files": 201,
+      "sdk_load": 201,
+      "quick_validate": 0,
+      "probe_pass": 201,
+      "observations": {
+        "Unexpected key(s) in SKILL.md frontmatter: compatibility": 201
+      }
+    }
+  }
+}

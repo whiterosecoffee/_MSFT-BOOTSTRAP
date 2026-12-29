@@ -1,0 +1,39 @@
+{
+  "id": "twin-01",
+  "parent": "../state.json",
+  "version": "1.0.0",
+  "purpose": "Reconstruct and measure the streaming interaction of one Microsoft Learn client.",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "objectives": {
+    "primary": "Reproduce single-session request and display behavior",
+    "next": "Determine where the model stops matching the control"
+  },
+  "status": "27 matching browser checkpoints and a detected negative control. Local replies only.",
+  "design": "feature-design.md",
+  "input": "Synthetic user turns and recorded response bodies",
+  "output": "Observed requests, UI states and case verdicts",
+  "control": {
+    "index": "../../bootstrap/index.json",
+    "application": "A12",
+    "revision": "617e50fd4928402c7d803311dc0545ec70b7ef0b"
+  },
+  "evidence": "results.json",
+  "review": "../../review.md",
+  "operations": "model.json",
+  "dependencies": [
+    "Node.js with npm",
+    "Python",
+    "Playwright with Chromium for automation"
+  ],
+  "planned": [
+    {
+      "id": "restored-history",
+      "input": "Reopened browser with synthetic saved history",
+      "output": "History visibility, ordering and next request"
+    }
+  ],
+  "next": [
+    "Measure cross-session history in isolated browser profiles."
+  ]
+}

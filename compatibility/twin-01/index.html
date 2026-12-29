@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chat client · Twin 01</title>
+<style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#122c43;background:#f3f7f8}
+*{box-sizing:border-box}
+body{max-width:48rem;padding:1.5rem clamp(1rem,4vw,3rem);margin:auto}
+header,form{display:flex;align-items:center;gap:.6rem;justify-content:space-between}
+small{font-weight:700;letter-spacing:.09em;color:#12635d}
+h1{font-size:1.7rem;line-height:1.15;letter-spacing:-.03em}
+button,input{padding:.75rem 1rem;font:inherit;border:1px solid #a9bec5;border-radius:.65rem;background:white;color:inherit}
+button{cursor:pointer}
+button:hover{border-color:#136960}
+button:disabled{opacity:.5}
+#choices button{width:100%;margin-bottom:.6rem;text-align:left}
+input{min-width:0;flex:1}
+form{position:sticky;bottom:0;background:#f3f7f8;padding:1rem 0}
+form button{color:white;background:#116961;border-color:#116961}
+article{background:white;padding:.9rem 1.2rem;margin:.7rem 0;border-radius:.9rem;overflow-wrap:anywhere}
+article.user{background:#d8edea;margin-left:8%}
+article.assistant{margin-right:8%}
+article button{display:block;margin-top:.6rem;text-align:left}sup{color:#08655d}article p{margin:.3rem 0}
+.error{color:#923306}
+footer{font-size:.85rem;color:#435e70}
+</style>
+<header><small>TWIN 01 / LOCAL</small><button data-testid="chat-reset-button" id="reset" hidden>Reset chat</button></header>
+<h1>Support chat</h1>
+<section id="choices"></section>
+<section id="thread" aria-live="polite"></section>
+<form><input data-testid="question-input" aria-label="Question" placeholder="Type a question" autocomplete="off"><button data-testid="submit-question-button">Send</button></form>
+<footer>Local simulation. Try <code>/filter</code> or <code>/error</code> for failure cases.</footer>
+<script type="module" src="panel.js"></script>
+</html>

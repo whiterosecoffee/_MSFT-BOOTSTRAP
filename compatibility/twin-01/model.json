@@ -1,0 +1,72 @@
+{
+  "id": "twin-01",
+  "version": 1,
+  "control": {
+    "application": "A12",
+    "source": "azure-openai-chat-frontend",
+    "revision": "617e50fd4928402c7d803311dc0545ec70b7ef0b"
+  },
+  "operations": {
+    "intake": {
+      "source": "src/config/global-config.js",
+      "prompts": [
+        "How to search and book rentals?",
+        "What is the refund policy?",
+        "How to contact a representative?"
+      ],
+      "empty": "skip-request"
+    },
+    "history": {
+      "source": "src/utils/index.ts",
+      "priorSuffix": "\n\n",
+      "roles": [
+        "user",
+        "assistant"
+      ]
+    },
+    "request": {
+      "source": "src/core/http/index.ts",
+      "method": "POST",
+      "resource": "chat",
+      "stream": true,
+      "context": {
+        "retrieval_mode": "hybrid",
+        "semantic_ranker": true,
+        "semantic_captions": false,
+        "suggest_followup_questions": true,
+        "top": 3,
+        "exclude_category": "",
+        "prompt_template": "",
+        "prompt_template_prefix": "",
+        "prompt_template_suffix": "",
+        "approach": "rrr"
+      }
+    },
+    "stream": {
+      "source": "src/core/parser/index.ts",
+      "choice": 0,
+      "blockedReason": "content_filter"
+    },
+    "failure": {
+      "source": "src/components/chat-controller.ts",
+      "messages": {
+        "400": "Unable to generate answer for this query. Please modify your question and try again.",
+        "default": "Sorry, we are having some problems. Please try again later."
+      }
+    },
+    "reset": {
+      "source": "src/components/chat-component.ts",
+      "restorePrompts": true,
+      "clearThread": true
+    },
+    "format": {
+      "source": "src/core/parser/index.ts",
+      "list": "ordered",
+      "citation": "brackets",
+      "questionMarkers": [
+        "<<",
+        ">>"
+      ]
+    }
+  }
+}

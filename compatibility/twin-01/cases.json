@@ -1,0 +1,66 @@
+[
+  [
+    "open",
+    "initial"
+  ],
+  [
+    "suggest",
+    "suggestion"
+  ],
+  [
+    "send",
+    "refund",
+    "What is the refund policy?",
+    "Returns are accepted."
+  ],
+  [
+    "send",
+    "follow-up",
+    "Is there a deadline?",
+    "Within one month."
+  ],
+  [
+    "reset",
+    "reset"
+  ],
+  [
+    "send",
+    "after-reset",
+    "¿Hay ayuda?",
+    "Sí, en español."
+  ],
+  [
+    "send",
+    "filtered",
+    "/filter",
+    "",
+    "Unable to generate answer for this query. Please modify your question and try again."
+  ],
+  [
+    "send",
+    "unavailable",
+    "/error",
+    "",
+    "Sorry, we are having some problems. Please try again later."
+  ],
+  [
+    "send",
+    "recovery",
+    "Try once more",
+    "Local reply."
+  ],
+  [
+    "reset",
+    "clear"
+  ],
+  [
+    "send",
+    "empty",
+    "",
+    ""
+  ],
+  [
+    "reset",
+    "restart"
+  ]
+]

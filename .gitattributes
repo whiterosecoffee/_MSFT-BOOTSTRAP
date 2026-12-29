@@ -1,4 +1,6 @@
 *.py text eol=lf
 *.md text eol=lf
-corpus/** binary linguist-generated
-reference/** -text linguist-vendored
+reference/corpus/** binary linguist-generated
+reference/originals/** -text linguist-vendored
+bootstrap/originals/** -text linguist-vendored
+bootstrap/paths/** -text linguist-generated

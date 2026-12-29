@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Microsoft Learn · Original and Twin 01</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:1.1rem clamp(.8rem,3vw,3rem);background:#112638;color:#f1f6f8;font:16px/1.55 system-ui,sans-serif}
+h1{line-height:1.15;font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0;letter-spacing:-.03em}
+p{color:#c2d5dd;margin:.6rem 0 1rem}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+a{color:#91e5d5;text-decoration:none;font-weight:600}
+iframe{display:block;background:white;border:0;width:100%;height:max(36rem,75vh);margin-top:.55rem;border-radius:.65rem}
+code{color:white}
+@media(max-width:800px){main{grid-template-columns:minmax(0,1fr)}}
+</style>
+<h1>One chat task, two clients</h1>
+<p>Use the rental prompt to replay a recorded Microsoft example. For a shorter test, choose the refund prompt on each side, then ask <code>Is there a deadline?</code> Try <code>/filter</code> and <code>/error</code> to compare recovery. Both clients use local replies. Use synthetic text only. The original saves chat history in this browser.</p>
+<main>
+<section><a href="/original/">Microsoft sample · A12 ↗</a><iframe src="/original/" title="Unmodified Microsoft chat frontend"></iframe></section>
+<section><a href="/twin/">Behavioral twin · 01 ↗</a><iframe src="/twin/" title="Reconstructed chat client"></iframe></section>
+</main>
+</html>

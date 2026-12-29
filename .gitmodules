@@ -1,164 +1,228 @@
-[submodule "upstream/Azure-Samples/AI-Gateway"]
-	path = upstream/Azure-Samples/AI-Gateway
+[submodule "reference/upstream/Azure-Samples/AI-Gateway"]
+	path = reference/upstream/Azure-Samples/AI-Gateway
 	url = https://github.com/Azure-Samples/AI-Gateway.git
 	shallow = true
-[submodule "upstream/Azure-Samples/agent-skills-dotnet-demo"]
-	path = upstream/Azure-Samples/agent-skills-dotnet-demo
+[submodule "reference/upstream/Azure-Samples/agent-skills-dotnet-demo"]
+	path = reference/upstream/Azure-Samples/agent-skills-dotnet-demo
 	url = https://github.com/Azure-Samples/agent-skills-dotnet-demo.git
 	shallow = true
-[submodule "upstream/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent"]
-	path = upstream/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent
+[submodule "reference/upstream/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent"]
+	path = reference/upstream/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent
 	url = https://github.com/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent.git
 	shallow = true
-[submodule "upstream/Azure-Samples/azd-ai-starter-basic"]
-	path = upstream/Azure-Samples/azd-ai-starter-basic
+[submodule "reference/upstream/Azure-Samples/azd-ai-starter-basic"]
+	path = reference/upstream/Azure-Samples/azd-ai-starter-basic
 	url = https://github.com/Azure-Samples/azd-ai-starter-basic.git
 	shallow = true
-[submodule "upstream/Azure-Samples/azure-ai-content-understanding-dotnet"]
-	path = upstream/Azure-Samples/azure-ai-content-understanding-dotnet
+[submodule "reference/upstream/Azure-Samples/azure-ai-content-understanding-dotnet"]
+	path = reference/upstream/Azure-Samples/azure-ai-content-understanding-dotnet
 	url = https://github.com/Azure-Samples/azure-ai-content-understanding-dotnet.git
 	shallow = true
-[submodule "upstream/Azure-Samples/azure-ai-content-understanding-python"]
-	path = upstream/Azure-Samples/azure-ai-content-understanding-python
+[submodule "reference/upstream/Azure-Samples/azure-ai-content-understanding-python"]
+	path = reference/upstream/Azure-Samples/azure-ai-content-understanding-python
 	url = https://github.com/Azure-Samples/azure-ai-content-understanding-python.git
 	shallow = true
-[submodule "upstream/Azure-Samples/azureai-samples"]
-	path = upstream/Azure-Samples/azureai-samples
+[submodule "reference/upstream/Azure-Samples/azureai-samples"]
+	path = reference/upstream/Azure-Samples/azureai-samples
 	url = https://github.com/Azure-Samples/azureai-samples.git
 	shallow = true
-[submodule "upstream/Azure-Samples/digital-twins-samples"]
-	path = upstream/Azure-Samples/digital-twins-samples
+[submodule "reference/upstream/Azure-Samples/digital-twins-samples"]
+	path = reference/upstream/Azure-Samples/digital-twins-samples
 	url = https://github.com/Azure-Samples/digital-twins-samples.git
 	shallow = true
-[submodule "upstream/Azure-Samples/remote-mcp-functions-javascript"]
-	path = upstream/Azure-Samples/remote-mcp-functions-javascript
+[submodule "reference/upstream/Azure-Samples/remote-mcp-functions-javascript"]
+	path = reference/upstream/Azure-Samples/remote-mcp-functions-javascript
 	url = https://github.com/Azure-Samples/remote-mcp-functions-javascript.git
 	shallow = true
-[submodule "upstream/Azure/azure-sdk-for-python"]
-	path = upstream/Azure/azure-sdk-for-python
+[submodule "reference/upstream/Azure/azure-sdk-for-python"]
+	path = reference/upstream/Azure/azure-sdk-for-python
 	url = https://github.com/Azure/azure-sdk-for-python.git
 	shallow = true
-[submodule "upstream/Azure/opendigitaltwins-building"]
-	path = upstream/Azure/opendigitaltwins-building
+[submodule "reference/upstream/Azure/opendigitaltwins-building"]
+	path = reference/upstream/Azure/opendigitaltwins-building
 	url = https://github.com/Azure/opendigitaltwins-building.git
 	shallow = true
-[submodule "upstream/Azure/opendigitaltwins-dtdl"]
-	path = upstream/Azure/opendigitaltwins-dtdl
+[submodule "reference/upstream/Azure/opendigitaltwins-dtdl"]
+	path = reference/upstream/Azure/opendigitaltwins-dtdl
 	url = https://github.com/Azure/opendigitaltwins-dtdl.git
 	shallow = true
-[submodule "upstream/MicrosoftDocs/Agent-Skills"]
-	path = upstream/MicrosoftDocs/Agent-Skills
+[submodule "reference/upstream/MicrosoftDocs/Agent-Skills"]
+	path = reference/upstream/MicrosoftDocs/Agent-Skills
 	url = https://github.com/MicrosoftDocs/Agent-Skills.git
 	shallow = true
-[submodule "upstream/MicrosoftDocs/mcp"]
-	path = upstream/MicrosoftDocs/mcp
+[submodule "reference/upstream/MicrosoftDocs/mcp"]
+	path = reference/upstream/MicrosoftDocs/mcp
 	url = https://github.com/MicrosoftDocs/mcp.git
 	shallow = true
-[submodule "upstream/OfficeDev/microsoft-365-agents-toolkit"]
-	path = upstream/OfficeDev/microsoft-365-agents-toolkit
+[submodule "reference/upstream/OfficeDev/microsoft-365-agents-toolkit"]
+	path = reference/upstream/OfficeDev/microsoft-365-agents-toolkit
 	url = https://github.com/OfficeDev/microsoft-365-agents-toolkit.git
 	shallow = true
-[submodule "comparisons/github/awesome-copilot"]
-	path = comparisons/github/awesome-copilot
+[submodule "reference/comparisons/github/awesome-copilot"]
+	path = reference/comparisons/github/awesome-copilot
 	url = https://github.com/github/awesome-copilot.git
 	shallow = true
-[submodule "comparisons/github/spec-kit"]
-	path = comparisons/github/spec-kit
+[submodule "reference/comparisons/github/spec-kit"]
+	path = reference/comparisons/github/spec-kit
 	url = https://github.com/github/spec-kit.git
 	shallow = true
-[submodule "upstream/microsoft/AdaptiveCards"]
-	path = upstream/microsoft/AdaptiveCards
+[submodule "reference/upstream/microsoft/AdaptiveCards"]
+	path = reference/upstream/microsoft/AdaptiveCards
 	url = https://github.com/microsoft/AdaptiveCards.git
 	shallow = true
-[submodule "upstream/microsoft/Agent-Framework-Samples"]
-	path = upstream/microsoft/Agent-Framework-Samples
+[submodule "reference/upstream/microsoft/Agent-Framework-Samples"]
+	path = reference/upstream/microsoft/Agent-Framework-Samples
 	url = https://github.com/microsoft/Agent-Framework-Samples.git
 	shallow = true
-[submodule "upstream/microsoft/Agent365-Samples"]
-	path = upstream/microsoft/Agent365-Samples
+[submodule "reference/upstream/microsoft/Agent365-Samples"]
+	path = reference/upstream/microsoft/Agent365-Samples
 	url = https://github.com/microsoft/Agent365-Samples.git
 	shallow = true
-[submodule "upstream/microsoft/Agent365-devTools"]
-	path = upstream/microsoft/Agent365-devTools
+[submodule "reference/upstream/microsoft/Agent365-devTools"]
+	path = reference/upstream/microsoft/Agent365-devTools
 	url = https://github.com/microsoft/Agent365-devTools.git
 	shallow = true
-[submodule "upstream/microsoft/AgentSchema"]
-	path = upstream/microsoft/AgentSchema
+[submodule "reference/upstream/microsoft/AgentSchema"]
+	path = reference/upstream/microsoft/AgentSchema
 	url = https://github.com/microsoft/AgentSchema.git
 	shallow = true
-[submodule "upstream/microsoft/Agents"]
-	path = upstream/microsoft/Agents
+[submodule "reference/upstream/microsoft/Agents"]
+	path = reference/upstream/microsoft/Agents
 	url = https://github.com/microsoft/Agents.git
 	shallow = true
-[submodule "upstream/microsoft/Agents-for-js"]
-	path = upstream/microsoft/Agents-for-js
+[submodule "reference/upstream/microsoft/Agents-for-js"]
+	path = reference/upstream/microsoft/Agents-for-js
 	url = https://github.com/microsoft/Agents-for-js.git
 	shallow = true
-[submodule "upstream/microsoft/agent-framework"]
-	path = upstream/microsoft/agent-framework
+[submodule "reference/upstream/microsoft/agent-framework"]
+	path = reference/upstream/microsoft/agent-framework
 	url = https://github.com/microsoft/agent-framework.git
 	shallow = true
-[submodule "upstream/microsoft/agentic-agile-template"]
-	path = upstream/microsoft/agentic-agile-template
+[submodule "reference/upstream/microsoft/agentic-agile-template"]
+	path = reference/upstream/microsoft/agentic-agile-template
 	url = https://github.com/microsoft/agentic-agile-template.git
 	shallow = true
-[submodule "upstream/microsoft/ai-agents-for-beginners"]
-	path = upstream/microsoft/ai-agents-for-beginners
+[submodule "reference/upstream/microsoft/ai-agents-for-beginners"]
+	path = reference/upstream/microsoft/ai-agents-for-beginners
 	url = https://github.com/microsoft/ai-agents-for-beginners.git
 	shallow = true
-[submodule "upstream/microsoft/azure-skills"]
-	path = upstream/microsoft/azure-skills
+[submodule "reference/upstream/microsoft/azure-skills"]
+	path = reference/upstream/microsoft/azure-skills
 	url = https://github.com/microsoft/azure-skills.git
 	shallow = true
-[submodule "upstream/microsoft/cat-agent-skills"]
-	path = upstream/microsoft/cat-agent-skills
+[submodule "reference/upstream/microsoft/cat-agent-skills"]
+	path = reference/upstream/microsoft/cat-agent-skills
 	url = https://github.com/microsoft/cat-agent-skills.git
 	shallow = true
-[submodule "upstream/microsoft/fabric-samples"]
-	path = upstream/microsoft/fabric-samples
+[submodule "reference/upstream/microsoft/fabric-samples"]
+	path = reference/upstream/microsoft/fabric-samples
 	url = https://github.com/microsoft/fabric-samples.git
 	shallow = true
-[submodule "upstream/microsoft/foundry-dev-tools"]
-	path = upstream/microsoft/foundry-dev-tools
+[submodule "reference/upstream/microsoft/foundry-dev-tools"]
+	path = reference/upstream/microsoft/foundry-dev-tools
 	url = https://github.com/microsoft/foundry-dev-tools.git
 	shallow = true
-[submodule "upstream/microsoft/graphrag"]
-	path = upstream/microsoft/graphrag
+[submodule "reference/upstream/microsoft/graphrag"]
+	path = reference/upstream/microsoft/graphrag
 	url = https://github.com/microsoft/graphrag.git
 	shallow = true
-[submodule "upstream/microsoft/hve-core"]
-	path = upstream/microsoft/hve-core
+[submodule "reference/upstream/microsoft/hve-core"]
+	path = reference/upstream/microsoft/hve-core
 	url = https://github.com/microsoft/hve-core.git
 	shallow = true
-[submodule "upstream/microsoft/m365-agent-templates"]
-	path = upstream/microsoft/m365-agent-templates
+[submodule "reference/upstream/microsoft/m365-agent-templates"]
+	path = reference/upstream/microsoft/m365-agent-templates
 	url = https://github.com/microsoft/m365-agent-templates.git
 	shallow = true
-[submodule "upstream/microsoft/mcp"]
-	path = upstream/microsoft/mcp
+[submodule "reference/upstream/microsoft/mcp"]
+	path = reference/upstream/microsoft/mcp
 	url = https://github.com/microsoft/mcp.git
 	shallow = true
-[submodule "upstream/microsoft/mcp-for-beginners"]
-	path = upstream/microsoft/mcp-for-beginners
+[submodule "reference/upstream/microsoft/mcp-for-beginners"]
+	path = reference/upstream/microsoft/mcp-for-beginners
 	url = https://github.com/microsoft/mcp-for-beginners.git
 	shallow = true
-[submodule "upstream/microsoft/mcp-interactiveUI-samples"]
-	path = upstream/microsoft/mcp-interactiveUI-samples
+[submodule "reference/upstream/microsoft/mcp-interactiveUI-samples"]
+	path = reference/upstream/microsoft/mcp-interactiveUI-samples
 	url = https://github.com/microsoft/mcp-interactiveUI-samples.git
 	shallow = true
-[submodule "upstream/microsoft/skills"]
-	path = upstream/microsoft/skills
+[submodule "reference/upstream/microsoft/skills"]
+	path = reference/upstream/microsoft/skills
 	url = https://github.com/microsoft/skills.git
 	shallow = true
-[submodule "upstream/microsoft/skills-for-copilot-studio"]
-	path = upstream/microsoft/skills-for-copilot-studio
+[submodule "reference/upstream/microsoft/skills-for-copilot-studio"]
+	path = reference/upstream/microsoft/skills-for-copilot-studio
 	url = https://github.com/microsoft/skills-for-copilot-studio.git
 	shallow = true
-[submodule "upstream/microsoft/waza"]
-	path = upstream/microsoft/waza
+[submodule "reference/upstream/microsoft/waza"]
+	path = reference/upstream/microsoft/waza
 	url = https://github.com/microsoft/waza.git
 	shallow = true
-[submodule "upstream/microsoft/wiqd"]
-	path = upstream/microsoft/wiqd
+[submodule "reference/upstream/microsoft/wiqd"]
+	path = reference/upstream/microsoft/wiqd
 	url = https://github.com/microsoft/wiqd.git
+	shallow = true
+[submodule "bootstrap/templates/agent-openai-java-banking-assistant"]
+	path = bootstrap/templates/agent-openai-java-banking-assistant
+	url = https://github.com/Azure-Samples/agent-openai-java-banking-assistant.git
+	shallow = true
+[submodule "bootstrap/templates/assistant-data-openai-python-promptflow"]
+	path = bootstrap/templates/assistant-data-openai-python-promptflow
+	url = https://github.com/Azure-Samples/assistant-data-openai-python-promptflow.git
+	shallow = true
+[submodule "bootstrap/templates/azure-openai-chat-frontend"]
+	path = bootstrap/templates/azure-openai-chat-frontend
+	url = https://github.com/Azure-Samples/azure-openai-chat-frontend.git
+	shallow = true
+[submodule "bootstrap/blocks/azure-openai-starter"]
+	path = bootstrap/blocks/azure-openai-starter
+	url = https://github.com/Azure-Samples/azure-openai-starter.git
+	shallow = true
+[submodule "bootstrap/templates/azure-search-openai-demo"]
+	path = bootstrap/templates/azure-search-openai-demo
+	url = https://github.com/Azure-Samples/azure-search-openai-demo.git
+	shallow = true
+[submodule "bootstrap/templates/azure-search-openai-demo-csharp"]
+	path = bootstrap/templates/azure-search-openai-demo-csharp
+	url = https://github.com/Azure-Samples/azure-search-openai-demo-csharp.git
+	shallow = true
+[submodule "bootstrap/templates/azure-search-openai-demo-java"]
+	path = bootstrap/templates/azure-search-openai-demo-java
+	url = https://github.com/Azure-Samples/azure-search-openai-demo-java.git
+	shallow = true
+[submodule "bootstrap/templates/azure-search-openai-javascript"]
+	path = bootstrap/templates/azure-search-openai-javascript
+	url = https://github.com/Azure-Samples/azure-search-openai-javascript.git
+	shallow = true
+[submodule "bootstrap/templates/contoso-chat"]
+	path = bootstrap/templates/contoso-chat
+	url = https://github.com/Azure-Samples/contoso-chat.git
+	shallow = true
+[submodule "bootstrap/templates/contoso-chat-csharp-prompty"]
+	path = bootstrap/templates/contoso-chat-csharp-prompty
+	url = https://github.com/Azure-Samples/contoso-chat-csharp-prompty.git
+	shallow = true
+[submodule "bootstrap/templates/contoso-creative-writer"]
+	path = bootstrap/templates/contoso-creative-writer
+	url = https://github.com/Azure-Samples/contoso-creative-writer.git
+	shallow = true
+[submodule "bootstrap/blocks/openai-aca-lb"]
+	path = bootstrap/blocks/openai-aca-lb
+	url = https://github.com/Azure-Samples/openai-aca-lb.git
+	shallow = true
+[submodule "bootstrap/blocks/openai-apim-lb"]
+	path = bootstrap/blocks/openai-apim-lb
+	url = https://github.com/Azure-Samples/openai-apim-lb.git
+	shallow = true
+[submodule "bootstrap/templates/serverless-chat-langchainjs"]
+	path = bootstrap/templates/serverless-chat-langchainjs
+	url = https://github.com/Azure-Samples/serverless-chat-langchainjs.git
+	shallow = true
+[submodule "bootstrap/templates/summarization-openai-csharp-prompty"]
+	path = bootstrap/templates/summarization-openai-csharp-prompty
+	url = https://github.com/Azure-Samples/summarization-openai-csharp-prompty.git
+	shallow = true
+[submodule "bootstrap/templates/summarization-openai-python-promptflow"]
+	path = bootstrap/templates/summarization-openai-python-promptflow
+	url = https://github.com/Azure-Samples/summarization-openai-python-promptflow.git
 	shallow = true
