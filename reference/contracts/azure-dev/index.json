@@ -1,0 +1,29 @@
+{
+  "id": "azure-developer-cli-contracts",
+  "parent": "../../state.json",
+  "source": "Azure/azure-dev",
+  "revision": "e8318ba38e3a91411f6af0091c351f2e5e9787bf",
+  "observed": "2026-12-29",
+  "purpose": "Check project and AI extension shapes offline. Keep service availability and deployment as separate decisions.",
+  "entry": "schemas/v1.0/azure.yaml.json",
+  "algorithm": "git-blob-sha1",
+  "files": {
+    "LICENSE": "b12fb48c88fcfa95ddf73ddceb6addb0897f33ed",
+    "cli/azd/extensions/azure.ai.agents/schemas/Agent.json": "bf364c4332c474dc7d6ddc8970bb1600fcbb8b12",
+    "cli/azd/extensions/azure.ai.agents/schemas/Connection.json": "ba9c65e42adce4c493e99abbe90074ffca13fefc",
+    "cli/azd/extensions/azure.ai.agents/schemas/Deployment.json": "de370c7ea5c364d857d2b3f34ee615145ec2d1fd",
+    "cli/azd/extensions/azure.ai.agents/schemas/FileRef.json": "b004897250bbf210f94fe3da0e35d8cd877fbb60",
+    "cli/azd/extensions/azure.ai.agents/schemas/Routine.json": "c5559a3cb2a82960cd68d8251a728f73f3f36091",
+    "cli/azd/extensions/azure.ai.agents/schemas/Skill.json": "02b77b20c9bf577abd12b4aee6eea16829339716",
+    "cli/azd/extensions/azure.ai.agents/schemas/Toolbox.json": "5f08b37d4cbb87417a9ad10a92ab479e0124a25b",
+    "cli/azd/extensions/azure.ai.agents/schemas/azure.ai.agent.json": "de57286d14214dbda0c6e45fbe1d7125f566f10a",
+    "cli/azd/extensions/azure.ai.agents/schemas/microsoft.foundry.json": "362478cbcc7e153c0ac3e8f15a27291becf87088",
+    "cli/azd/extensions/azure.ai.connections/schemas/azure.ai.connection.json": "9358a20fd4c69bd98637efc3d2fad73dbdc498f0",
+    "cli/azd/extensions/azure.ai.evaluations/schemas/azure.ai.eval.json": "c5a45c3830fb11f4e03c276ee40037efb2d8a8a6",
+    "cli/azd/extensions/azure.ai.projects/schemas/azure.ai.project.json": "4097cdacda4580d23e281158808f65ae249208da",
+    "cli/azd/extensions/azure.ai.routines/schemas/azure.ai.routine.json": "676910985f9f078cb0d8ac1b5f22db2dbbaf9876",
+    "cli/azd/extensions/azure.ai.skills/schemas/azure.ai.skill.json": "8cccfc952e2b22a0a19c2325ccfe917c8e7e879a",
+    "cli/azd/extensions/azure.ai.toolboxes/schemas/azure.ai.toolbox.json": "96b9b0ef6638be3338ef3a6ac4270a882de60734",
+    "schemas/v1.0/azure.yaml.json": "5d8ff3ec0da73a04c5c0b211fae3944ef100a281"
+  }
+}

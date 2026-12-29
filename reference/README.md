@@ -4,6 +4,8 @@ This is the earlier collection of 39 Microsoft ecosystem sources and two GitHub 
 
 [Catalog](CATALOG.md) · [Learn skills](originals/MicrosoftDocs--Agent-Skills/skills) · [Skill creator](originals/MicrosoftDocs--mcp/skills/microsoft-skill-creator/SKILL.md) · [Licenses](ORIGINS.md) · [Maintenance](review.md)
 
+[Azure Developer CLI contracts](contracts/azure-dev/README.md) add the project schema and all fifteen referenced AI schema files as a separate, pinned reading copy.
+
 ## Contents
 
 | Location | Contents |

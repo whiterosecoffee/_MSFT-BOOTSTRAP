@@ -1,7 +1,7 @@
 {
   "id": "microsoft-reference",
   "parent": "../state.json",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "owner": "Repository maintainer",
   "branch": "main",
   "purpose": "Keep additional upstream references separate from the Learn applications.",
@@ -9,7 +9,7 @@
     "primary": "Preserve previous sources",
     "next": "Review revision changes in isolation"
   },
-  "status": "41 source pins, 90,325 paths and 315 bundled files preserved.",
+  "status": "The 41 earlier source pins are unchanged. A separate deployment reference contains 16 schema files.",
   "index": "CATALOG.md",
   "input": "Upstream repository and exact revision",
   "output": "Searchable code locations and verified files",
@@ -21,5 +21,14 @@
   "review": "review.md",
   "next": [
     "Review source drift separately from the application set."
+  ],
+  "contracts": [
+    {
+      "id": "azure-developer-cli-contracts",
+      "input": "Pinned azure.yaml schema and transitive AI extension schemas",
+      "output": "Individually verifiable deployment contracts for offline testing",
+      "status": "source reference only",
+      "ref": "contracts/azure-dev/index.json"
+    }
   ]
 }
