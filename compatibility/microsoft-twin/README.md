@@ -4,6 +4,12 @@
 
 [Architecture and component map](feature-design.md) · [Model](model.json) · [Case and handoffs](case.json) · [Browser evidence](results.json) · [Feedback](exchange.json) · [Audit](audit.json)
 
+## Find a reusable Microsoft element
+
+The [component guide](components/guide.md) links all 13 applications and six building-block listings to code, then maps agent types and deployment schemas. [Compare consumer requirements](components/feature-design.md) before copying an agent definition.
+
+The [original handoff](handoff.json) and [rehearsal](rehearsal.json) are historical evidence for the recorded writer version. A stricter reader can reject its relationship types and scalar pointers. Validate a fresh projection against the receiving index before admission.
+
 ## Start with the decision
 
 | To answer | Start here | What to follow |

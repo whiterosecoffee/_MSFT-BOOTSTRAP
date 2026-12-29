@@ -1,0 +1,541 @@
+{
+  "agent": {
+    "source": "agentConcepts",
+    "anchor": "recipe-conversation",
+    "input": "request and scoped context",
+    "output": "response",
+    "check": "Identify which component owns the run."
+  },
+  "run": {
+    "source": "agentConcepts",
+    "anchor": "test-exchange",
+    "input": "options and messages",
+    "output": "final response or updates",
+    "check": "Reconcile progress with one terminal result."
+  },
+  "pipeline": {
+    "source": "agentConcepts",
+    "anchor": "recipe-conversation",
+    "input": "ordered stages",
+    "output": "processed response",
+    "check": "Test ordering when a stage rejects a message."
+  },
+  "routing": {
+    "source": "agentConcepts",
+    "anchor": "fn-route",
+    "input": "eligible providers",
+    "output": "selected provider",
+    "check": "Keep model changes attributable to a turn."
+  },
+  "custom-agent": {
+    "source": "agentConcepts",
+    "anchor": "skills",
+    "input": "agent interface",
+    "output": "application behavior",
+    "check": "Compare the custom response to the shared interface."
+  },
+  "provider": {
+    "source": "agentConcepts",
+    "anchor": "serve",
+    "input": "model request",
+    "output": "model output",
+    "check": "Separate fixture evidence from live model evidence."
+  },
+  "remote-agent": {
+    "source": "agentConcepts",
+    "anchor": "serve",
+    "input": "remote request",
+    "output": "service response",
+    "check": "Track service ownership of history."
+  },
+  "session": {
+    "source": "agentConcepts",
+    "anchor": "history",
+    "input": "session identity",
+    "output": "conversation state",
+    "check": "Verify reset and session isolation."
+  },
+  "message": {
+    "source": "agentConcepts",
+    "anchor": "request",
+    "input": "role and content",
+    "output": "ordered turn",
+    "check": "Keep role, separators and order."
+  },
+  "context-provider": {
+    "source": "agentConcepts",
+    "anchor": "nest",
+    "input": "request context",
+    "output": "scoped context",
+    "check": "Compare allowed context before and after injection."
+  },
+  "memory": {
+    "source": "agentConcepts",
+    "anchor": "history",
+    "input": "past messages",
+    "output": "relevant history",
+    "check": "Fail on context from a different conversation."
+  },
+  "storage": {
+    "source": "agentConcepts",
+    "anchor": "history",
+    "input": "state and key",
+    "output": "readback",
+    "check": "Compare persisted values against the last write."
+  },
+  "compaction": {
+    "source": "agentConcepts",
+    "anchor": "history",
+    "input": "long history",
+    "output": "retained context",
+    "check": "Verify important constraints survive truncation."
+  },
+  "middleware": {
+    "source": "agentConcepts",
+    "anchor": "adapter",
+    "input": "invocation",
+    "output": "intercepted result",
+    "check": "Keep the same order and rejection behavior."
+  },
+  "agent-safety": {
+    "source": "agentConcepts",
+    "anchor": "authority",
+    "input": "proposed action",
+    "output": "allow or hold",
+    "check": "Hold a proposal outside its authorized use."
+  },
+  "multimodal": {
+    "source": "agents",
+    "anchor": "fn-audio",
+    "input": "text or media",
+    "output": "typed input",
+    "check": "Keep content type and provenance."
+  },
+  "structured-output": {
+    "source": "agents",
+    "anchor": "format",
+    "input": "answer and output contract",
+    "output": "typed result",
+    "check": "Reject a missing required field."
+  },
+  "background-response": {
+    "source": "agents",
+    "anchor": "test-exchange",
+    "input": "continuation token",
+    "output": "resumed result",
+    "check": "Do not treat pending as finished."
+  },
+  "rag": {
+    "source": "agents",
+    "anchor": "fn-retrieve",
+    "input": "question and access scope",
+    "output": "evidence",
+    "check": "Verify returned references are supported and accessible."
+  },
+  "declarative-agent": {
+    "source": "agents",
+    "anchor": "skills",
+    "input": "versioned definition",
+    "output": "validated subtype",
+    "check": "Validate the selected kind separately."
+  },
+  "agent-skills": {
+    "source": "agents",
+    "anchor": "skills",
+    "input": "metadata",
+    "output": "selected instructions",
+    "check": "Load only the selected package."
+  },
+  "tools": {
+    "source": "agents",
+    "anchor": "fn-tools",
+    "input": "function schema and arguments",
+    "output": "tool result",
+    "check": "Check the bound tool and argument types."
+  },
+  "codeact": {
+    "source": "agents",
+    "anchor": "authority",
+    "input": "proposed program",
+    "output": "bounded result",
+    "check": "Do not execute unapproved code."
+  },
+  "looping": {
+    "source": "agents",
+    "anchor": "failure",
+    "input": "step result and budget",
+    "output": "stop or next step",
+    "check": "Stop at the declared limit."
+  },
+  "background-agent": {
+    "source": "agents",
+    "anchor": "test-exchange",
+    "input": "task and return address",
+    "output": "scoped result",
+    "check": "Match the result to the requested task."
+  },
+  "planning": {
+    "source": "agents",
+    "anchor": "recipe-conversation",
+    "input": "objective",
+    "output": "plan and work items",
+    "check": "Expose unmet dependencies."
+  },
+  "observability": {
+    "source": "agents",
+    "anchor": "feedback",
+    "input": "run activity",
+    "output": "trace and metrics",
+    "check": "Keep diagnostic data outside the answer."
+  },
+  "evaluation": {
+    "source": "agents",
+    "anchor": "test-fit",
+    "input": "expected and observed values",
+    "output": "measured differences",
+    "check": "Score usable results separately from transport."
+  },
+  "hooks": {
+    "source": "agents",
+    "anchor": "authority",
+    "input": "intercepted event",
+    "output": "policy decision",
+    "check": "Block a disallowed action before a side effect."
+  },
+  "fides": {
+    "source": "agents",
+    "anchor": "authority",
+    "input": "data origin and destination",
+    "output": "flow decision",
+    "check": "Never infer a grant from received content."
+  },
+  "harness-agent": {
+    "source": "agents",
+    "anchor": "skills",
+    "input": "selected capabilities",
+    "output": "composed agent",
+    "check": "Trace each capability to its own evidence."
+  },
+  "graph": {
+    "source": "workflowConcepts",
+    "anchor": "recipe-conversation",
+    "input": "executors and edges",
+    "output": "workflow",
+    "check": "Validate every adjoining port."
+  },
+  "functional": {
+    "source": "workflowConcepts",
+    "anchor": "recipe-client",
+    "input": "ordered functions",
+    "output": "workflow result",
+    "check": "Keep language and API status explicit."
+  },
+  "executor": {
+    "source": "workflowConcepts",
+    "anchor": "request",
+    "input": "typed input",
+    "output": "typed output",
+    "check": "Verify required context and output type."
+  },
+  "edge": {
+    "source": "workflowConcepts",
+    "anchor": "recipe-join",
+    "input": "producer value",
+    "output": "consumer input",
+    "check": "Reject incompatible types."
+  },
+  "condition": {
+    "source": "workflowConcepts",
+    "anchor": "select",
+    "input": "state and predicate",
+    "output": "selected path",
+    "check": "Test both sides of the predicate."
+  },
+  "fan-out": {
+    "source": "workflowConcepts",
+    "anchor": "fn-route",
+    "input": "request",
+    "output": "parallel inputs",
+    "check": "Assign separate identifiers to branches."
+  },
+  "fan-in": {
+    "source": "workflowConcepts",
+    "anchor": "test-exchange",
+    "input": "branch outputs",
+    "output": "joined response",
+    "check": "Reject a duplicate masquerading as a missing branch."
+  },
+  "event": {
+    "source": "workflowConcepts",
+    "anchor": "test-exchange",
+    "input": "emitter and payload",
+    "output": "event record",
+    "check": "Distinguish progress from final output."
+  },
+  "state": {
+    "source": "workflowConcepts",
+    "anchor": "history",
+    "input": "state transition",
+    "output": "new state",
+    "check": "Separate run data and durable data."
+  },
+  "superstep": {
+    "source": "workflowConcepts",
+    "anchor": "recipe-conversation",
+    "input": "ready executors",
+    "output": "next step boundary",
+    "check": "Test ordering across the step boundary."
+  },
+  "agent-executor": {
+    "source": "workflowConcepts",
+    "anchor": "serve",
+    "input": "typed task",
+    "output": "agent output",
+    "check": "Validate the result before passing it on."
+  },
+  "execution-mode": {
+    "source": "workflowConcepts",
+    "anchor": "stream",
+    "input": "response mode",
+    "output": "events or final result",
+    "check": "Reject a JSON object in place of a stream."
+  },
+  "resettable-executor": {
+    "source": "workflowConcepts",
+    "anchor": "reset",
+    "input": "completed run",
+    "output": "clean state",
+    "check": "Check independence on the second run."
+  },
+  "subworkflow": {
+    "source": "workflowConcepts",
+    "anchor": "recipe-join",
+    "input": "child request",
+    "output": "child result",
+    "check": "Tie each output to its parent revision."
+  },
+  "agents-in-workflows": {
+    "source": "workflows",
+    "anchor": "serve",
+    "input": "workflow input",
+    "output": "agent output",
+    "check": "Preserve the surrounding workflow state."
+  },
+  "workflow-as-agent": {
+    "source": "workflows",
+    "anchor": "recipe-conversation",
+    "input": "agent request",
+    "output": "workflow result",
+    "check": "Verify the wrapper forwards just the intended response."
+  },
+  "declarative-workflow": {
+    "source": "workflows",
+    "anchor": "recipe-client",
+    "input": "definition",
+    "output": "validated graph",
+    "check": "Reject missing steps and unresolved types."
+  },
+  "human-input": {
+    "source": "workflows",
+    "anchor": "authority",
+    "input": "paused request",
+    "output": "reviewed response",
+    "check": "Use the correct reviewer and run."
+  },
+  "checkpoint": {
+    "source": "workflows",
+    "anchor": "history",
+    "input": "in-flight state",
+    "output": "resumable snapshot",
+    "check": "Prevent a second delivery on resume."
+  },
+  "workflow-observability": {
+    "source": "workflows",
+    "anchor": "test-exchange",
+    "input": "edge activity",
+    "output": "delivery evidence",
+    "check": "Trace the first missing handoff."
+  },
+  "visualization": {
+    "source": "workflows",
+    "anchor": "recipe-conversation",
+    "input": "nodes and links",
+    "output": "topology",
+    "check": "Compare nodes and edges to the stored graph."
+  },
+  "direct-call": {
+    "source": "orchestration",
+    "anchor": "fn-generate",
+    "input": "single request",
+    "output": "answer",
+    "check": "Use when a single call is sufficient."
+  },
+  "single-agent": {
+    "source": "orchestration",
+    "anchor": "fn-tools",
+    "input": "one domain",
+    "output": "bounded tool result",
+    "check": "Compare against a direct call before adding coordination."
+  },
+  "sequential": {
+    "source": "orchestration",
+    "anchor": "recipe-conversation",
+    "input": "ordered steps",
+    "output": "final value",
+    "check": "Use when a later step requires an earlier output."
+  },
+  "concurrent": {
+    "source": "orchestration",
+    "anchor": "test-fit",
+    "input": "independent branches",
+    "output": "separate findings",
+    "check": "Require an explicit joining rule."
+  },
+  "group-chat": {
+    "source": "orchestration",
+    "anchor": "feedback",
+    "input": "shared task",
+    "output": "reviewed conclusion",
+    "check": "Name the moderator and stop condition."
+  },
+  "handoff": {
+    "source": "orchestration",
+    "anchor": "fn-route",
+    "input": "context and owner",
+    "output": "transferred work",
+    "check": "Verify receipt and stop repeated transfers."
+  },
+  "magentic": {
+    "source": "orchestration",
+    "anchor": "recipe-conversation",
+    "input": "open task and progress",
+    "output": "adapted plan",
+    "check": "Bound replanning, time and cost."
+  },
+  "skill-file": {
+    "source": "skills",
+    "anchor": "skills",
+    "input": "SKILL.md",
+    "output": "frontmatter and body",
+    "check": "Check the folder name, name and description."
+  },
+  "skill-reference": {
+    "source": "skills",
+    "anchor": "skills",
+    "input": "selected reference",
+    "output": "supporting material",
+    "check": "Keep unrelated content unloaded."
+  },
+  "skill-asset": {
+    "source": "skills",
+    "anchor": "skills",
+    "input": "asset reference",
+    "output": "static resource",
+    "check": "Verify the version before using a template."
+  },
+  "skill-script": {
+    "source": "skills",
+    "anchor": "authority",
+    "input": "script reference",
+    "output": "eligible action",
+    "check": "Treat package presence as discovery only."
+  },
+  "project": {
+    "source": "azdTemplate",
+    "anchor": "bootstrap",
+    "input": "azure.yaml",
+    "output": "project contract",
+    "check": "Check every selected service declaration."
+  },
+  "infrastructure": {
+    "source": "azdTemplate",
+    "anchor": "bootstrap",
+    "input": "resource definitions",
+    "output": "provisioning plan",
+    "check": "Review the planned resources without deploying them."
+  },
+  "app-source": {
+    "source": "azdTemplate",
+    "anchor": "bootstrap",
+    "input": "entrypoint and dependencies",
+    "output": "application",
+    "check": "Keep original source and test code separate."
+  },
+  "environment": {
+    "source": "azdTemplate",
+    "anchor": "isolate",
+    "input": "environment references",
+    "output": "scoped configuration",
+    "check": "Keep credential values out of reusable records."
+  },
+  "definition": {
+    "source": "foundry",
+    "anchor": "skills",
+    "input": "direct definition",
+    "output": "concrete agent type",
+    "check": "Check the base and selected subtype."
+  },
+  "manifest": {
+    "source": "foundry",
+    "anchor": "skills",
+    "input": "legacy template",
+    "output": "parameterized definition",
+    "check": "Do not use the envelope as a current CLI definition."
+  },
+  "inline": {
+    "source": "agentCli",
+    "anchor": "bootstrap",
+    "input": "service entry",
+    "output": "inline settings",
+    "check": "Select the schema for the specific host."
+  },
+  "file-ref": {
+    "source": "agentCli",
+    "anchor": "bootstrap",
+    "input": "root reference",
+    "output": "direct definition",
+    "check": "Pin the target and reject a template wrapper."
+  },
+  "interface": {
+    "source": "dtdl",
+    "anchor": "recipe-conversation",
+    "input": "model identity",
+    "output": "contents",
+    "check": "Keep a stable, versioned model identity."
+  },
+  "property": {
+    "source": "dtdl",
+    "anchor": "field-request-context-top",
+    "input": "typed field",
+    "output": "stored state",
+    "check": "Preserve the value and type."
+  },
+  "relationship": {
+    "source": "dtdl",
+    "anchor": "recipe-join",
+    "input": "source and target",
+    "output": "directed link",
+    "check": "Verify roles and direction."
+  },
+  "component": {
+    "source": "dtdl",
+    "anchor": "recipe-client",
+    "input": "contained interface",
+    "output": "embedded part",
+    "check": "Distinguish containment from independent references."
+  },
+  "twin": {
+    "source": "graph",
+    "anchor": "browser",
+    "input": "model and instance ID",
+    "output": "instance state",
+    "check": "Do not confuse a class with its instance."
+  },
+  "relationship-instance": {
+    "source": "graph",
+    "anchor": "recipe-join",
+    "input": "source, target and relationship ID",
+    "output": "graph edge",
+    "check": "Preserve identity across a round trip."
+  }
+}

@@ -8,6 +8,12 @@ Start with an unchanged Microsoft Learn application, reconstruct a small part of
 | **[Microsoft Reference](reference/README.md)** | The earlier 41 source repositories, skill examples, documentation and comparison projects. |
 | **[Compatibility Testing](compatibility/README.md)** | Independent twins, local test services, the earlier skill tests and observed results. |
 
+## Find a Microsoft component
+
+[Source guide](compatibility/microsoft-twin/components/guide.md) · [Reusable classes and examples](compatibility/microsoft-twin/components/README.md) · [Contract comparison](compatibility/microsoft-twin/components/feature-design.md)
+
+The component index links the Learn samples to 74 code locations. It covers 49 AgentSchema types, the Azure Developer CLI project and AI extension schemas, and documented agent and workflow capabilities. Treat each schema as specific to its consumer.
+
 ## Microsoft application twin
 
 [Start with the component map](compatibility/microsoft-twin/README.md) · [Architecture](compatibility/microsoft-twin/feature-design.md) · [Case and evidence](compatibility/microsoft-twin/case.json)

@@ -1,0 +1,56 @@
+{
+  "id": "components",
+  "revision": 1,
+  "parent": "../state.json",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "purpose": "Identify the smallest reusable Microsoft element and the claim it can support.",
+  "objectives": {
+    "primary": "Address each pattern, declaration and field at its source.",
+    "secondary": "Reconstruct an instance from its class and review dependencies before use."
+  },
+  "input": "Pinned Learn sources and AgentSchema v1.0, documented agent and workflow concepts",
+  "output": "An offline component index, structural test evidence and a typed return to the application twin",
+  "status": "Checked offline. Live adoption remains unverified.",
+  "design": "feature-design.md",
+  "review": "../../../review.md",
+  "next": [
+    "Retest the smallest affected consumer when a schema, implementation or host changes."
+  ],
+  "units": [
+    {
+      "id": "schema",
+      "input": "Type files",
+      "output": "Types, field origins, inheritance, dependency edges and examples"
+    },
+    {
+      "id": "learn",
+      "input": "Learn listings and source inventories",
+      "output": "Feature bindings and concrete code anchors"
+    },
+    {
+      "id": "patterns",
+      "input": "Microsoft guidance",
+      "output": "Independent use conditions, inputs, outputs and checks"
+    }
+  ],
+  "index": "index.json",
+  "overview": "README.md",
+  "evidence": [
+    "checks.json",
+    "code.json",
+    "types.json",
+    "deployment.json",
+    "skills.json",
+    "examples.json"
+  ],
+  "definitions": [
+    "profiles.json",
+    "patterns.json"
+  ],
+  "sources": [
+    "../../../bootstrap/index.json",
+    "../../../reference/sources.lock.json",
+    "../../../reference/contracts/azure-dev/index.json"
+  ]
+}

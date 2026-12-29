@@ -1,11 +1,11 @@
 {
   "id": "microsoft-twin",
-  "version": 1,
+  "version": 2,
   "parent": "../state.json",
   "purpose": "Turn a requirement into a model whose behavior can be traced to the Microsoft implementation.",
   "owner": "Repository maintainer",
   "branch": "main",
-  "status": "Reassembled and tested locally. Two claims reopened. Owner registration outstanding.",
+  "status": "Bounded application and contract checks completed. Prior writer rehearsal applies only to its recorded revision. Two behavioral claims remain open.",
   "objectives": {
     "primary": "Connect components to intent and downstream consumers.",
     "immediate": "Compare A12 and A04 directly and with a model-defined adapter."
@@ -19,7 +19,8 @@
     "audit.json",
     "results.json",
     "exchange.json",
-    "rehearsal.json"
+    "rehearsal.json",
+    "components/checks.json"
   ],
   "planned": [
     {
@@ -45,5 +46,8 @@
   "next": [
     "Verify the handoff at its owning index before claiming registration.",
     "Compare a candidate rich reply against the original citation, suggestion and next request."
-  ]
+  ],
+  "children": {
+    "components": "components/state.json"
+  }
 }

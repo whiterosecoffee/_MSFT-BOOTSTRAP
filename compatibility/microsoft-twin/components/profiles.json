@@ -1,0 +1,637 @@
+{
+  "observed": "2026-12-29",
+  "authority": "Listings and example technologies come from Microsoft Learn. Source anchors, acceptance tests and associations are local analysis. Model labels are historical examples, not deployment defaults.",
+  "sources": {
+    "learn": "https://learn.microsoft.com/en-us/azure/developer/ai/intelligent-app-templates",
+    "agents": "https://learn.microsoft.com/en-us/agent-framework/agents/",
+    "agentConcepts": "https://learn.microsoft.com/en-us/agent-framework/concepts/agents/",
+    "workflows": "https://learn.microsoft.com/en-us/agent-framework/workflows/",
+    "workflowConcepts": "https://learn.microsoft.com/en-us/agent-framework/concepts/workflows/",
+    "orchestration": "https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns/",
+    "skills": "https://learn.microsoft.com/en-us/agent-framework/agents/skills?pivots=programming-language-python",
+    "foundry": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-yaml-reference",
+    "agentCli": "https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/cli-agent-development",
+    "azd": "https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/azd-schema",
+    "azdTemplate": "https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/make-azd-compatible",
+    "dtdl": "https://learn.microsoft.com/en-us/azure/digital-twins/concepts-models",
+    "graph": "https://learn.microsoft.com/en-us/azure/digital-twins/concepts-twins-graph"
+  },
+  "labels": {
+    "aca": "Azure Container Apps",
+    "fn": "Azure Functions",
+    "aoai": "Azure OpenAI",
+    "vision": "Azure Computer Vision",
+    "forms": "Azure Form Recognizer",
+    "search": "Azure AI Search",
+    "storage": "Azure Storage",
+    "g35": "GPT 3.5 Turbo",
+    "g4": "GPT 4",
+    "entra": "Microsoft Entra ID",
+    "mi": "Azure Managed Identity",
+    "monitor": "Azure Monitor",
+    "foundry": "Microsoft Foundry",
+    "sql": "Azure SQL",
+    "speech": "Speech to Text",
+    "summary": "Summarization",
+    "blob": "Azure Blob Storage",
+    "docs": "Azure Document Intelligence",
+    "o": "GPT-4o",
+    "mini": "GPT-4o mini",
+    "acr": "Azure Container Registry",
+    "k8s": "Azure Kubernetes",
+    "bing": "Bing Search",
+    "dalle": "DALL-E",
+    "prompty": "Prompty",
+    "cosmos": "Azure Cosmos DB",
+    "mir": "Managed Integration Runtime",
+    "ml": "Machine Learning service",
+    "app": "Azure App Service",
+    "aks": "Azure Kubernetes Service",
+    "insights": "Application Insights",
+    "bus": "Azure Service Bus",
+    "grid": "Azure Event Grid",
+    "swa": "Azure Static Web Apps",
+    "ada": "text-embedding-ada-002",
+    "mistral": "Mistral",
+    "ollama": "Ollama"
+  },
+  "listings": {
+    "a01": {
+      "hosts": [
+        "aca",
+        "fn"
+      ],
+      "technologies": [
+        "aoai",
+        "vision",
+        "forms",
+        "search",
+        "storage"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4"
+      ],
+      "anchors": [
+        [
+          "fn-capture",
+          "ReplyAsync"
+        ],
+        [
+          "fn-retrieve",
+          "QueryDocumentsAsync"
+        ],
+        [
+          "fn-generate",
+          "var answer = await chat.GetChatMessageContentAsync"
+        ],
+        [
+          "fn-display",
+          "new ChatAppResponse"
+        ]
+      ],
+      "check": "Compare the answer, sources and follow-up choices for the same query."
+    },
+    "a02": {
+      "hosts": [
+        "aca"
+      ],
+      "technologies": [
+        "aoai",
+        "entra",
+        "mi",
+        "monitor",
+        "search",
+        "foundry",
+        "sql",
+        "storage"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4"
+      ],
+      "anchors": [
+        [
+          "fn-customer",
+          "GetCustomerAsync"
+        ],
+        [
+          "fn-retrieve",
+          "RetrieveDocumentationAsync"
+        ],
+        [
+          "fn-generate",
+          "_chat.InvokeAsync"
+        ],
+        [
+          "feedback",
+          "GetEvaluationAsync"
+        ]
+      ],
+      "check": "Preserve customer context and score the response independently."
+    },
+    "a03": {
+      "hosts": [
+        "aca"
+      ],
+      "technologies": [
+        "speech",
+        "summary",
+        "aoai"
+      ],
+      "modelColumn": [
+        "g35"
+      ],
+      "anchors": [
+        [
+          "fn-summarize",
+          "GetResponseAsync"
+        ],
+        [
+          "fn-generate",
+          "_summarize.InvokeAsync"
+        ],
+        [
+          "feedback",
+          "GetEvaluationAsync"
+        ]
+      ],
+      "check": "The service accepts a problem string. Keep speech acquisition outside this service contract."
+    },
+    "a04": {
+      "hosts": [
+        "aca"
+      ],
+      "technologies": [
+        "aoai",
+        "search",
+        "blob",
+        "monitor",
+        "docs"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4",
+        "o",
+        "mini"
+      ],
+      "anchors": [
+        [
+          "request",
+          "@bp.route(\"/chat\""
+        ],
+        [
+          "select",
+          "@bp.route(\"/chat/stream\""
+        ],
+        [
+          "nest",
+          "context.get(\"overrides\""
+        ],
+        [
+          "serve",
+          "self.run_until_final_call"
+        ],
+        [
+          "translate",
+          "response.output_text.delta"
+        ]
+      ],
+      "check": "Check the settings received and the rendered text separately for streaming and JSON."
+    },
+    "a05": {
+      "hosts": [
+        "acr",
+        "k8s"
+      ],
+      "technologies": [
+        "aoai",
+        "bing",
+        "mi",
+        "monitor",
+        "search",
+        "foundry"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4",
+        "dalle"
+      ],
+      "anchors": [
+        [
+          "fn-capture",
+          "create_article"
+        ],
+        [
+          "fn-research",
+          "researcher.research"
+        ],
+        [
+          "fn-retrieve",
+          "product.find_products"
+        ],
+        [
+          "fn-compose",
+          "writer.write"
+        ],
+        [
+          "fn-revise",
+          "editor.edit"
+        ]
+      ],
+      "check": "Distinguish partial drafts from an accepted edit and check the review-loop exit."
+    },
+    "a06": {
+      "hosts": [
+        "aca"
+      ],
+      "technologies": [
+        "aoai",
+        "search",
+        "foundry",
+        "prompty",
+        "cosmos"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4",
+        "mir"
+      ],
+      "anchors": [
+        [
+          "fn-capture",
+          "create_response"
+        ],
+        [
+          "fn-customer",
+          "get_customer"
+        ],
+        [
+          "fn-retrieve",
+          "product.find_products"
+        ],
+        [
+          "fn-generate",
+          "prompty.execute"
+        ]
+      ],
+      "check": "Compare customer, documentation and prior turns at the prompt boundary."
+    },
+    "a07": {
+      "hosts": [
+        "aca"
+      ],
+      "technologies": [
+        "foundry",
+        "speech",
+        "prompty",
+        "mir"
+      ],
+      "modelColumn": [
+        "g35"
+      ],
+      "anchors": [
+        [
+          "fn-audio",
+          "process_input"
+        ],
+        [
+          "fn-transcribe",
+          "speech_to_text"
+        ],
+        [
+          "fn-summarize",
+          "text_to_summary"
+        ],
+        [
+          "fn-generate",
+          "Prompty.load"
+        ]
+      ],
+      "check": "Keep audio and text branches distinct and compare the issue reported in each."
+    },
+    "a08": {
+      "hosts": [
+        "ml"
+      ],
+      "technologies": [
+        "search",
+        "foundry",
+        "mir",
+        "aoai"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4"
+      ],
+      "anchors": [
+        [
+          "fn-capture",
+          "flow_entry_copilot_assistants"
+        ],
+        [
+          "fn-generate",
+          "chat_completion"
+        ],
+        [
+          "fn-tools",
+          "extensions.load"
+        ],
+        [
+          "recipe-conversation",
+          "orchestrator.run_loop"
+        ],
+        [
+          "fn-display",
+          "output_queue_iterate"
+        ]
+      ],
+      "check": "Distinguish queued replies and saved context from an actual provider stream."
+    },
+    "a09": {
+      "hosts": [
+        "app",
+        "aca",
+        "aks"
+      ],
+      "technologies": [
+        "aoai",
+        "search",
+        "docs",
+        "storage",
+        "insights",
+        "bus",
+        "grid"
+      ],
+      "modelColumn": [
+        "g35"
+      ],
+      "anchors": [
+        [
+          "request",
+          "/api/chat/stream"
+        ],
+        [
+          "history",
+          "convertToLangchain4J"
+        ],
+        [
+          "stream",
+          "langchain4JChatApproach.runStreaming"
+        ],
+        [
+          "fn-display",
+          "ResponseEntity<ChatAppResponse> chat("
+        ]
+      ],
+      "check": "Compare stream and JSON bodies and reject empty input."
+    },
+    "a10": {
+      "hosts": [
+        "aca"
+      ],
+      "technologies": [
+        "aoai",
+        "docs",
+        "storage",
+        "monitor"
+      ],
+      "modelColumn": [
+        "o",
+        "mini"
+      ],
+      "anchors": [
+        [
+          "fn-capture",
+          "openAIAsk"
+        ],
+        [
+          "history",
+          "chatHistory"
+        ],
+        [
+          "fn-route",
+          "supervisorAgent.invoke"
+        ],
+        [
+          "fn-display",
+          "generatedResponse"
+        ]
+      ],
+      "check": "Verify that the supervisor returns an appropriate final message without assuming any transaction executed."
+    },
+    "a11": {
+      "hosts": [
+        "aca",
+        "swa"
+      ],
+      "technologies": [
+        "aoai",
+        "search",
+        "storage",
+        "monitor"
+      ],
+      "modelColumn": [
+        "ada"
+      ],
+      "anchors": [
+        [
+          "request",
+          "fastify.post('/chat'"
+        ],
+        [
+          "stream",
+          "chatApproach.runWithStreaming"
+        ],
+        [
+          "fn-generate",
+          "chatApproach.run("
+        ],
+        [
+          "failure",
+          "reply.badRequest"
+        ]
+      ],
+      "check": "Check nonstreaming, streaming and unknown-approach outcomes independently."
+    },
+    "a12": {
+      "hosts": [
+        "swa"
+      ],
+      "technologies": [
+        "search",
+        "aoai"
+      ],
+      "modelColumn": [
+        "g35",
+        "g4"
+      ],
+      "anchors": [
+        [
+          "intake",
+          "handleQuestionInputClick"
+        ],
+        [
+          "history",
+          "history.map"
+        ],
+        [
+          "request",
+          "requestOptions.overrides"
+        ],
+        [
+          "reset",
+          "resetCurrentChat(event:"
+        ]
+      ],
+      "check": "Compare the rendered answer and next outgoing request after a reset."
+    },
+    "a13": {
+      "hosts": [
+        "swa",
+        "fn"
+      ],
+      "technologies": [
+        "search",
+        "aoai",
+        "cosmos",
+        "storage",
+        "mi"
+      ],
+      "modelColumn": [
+        "g4",
+        "mistral",
+        "ollama"
+      ],
+      "anchors": [
+        [
+          "fn-capture",
+          "request.json()"
+        ],
+        [
+          "fn-retrieve",
+          "retriever.invoke"
+        ],
+        [
+          "fn-generate",
+          "ragChainWithHistory.stream"
+        ],
+        [
+          "history",
+          "chatHistory.getContext"
+        ],
+        [
+          "stream",
+          "chats/stream"
+        ]
+      ],
+      "check": "Check persisted history and response chunks across consecutive requests."
+    },
+    "b01": {
+      "anchors": [
+        [
+          "block-aca-balance",
+          "YarpConfiguration"
+        ],
+        [
+          "fn-transport",
+          "InvokeAsync"
+        ],
+        [
+          "failure",
+          "ThrottlingHealthPolicy"
+        ]
+      ],
+      "check": "Under throttling, verify a healthy backend is selected and retry limits apply."
+    },
+    "b02": {
+      "anchors": [
+        [
+          "block-document-permissions",
+          "validate_access_token"
+        ],
+        [
+          "fn-retrieve",
+          "find_first_document"
+        ],
+        [
+          "authority",
+          "query_source_authorization"
+        ]
+      ],
+      "check": "Pair authorized and unauthorized synthetic users and compare eligible sources."
+    },
+    "b03": {
+      "anchors": [
+        [
+          "block-aca-balance",
+          "YarpConfiguration"
+        ],
+        [
+          "fn-transport",
+          "InvokeAsync"
+        ],
+        [
+          "failure",
+          "ThrottlingHealthPolicy"
+        ]
+      ],
+      "check": "Use the Python host integration. Keep the shared balancer identity distinct from B01."
+    },
+    "b04": {
+      "anchors": [
+        [
+          "block-load-test",
+          "ask_question"
+        ],
+        [
+          "fn-transport",
+          "self.client.post"
+        ],
+        [
+          "history",
+          "follow_up_question"
+        ]
+      ],
+      "check": "Measure quota, failures and latency for a follow-up load profile only when an environment is approved."
+    },
+    "b05": {
+      "anchors": [
+        [
+          "block-keyless",
+          "AzureDeveloperCliCredential("
+        ],
+        [
+          "authority",
+          "get_bearer_token_provider("
+        ],
+        [
+          "fn-generate",
+          "client.responses.create"
+        ],
+        [
+          "fn-display",
+          "print_response"
+        ]
+      ],
+      "check": "Verify credential selection with a local substitute. No live credentials."
+    },
+    "b06": {
+      "anchors": [
+        [
+          "block-apim-balance",
+          "<retry"
+        ],
+        [
+          "fn-route",
+          "<set-backend-service"
+        ],
+        [
+          "fn-transport",
+          "<forward-request"
+        ]
+      ],
+      "check": "Inspect retry and forwarding policy before pairing with an application."
+    }
+  }
+}

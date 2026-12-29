@@ -1,0 +1,114 @@
+{
+  "types": {
+    "types": 49,
+    "declared_properties": 143,
+    "property_paths": 176,
+    "references": 70,
+    "allOf_links": 23,
+    "valid_specimens": 49,
+    "wrong_shape_rejected": 49,
+    "required_deletions_rejected": 94,
+    "wrong_kinds_rejected": 24,
+    "prompt_fragments": {
+      "without_model": false,
+      "with_model": true
+    },
+    "missing_model": {
+      "manifest_shape": true,
+      "prompt_definition": false
+    },
+    "actual_deployment": false
+  },
+  "deployment": {
+    "schema_files": 16,
+    "named_definitions": 97,
+    "property_paths": 948,
+    "resolved_references": 172,
+    "deployment_files_passed": 16,
+    "missing_name_rejected": 16,
+    "small_service_fragments": {
+      "hosted": {
+        "azure.ai.agent": true,
+        "foundry_agent": true
+      },
+      "prompt": {
+        "azure.ai.agent": false,
+        "foundry_agent": true
+      },
+      "workflow": {
+        "azure.ai.agent": false,
+        "foundry_agent": false
+      },
+      "voice": {
+        "azure.ai.agent": false,
+        "foundry_agent": false
+      },
+      "prompt-voice": {
+        "azure.ai.agent": false,
+        "foundry_agent": false
+      },
+      "prompt_with_model": {
+        "azure.ai.agent": true,
+        "foundry_agent": false
+      }
+    },
+    "service_probe_scope": "Name and kind, instructions on prompts, model only when indicated. No CLI execution."
+  },
+  "code": {
+    "symbol_files": 72,
+    "deployment_files": 16,
+    "prompt_files": 5,
+    "configuration_paths": 628,
+    "bicep_declarations": 115,
+    "semantic_anchors": 74,
+    "symbols": 659,
+    "learn_listings": 19,
+    "repositories": 16,
+    "included_files": 185,
+    "structural_extract_files": 3,
+    "distinct_entrypoints": 42,
+    "by_kind": {
+      "class": 40,
+      "method": 158,
+      "field": 138,
+      "constructor": 6,
+      "property": 115,
+      "function": 67,
+      "binding": 113,
+      "alias": 5,
+      "interface": 17
+    }
+  },
+  "skills": {
+    "indexed_paths": 1422,
+    "distinct_blobs": 1325,
+    "headers_reviewed": 207,
+    "fields": {
+      "name": 207,
+      "description": 207,
+      "context": 3,
+      "compatibility": 205,
+      "metadata": 203,
+      "license": 2,
+      "allowed-tools": 1
+    },
+    "issues": 0,
+    "extensions": 3,
+    "activated": 0
+  },
+  "entries": 344,
+  "kinds": {
+    "application": 13,
+    "building-block": 6,
+    "learn-label": 37,
+    "pattern": 77,
+    "schema": 49,
+    "example": 49,
+    "deployment": 16,
+    "definition": 97
+  },
+  "original_objects": 225,
+  "original_links": 604,
+  "live_execution": false,
+  "source_only_apps": 11
+}

@@ -1,0 +1,125 @@
+{
+  "files": {
+    "azure-openai-starter/src/python/responses_example_entra.py": {
+      "blob": "fbbd263b850521731662d0fd211528ba7a2d557a",
+      "symbols": [
+        [
+          "function",
+          "main",
+          18,
+          74,
+          []
+        ],
+        [
+          "function",
+          "print_response",
+          77,
+          91,
+          [
+            "response"
+          ]
+        ]
+      ]
+    },
+    "azure-openai-starter/src/python/requirements.txt": {
+      "blob": "1b8165ea8623bb2d1acb2328c448d6ebc43b292e"
+    },
+    "azure-openai-starter/tests/test_python_credentials.py": {
+      "blob": "68b2b54e679ab391185d0502b947355cb89b4805",
+      "symbols": [
+        [
+          "binding",
+          "ROOT",
+          11,
+          11,
+          []
+        ],
+        [
+          "binding",
+          "TENANT",
+          12,
+          12,
+          []
+        ],
+        [
+          "binding",
+          "SAMPLES",
+          13,
+          13,
+          []
+        ],
+        [
+          "class",
+          "PythonCredentialTests",
+          16,
+          60,
+          []
+        ],
+        [
+          "method",
+          "PythonCredentialTests.run_sample",
+          17,
+          41,
+          [
+            "self",
+            "stem",
+            "environment"
+          ]
+        ],
+        [
+          "method",
+          "PythonCredentialTests.test_tenant_is_passed_to_the_azd_credential",
+          43,
+          46,
+          [
+            "self"
+          ]
+        ],
+        [
+          "method",
+          "PythonCredentialTests.test_azd_credential_is_used_without_a_tenant",
+          48,
+          52,
+          [
+            "self"
+          ]
+        ],
+        [
+          "method",
+          "PythonCredentialTests.test_azure_token_credentials_does_not_change_the_credential",
+          54,
+          60,
+          [
+            "self"
+          ]
+        ]
+      ]
+    }
+  },
+  "locations": [
+    [
+      "block-keyless",
+      "AzureDeveloperCliCredential(",
+      "azure-openai-starter/src/python/responses_example_entra.py",
+      40
+    ],
+    [
+      "authority",
+      "get_bearer_token_provider(",
+      "azure-openai-starter/src/python/responses_example_entra.py",
+      43
+    ],
+    [
+      "fn-generate",
+      "client.responses.create",
+      "azure-openai-starter/src/python/responses_example_entra.py",
+      55
+    ],
+    [
+      "fn-display",
+      "print_response",
+      "azure-openai-starter/src/python/responses_example_entra.py",
+      61
+    ]
+  ]
+}

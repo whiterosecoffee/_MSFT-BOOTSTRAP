@@ -1,0 +1,229 @@
+{
+  "AgentDefinition": {
+    "kind": "prompt",
+    "name": "unbound"
+  },
+  "AgentManifest": {
+    "name": "review",
+    "displayName": "Local review",
+    "template": {
+      "kind": "prompt",
+      "name": "local-review",
+      "model": "unbound",
+      "instructions": "Compare the declared fields. Preserve missing evidence."
+    },
+    "parameters": {
+      "properties": []
+    },
+    "resources": []
+  },
+  "AnonymousConnection": {
+    "kind": "anonymous",
+    "authenticationMode": "user",
+    "endpoint": "unbound"
+  },
+  "ApiKeyConnection": {
+    "kind": "key",
+    "authenticationMode": "user",
+    "endpoint": "unbound",
+    "apiKey": "unbound"
+  },
+  "ArrayProperty": {
+    "kind": "array",
+    "items": {
+      "kind": "string"
+    }
+  },
+  "Binding": {
+    "input": "unbound"
+  },
+  "CodeConfiguration": {
+    "runtime": "unbound",
+    "entryPoint": "unbound"
+  },
+  "CodeInterpreterTool": {
+    "kind": "code_interpreter",
+    "fileIds": []
+  },
+  "Connection": {
+    "kind": "remote",
+    "authenticationMode": "user"
+  },
+  "ContainerAgent": {
+    "kind": "hosted",
+    "name": "local-host",
+    "protocols": [
+      {
+        "protocol": "responses",
+        "version": "v1"
+      }
+    ],
+    "resources": {
+      "cpu": "1",
+      "memory": "2Gi"
+    }
+  },
+  "ContainerResources": {
+    "cpu": "unbound",
+    "memory": "unbound"
+  },
+  "CustomTool": {
+    "kind": "*",
+    "connection": {
+      "kind": "remote",
+      "authenticationMode": "user"
+    },
+    "options": {}
+  },
+  "EnvironmentVariable": {
+    "value": "unbound"
+  },
+  "FileSearchTool": {
+    "kind": "file_search",
+    "connection": {
+      "kind": "remote",
+      "authenticationMode": "user"
+    },
+    "vectorStoreIds": []
+  },
+  "Format": {
+    "kind": "unbound"
+  },
+  "FoundryConnection": {
+    "kind": "foundry",
+    "authenticationMode": "user",
+    "endpoint": "unbound"
+  },
+  "FunctionTool": {
+    "kind": "function",
+    "parameters": {
+      "properties": {}
+    }
+  },
+  "McpServerApprovalMode": {
+    "kind": "always"
+  },
+  "McpServerToolAlwaysRequireApprovalMode": {
+    "kind": "always"
+  },
+  "McpServerToolNeverRequireApprovalMode": {
+    "kind": "never"
+  },
+  "McpServerToolSpecifyApprovalMode": {
+    "kind": "specify",
+    "alwaysRequireApprovalTools": [],
+    "neverRequireApprovalTools": []
+  },
+  "McpTool": {
+    "kind": "mcp",
+    "connection": {
+      "kind": "remote",
+      "authenticationMode": "user"
+    },
+    "serverName": "unbound",
+    "approvalMode": {
+      "kind": "always"
+    }
+  },
+  "Model": {
+    "id": "unbound"
+  },
+  "ModelOptions": {
+    "kind": "unbound"
+  },
+  "ModelResource": {
+    "kind": "model",
+    "id": "unbound"
+  },
+  "OAuthConnection": {
+    "kind": "oauth",
+    "authenticationMode": "user",
+    "endpoint": "unbound",
+    "clientId": "unbound",
+    "clientSecret": "unbound",
+    "tokenUrl": "unbound"
+  },
+  "ObjectProperty": {
+    "kind": "object",
+    "properties": {}
+  },
+  "OpenApiTool": {
+    "kind": "openapi",
+    "connection": {
+      "kind": "remote",
+      "authenticationMode": "user"
+    },
+    "specification": "unbound"
+  },
+  "Parser": {
+    "kind": "unbound"
+  },
+  "Policy": {
+    "type": "rai_policy"
+  },
+  "PromptAgent": {
+    "kind": "prompt",
+    "name": "local-review",
+    "model": "unbound",
+    "instructions": "Compare the declared fields. Preserve missing evidence."
+  },
+  "Property": {
+    "kind": "string"
+  },
+  "PropertySchema": {
+    "properties": {}
+  },
+  "ProtocolVersionRecord": {
+    "protocol": "responses",
+    "version": "unbound"
+  },
+  "RecordBinding": {},
+  "RecordEnvironmentVariable": {},
+  "RecordProperty": {},
+  "RecordResource": {},
+  "RecordTool": {},
+  "RecordUnknown": {},
+  "ReferenceConnection": {
+    "kind": "reference",
+    "authenticationMode": "user",
+    "name": "unbound"
+  },
+  "RemoteConnection": {
+    "kind": "remote",
+    "authenticationMode": "user",
+    "name": "unbound",
+    "endpoint": "unbound"
+  },
+  "Resource": {
+    "kind": "unbound"
+  },
+  "Template": {
+    "format": {
+      "kind": "unbound"
+    },
+    "parser": {
+      "kind": "unbound"
+    }
+  },
+  "Tool": {
+    "kind": "function"
+  },
+  "ToolResource": {
+    "kind": "tool",
+    "id": "unbound",
+    "options": {}
+  },
+  "ToolTypes": "function",
+  "WebSearchTool": {
+    "kind": "bing_search",
+    "connection": {
+      "kind": "remote",
+      "authenticationMode": "user"
+    }
+  },
+  "Workflow": {
+    "kind": "workflow",
+    "name": "local-review",
+    "trigger": {}
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "msft-bootstrap",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "parent": null,
   "owner": "Repository maintainer",
   "branch": "main",
@@ -25,7 +25,9 @@
     "experiment": "compatibility/twin-01/results.json",
     "model": "compatibility/microsoft-twin/model.json",
     "mapping": "compatibility/microsoft-twin/audit.json",
-    "feedback": "compatibility/microsoft-twin/exchange.json"
+    "feedback": "compatibility/microsoft-twin/exchange.json",
+    "components": "compatibility/microsoft-twin/components/index.json",
+    "contracts": "compatibility/microsoft-twin/components/checks.json"
   },
   "next": [
     "Protect source references and follow-up actions in the A04 to A12 test.",
