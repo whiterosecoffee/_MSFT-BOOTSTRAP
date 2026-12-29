@@ -1,0 +1,3742 @@
+{
+  "incoming": {
+    "system": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "parent",
+        "preserve"
+      ],
+      [
+        "parent",
+        "isolate"
+      ],
+      [
+        "parent",
+        "feedback"
+      ],
+      [
+        "parent",
+        "authority"
+      ]
+    ],
+    "bootstrap": [
+      [
+        "parent",
+        "fn-capture"
+      ],
+      [
+        "parent",
+        "fn-retrieve"
+      ],
+      [
+        "parent",
+        "fn-generate"
+      ],
+      [
+        "parent",
+        "fn-display"
+      ],
+      [
+        "parent",
+        "fn-customer"
+      ],
+      [
+        "parent",
+        "fn-audio"
+      ],
+      [
+        "parent",
+        "fn-transcribe"
+      ],
+      [
+        "parent",
+        "fn-summarize"
+      ],
+      [
+        "parent",
+        "fn-research"
+      ],
+      [
+        "parent",
+        "fn-compose"
+      ],
+      [
+        "parent",
+        "fn-revise"
+      ],
+      [
+        "parent",
+        "fn-tools"
+      ],
+      [
+        "parent",
+        "fn-route"
+      ],
+      [
+        "parent",
+        "fn-history"
+      ],
+      [
+        "parent",
+        "fn-transport"
+      ],
+      [
+        "parent",
+        "goal-rag"
+      ],
+      [
+        "parent",
+        "goal-retail"
+      ],
+      [
+        "parent",
+        "goal-field"
+      ],
+      [
+        "parent",
+        "goal-writer"
+      ],
+      [
+        "parent",
+        "goal-analytics"
+      ],
+      [
+        "parent",
+        "goal-banking"
+      ],
+      [
+        "parent",
+        "goal-client"
+      ],
+      [
+        "parent",
+        "goal-serverless"
+      ],
+      [
+        "parent",
+        "src-openai-aca-lb"
+      ],
+      [
+        "parent",
+        "src-azure-openai-starter"
+      ],
+      [
+        "parent",
+        "src-openai-apim-lb"
+      ],
+      [
+        "parent",
+        "src-azure-search-openai-demo-csharp"
+      ],
+      [
+        "parent",
+        "src-contoso-chat-csharp-prompty"
+      ],
+      [
+        "parent",
+        "src-summarization-openai-csharp-prompty"
+      ],
+      [
+        "parent",
+        "src-azure-search-openai-demo"
+      ],
+      [
+        "parent",
+        "src-contoso-creative-writer"
+      ],
+      [
+        "parent",
+        "src-contoso-chat"
+      ],
+      [
+        "parent",
+        "src-summarization-openai-python-promptflow"
+      ],
+      [
+        "parent",
+        "src-assistant-data-openai-python-promptflow"
+      ],
+      [
+        "parent",
+        "src-azure-search-openai-demo-java"
+      ],
+      [
+        "parent",
+        "src-agent-openai-java-banking-assistant"
+      ],
+      [
+        "parent",
+        "src-azure-search-openai-javascript"
+      ],
+      [
+        "parent",
+        "src-azure-openai-chat-frontend"
+      ],
+      [
+        "parent",
+        "src-serverless-chat-langchainjs"
+      ],
+      [
+        "parent",
+        "block-aca-balance"
+      ],
+      [
+        "parent",
+        "block-document-permissions"
+      ],
+      [
+        "parent",
+        "block-load-test"
+      ],
+      [
+        "parent",
+        "block-keyless"
+      ],
+      [
+        "parent",
+        "block-apim-balance"
+      ],
+      [
+        "depends_on",
+        "control"
+      ]
+    ],
+    "reference": [
+      [
+        "parent",
+        "ref-microsoftdocs-mcp"
+      ],
+      [
+        "parent",
+        "ref-microsoftdocs-agent-skills"
+      ],
+      [
+        "parent",
+        "ref-microsoft-skills"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agent-framework"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agentschema"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agent-framework-samples"
+      ],
+      [
+        "parent",
+        "ref-microsoft-waza"
+      ],
+      [
+        "parent",
+        "ref-microsoft-hve-core"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agentic-agile-template"
+      ],
+      [
+        "parent",
+        "ref-officedev-microsoft-365-agents-toolkit"
+      ],
+      [
+        "parent",
+        "ref-microsoft-m365-agent-templates"
+      ],
+      [
+        "parent",
+        "ref-microsoft-azure-skills"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-azd-ai-starter-basic"
+      ],
+      [
+        "parent",
+        "ref-azure-azure-sdk-for-python"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-agent-skills-dotnet-demo"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-app-service-agentic-5bb2e69e"
+      ],
+      [
+        "parent",
+        "ref-microsoft-ai-agents-for-beginners"
+      ],
+      [
+        "parent",
+        "ref-github-spec-kit"
+      ],
+      [
+        "parent",
+        "ref-github-awesome-copilot"
+      ],
+      [
+        "parent",
+        "ref-microsoft-mcp-interactiveui-samples"
+      ],
+      [
+        "parent",
+        "ref-microsoft-skills-for-copilot-studio"
+      ],
+      [
+        "parent",
+        "ref-microsoft-mcp-for-beginners"
+      ],
+      [
+        "parent",
+        "ref-azure-opendigitaltwins-dtdl"
+      ],
+      [
+        "parent",
+        "ref-microsoft-graphrag"
+      ],
+      [
+        "parent",
+        "ref-microsoft-adaptivecards"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agent365-samples"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agents"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-digital-twins-samples"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agents-for-js"
+      ],
+      [
+        "parent",
+        "ref-azure-opendigitaltwins-building"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-remote-mcp-function-37f8060e"
+      ],
+      [
+        "parent",
+        "ref-microsoft-wiqd"
+      ],
+      [
+        "parent",
+        "ref-microsoft-fabric-samples"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-azure-ai-content-un-2984f53b"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-azure-ai-content-un-18fb5781"
+      ],
+      [
+        "parent",
+        "ref-microsoft-foundry-dev-tools"
+      ],
+      [
+        "parent",
+        "ref-microsoft-mcp"
+      ],
+      [
+        "parent",
+        "ref-microsoft-cat-agent-skills"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-ai-gateway"
+      ],
+      [
+        "parent",
+        "ref-azure-samples-azureai-samples"
+      ],
+      [
+        "parent",
+        "ref-microsoft-agent365-devtools"
+      ],
+      [
+        "depends_on",
+        "skills"
+      ],
+      [
+        "depends_on",
+        "test-clean"
+      ]
+    ],
+    "compatibility": [
+      [
+        "parent",
+        "control"
+      ],
+      [
+        "parent",
+        "skills"
+      ],
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "parent",
+        "interface"
+      ],
+      [
+        "parent",
+        "adapter"
+      ],
+      [
+        "parent",
+        "recipe-client"
+      ],
+      [
+        "parent",
+        "recipe-join"
+      ],
+      [
+        "parent",
+        "recipe-conversation"
+      ],
+      [
+        "parent",
+        "test-clean"
+      ],
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "parent",
+        "test-raw"
+      ],
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "parent",
+        "test-recorded"
+      ],
+      [
+        "parent",
+        "test-exchange"
+      ]
+    ],
+    "preserve": [
+      [
+        "depends_on",
+        "src-openai-aca-lb"
+      ],
+      [
+        "depends_on",
+        "src-azure-openai-starter"
+      ],
+      [
+        "depends_on",
+        "src-openai-apim-lb"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo-csharp"
+      ],
+      [
+        "depends_on",
+        "src-contoso-chat-csharp-prompty"
+      ],
+      [
+        "depends_on",
+        "src-summarization-openai-csharp-prompty"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo"
+      ],
+      [
+        "depends_on",
+        "src-contoso-creative-writer"
+      ],
+      [
+        "depends_on",
+        "src-contoso-chat"
+      ],
+      [
+        "depends_on",
+        "src-summarization-openai-python-promptflow"
+      ],
+      [
+        "depends_on",
+        "src-assistant-data-openai-python-promptflow"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo-java"
+      ],
+      [
+        "depends_on",
+        "src-agent-openai-java-banking-assistant"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-javascript"
+      ],
+      [
+        "depends_on",
+        "src-azure-openai-chat-frontend"
+      ],
+      [
+        "depends_on",
+        "src-serverless-chat-langchainjs"
+      ],
+      [
+        "depends_on",
+        "ref-microsoftdocs-mcp"
+      ],
+      [
+        "depends_on",
+        "ref-microsoftdocs-agent-skills"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-skills"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agent-framework"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agentschema"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agent-framework-samples"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-waza"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-hve-core"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agentic-agile-template"
+      ],
+      [
+        "depends_on",
+        "ref-officedev-microsoft-365-agents-toolkit"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-m365-agent-templates"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-azure-skills"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-azd-ai-starter-basic"
+      ],
+      [
+        "depends_on",
+        "ref-azure-azure-sdk-for-python"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-agent-skills-dotnet-demo"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-app-service-agentic-5bb2e69e"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-ai-agents-for-beginners"
+      ],
+      [
+        "depends_on",
+        "ref-github-spec-kit"
+      ],
+      [
+        "depends_on",
+        "ref-github-awesome-copilot"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-mcp-interactiveui-samples"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-skills-for-copilot-studio"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-mcp-for-beginners"
+      ],
+      [
+        "depends_on",
+        "ref-azure-opendigitaltwins-dtdl"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-graphrag"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-adaptivecards"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agent365-samples"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agents"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-digital-twins-samples"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agents-for-js"
+      ],
+      [
+        "depends_on",
+        "ref-azure-opendigitaltwins-building"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-remote-mcp-function-37f8060e"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-wiqd"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-fabric-samples"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-azure-ai-content-un-2984f53b"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-azure-ai-content-un-18fb5781"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-foundry-dev-tools"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-mcp"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-cat-agent-skills"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-ai-gateway"
+      ],
+      [
+        "depends_on",
+        "ref-azure-samples-azureai-samples"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agent365-devtools"
+      ],
+      [
+        "depends_on",
+        "control"
+      ]
+    ],
+    "isolate": [
+      [
+        "depends_on",
+        "browser"
+      ]
+    ],
+    "feedback": [
+      [
+        "depends_on",
+        "test-exchange"
+      ]
+    ],
+    "authority": [
+      [
+        "depends_on",
+        "adapter"
+      ]
+    ],
+    "fn-capture": [
+      [
+        "depends_on",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "goal-retail"
+      ],
+      [
+        "depends_on",
+        "goal-analytics"
+      ],
+      [
+        "depends_on",
+        "goal-banking"
+      ],
+      [
+        "depends_on",
+        "goal-client"
+      ],
+      [
+        "depends_on",
+        "goal-serverless"
+      ],
+      [
+        "maps_to",
+        "a01"
+      ],
+      [
+        "maps_to",
+        "a02"
+      ],
+      [
+        "maps_to",
+        "a04"
+      ],
+      [
+        "maps_to",
+        "a06"
+      ],
+      [
+        "maps_to",
+        "a08"
+      ],
+      [
+        "maps_to",
+        "a09"
+      ],
+      [
+        "maps_to",
+        "a10"
+      ],
+      [
+        "maps_to",
+        "a11"
+      ],
+      [
+        "maps_to",
+        "a12"
+      ],
+      [
+        "maps_to",
+        "a13"
+      ],
+      [
+        "implements",
+        "intake"
+      ]
+    ],
+    "fn-retrieve": [
+      [
+        "depends_on",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "goal-retail"
+      ],
+      [
+        "depends_on",
+        "goal-serverless"
+      ],
+      [
+        "maps_to",
+        "a01"
+      ],
+      [
+        "maps_to",
+        "a02"
+      ],
+      [
+        "maps_to",
+        "a04"
+      ],
+      [
+        "maps_to",
+        "a06"
+      ],
+      [
+        "maps_to",
+        "a09"
+      ],
+      [
+        "maps_to",
+        "a11"
+      ],
+      [
+        "maps_to",
+        "a13"
+      ]
+    ],
+    "fn-generate": [
+      [
+        "depends_on",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "goal-retail"
+      ],
+      [
+        "depends_on",
+        "goal-analytics"
+      ],
+      [
+        "depends_on",
+        "goal-banking"
+      ],
+      [
+        "depends_on",
+        "goal-serverless"
+      ],
+      [
+        "maps_to",
+        "a01"
+      ],
+      [
+        "maps_to",
+        "a02"
+      ],
+      [
+        "maps_to",
+        "a04"
+      ],
+      [
+        "maps_to",
+        "a06"
+      ],
+      [
+        "maps_to",
+        "a08"
+      ],
+      [
+        "maps_to",
+        "a09"
+      ],
+      [
+        "maps_to",
+        "a10"
+      ],
+      [
+        "maps_to",
+        "a11"
+      ],
+      [
+        "maps_to",
+        "a13"
+      ]
+    ],
+    "fn-display": [
+      [
+        "depends_on",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "goal-client"
+      ],
+      [
+        "depends_on",
+        "goal-serverless"
+      ],
+      [
+        "maps_to",
+        "a01"
+      ],
+      [
+        "maps_to",
+        "a04"
+      ],
+      [
+        "maps_to",
+        "a09"
+      ],
+      [
+        "maps_to",
+        "a11"
+      ],
+      [
+        "maps_to",
+        "a12"
+      ],
+      [
+        "maps_to",
+        "a13"
+      ],
+      [
+        "implements",
+        "format"
+      ],
+      [
+        "implements",
+        "failure"
+      ]
+    ],
+    "fn-customer": [
+      [
+        "depends_on",
+        "goal-retail"
+      ],
+      [
+        "maps_to",
+        "a02"
+      ],
+      [
+        "maps_to",
+        "a06"
+      ]
+    ],
+    "fn-audio": [
+      [
+        "depends_on",
+        "goal-field"
+      ],
+      [
+        "maps_to",
+        "a03"
+      ],
+      [
+        "maps_to",
+        "a07"
+      ]
+    ],
+    "fn-transcribe": [
+      [
+        "depends_on",
+        "goal-field"
+      ],
+      [
+        "maps_to",
+        "a03"
+      ],
+      [
+        "maps_to",
+        "a07"
+      ]
+    ],
+    "fn-summarize": [
+      [
+        "depends_on",
+        "goal-field"
+      ],
+      [
+        "maps_to",
+        "a03"
+      ],
+      [
+        "maps_to",
+        "a07"
+      ]
+    ],
+    "fn-research": [
+      [
+        "depends_on",
+        "goal-writer"
+      ],
+      [
+        "maps_to",
+        "a05"
+      ]
+    ],
+    "fn-compose": [
+      [
+        "depends_on",
+        "goal-writer"
+      ],
+      [
+        "maps_to",
+        "a05"
+      ]
+    ],
+    "fn-revise": [
+      [
+        "depends_on",
+        "goal-writer"
+      ],
+      [
+        "maps_to",
+        "a05"
+      ]
+    ],
+    "fn-tools": [
+      [
+        "depends_on",
+        "goal-analytics"
+      ],
+      [
+        "depends_on",
+        "goal-banking"
+      ],
+      [
+        "maps_to",
+        "a08"
+      ],
+      [
+        "maps_to",
+        "a10"
+      ]
+    ],
+    "fn-route": [
+      [
+        "depends_on",
+        "goal-banking"
+      ],
+      [
+        "maps_to",
+        "a10"
+      ]
+    ],
+    "fn-history": [
+      [
+        "depends_on",
+        "goal-client"
+      ],
+      [
+        "depends_on",
+        "goal-serverless"
+      ],
+      [
+        "maps_to",
+        "a12"
+      ],
+      [
+        "maps_to",
+        "a13"
+      ],
+      [
+        "implements",
+        "history"
+      ],
+      [
+        "implements",
+        "reset"
+      ]
+    ],
+    "fn-transport": [
+      [
+        "depends_on",
+        "goal-client"
+      ],
+      [
+        "maps_to",
+        "a12"
+      ],
+      [
+        "implements",
+        "request"
+      ],
+      [
+        "implements",
+        "stream"
+      ],
+      [
+        "implements",
+        "select"
+      ],
+      [
+        "implements",
+        "nest"
+      ],
+      [
+        "implements",
+        "serve"
+      ],
+      [
+        "implements",
+        "translate"
+      ]
+    ],
+    "goal-rag": [
+      [
+        "parent",
+        "a01"
+      ],
+      [
+        "parent",
+        "a04"
+      ],
+      [
+        "parent",
+        "a09"
+      ],
+      [
+        "parent",
+        "a11"
+      ]
+    ],
+    "goal-retail": [
+      [
+        "parent",
+        "a02"
+      ],
+      [
+        "parent",
+        "a06"
+      ]
+    ],
+    "goal-field": [
+      [
+        "parent",
+        "a03"
+      ],
+      [
+        "parent",
+        "a07"
+      ]
+    ],
+    "goal-writer": [
+      [
+        "parent",
+        "a05"
+      ]
+    ],
+    "goal-analytics": [
+      [
+        "parent",
+        "a08"
+      ]
+    ],
+    "goal-banking": [
+      [
+        "parent",
+        "a10"
+      ]
+    ],
+    "goal-client": [
+      [
+        "parent",
+        "a12"
+      ]
+    ],
+    "goal-serverless": [
+      [
+        "parent",
+        "a13"
+      ]
+    ],
+    "src-openai-aca-lb": [
+      [
+        "depends_on",
+        "b01"
+      ],
+      [
+        "depends_on",
+        "b03"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-azure-openai-starter": [
+      [
+        "depends_on",
+        "b05"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-openai-apim-lb": [
+      [
+        "depends_on",
+        "b06"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-azure-search-openai-demo-csharp": [
+      [
+        "depends_on",
+        "a01"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-contoso-chat-csharp-prompty": [
+      [
+        "depends_on",
+        "a02"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-summarization-openai-csharp-prompty": [
+      [
+        "depends_on",
+        "a03"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-azure-search-openai-demo": [
+      [
+        "depends_on",
+        "a04"
+      ],
+      [
+        "depends_on",
+        "b02"
+      ],
+      [
+        "depends_on",
+        "b04"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-contoso-creative-writer": [
+      [
+        "depends_on",
+        "a05"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-contoso-chat": [
+      [
+        "depends_on",
+        "a06"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-summarization-openai-python-promptflow": [
+      [
+        "depends_on",
+        "a07"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-assistant-data-openai-python-promptflow": [
+      [
+        "depends_on",
+        "a08"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-azure-search-openai-demo-java": [
+      [
+        "depends_on",
+        "a09"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-agent-openai-java-banking-assistant": [
+      [
+        "depends_on",
+        "a10"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-azure-search-openai-javascript": [
+      [
+        "depends_on",
+        "a11"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-azure-openai-chat-frontend": [
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "src-serverless-chat-langchainjs": [
+      [
+        "depends_on",
+        "a13"
+      ],
+      [
+        "depends_on",
+        "learn-check"
+      ]
+    ],
+    "ref-microsoftdocs-mcp": [],
+    "ref-microsoftdocs-agent-skills": [],
+    "ref-microsoft-skills": [],
+    "ref-microsoft-agent-framework": [
+      [
+        "depends_on",
+        "skills"
+      ]
+    ],
+    "ref-microsoft-agentschema": [],
+    "ref-microsoft-agent-framework-samples": [],
+    "ref-microsoft-waza": [],
+    "ref-microsoft-hve-core": [],
+    "ref-microsoft-agentic-agile-template": [],
+    "ref-officedev-microsoft-365-agents-toolkit": [],
+    "ref-microsoft-m365-agent-templates": [],
+    "ref-microsoft-azure-skills": [],
+    "ref-azure-samples-azd-ai-starter-basic": [],
+    "ref-azure-azure-sdk-for-python": [],
+    "ref-azure-samples-agent-skills-dotnet-demo": [],
+    "ref-azure-samples-app-service-agentic-5bb2e69e": [],
+    "ref-microsoft-ai-agents-for-beginners": [],
+    "ref-github-spec-kit": [],
+    "ref-github-awesome-copilot": [],
+    "ref-microsoft-mcp-interactiveui-samples": [],
+    "ref-microsoft-skills-for-copilot-studio": [],
+    "ref-microsoft-mcp-for-beginners": [],
+    "ref-azure-opendigitaltwins-dtdl": [],
+    "ref-microsoft-graphrag": [],
+    "ref-microsoft-adaptivecards": [],
+    "ref-microsoft-agent365-samples": [],
+    "ref-microsoft-agents": [],
+    "ref-azure-samples-digital-twins-samples": [],
+    "ref-microsoft-agents-for-js": [],
+    "ref-azure-opendigitaltwins-building": [],
+    "ref-azure-samples-remote-mcp-function-37f8060e": [],
+    "ref-microsoft-wiqd": [],
+    "ref-microsoft-fabric-samples": [],
+    "ref-azure-samples-azure-ai-content-un-2984f53b": [],
+    "ref-azure-samples-azure-ai-content-un-18fb5781": [],
+    "ref-microsoft-foundry-dev-tools": [],
+    "ref-microsoft-mcp": [],
+    "ref-microsoft-cat-agent-skills": [],
+    "ref-azure-samples-ai-gateway": [],
+    "ref-azure-samples-azureai-samples": [],
+    "ref-microsoft-agent365-devtools": [],
+    "a01": [
+      [
+        "parent",
+        "guide-a01"
+      ],
+      [
+        "supports",
+        "guide-a01"
+      ],
+      [
+        "depends_on",
+        "b01"
+      ]
+    ],
+    "guide-a01": [],
+    "a02": [],
+    "a03": [],
+    "a04": [
+      [
+        "parent",
+        "guide-a04"
+      ],
+      [
+        "supports",
+        "guide-a04"
+      ],
+      [
+        "depends_on",
+        "b02"
+      ],
+      [
+        "depends_on",
+        "b03"
+      ],
+      [
+        "depends_on",
+        "b04"
+      ],
+      [
+        "depends_on",
+        "interface"
+      ],
+      [
+        "depends_on",
+        "field-select-method"
+      ],
+      [
+        "depends_on",
+        "field-select-from"
+      ],
+      [
+        "depends_on",
+        "field-select-to"
+      ],
+      [
+        "depends_on",
+        "field-select-stream"
+      ],
+      [
+        "depends_on",
+        "select"
+      ],
+      [
+        "depends_on",
+        "field-nest-into"
+      ],
+      [
+        "depends_on",
+        "field-nest-allow"
+      ],
+      [
+        "depends_on",
+        "field-nest-ignoredefaults"
+      ],
+      [
+        "depends_on",
+        "nest"
+      ],
+      [
+        "depends_on",
+        "field-serve-contenttype"
+      ],
+      [
+        "depends_on",
+        "serve"
+      ],
+      [
+        "depends_on",
+        "field-translate-context"
+      ],
+      [
+        "depends_on",
+        "field-translate-text"
+      ],
+      [
+        "depends_on",
+        "field-translate-field"
+      ],
+      [
+        "depends_on",
+        "field-translate-destination"
+      ],
+      [
+        "depends_on",
+        "field-translate-followups"
+      ],
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "guide-a04": [],
+    "a05": [],
+    "a06": [],
+    "a07": [],
+    "a08": [],
+    "a09": [
+      [
+        "parent",
+        "guide-a09"
+      ],
+      [
+        "supports",
+        "guide-a09"
+      ]
+    ],
+    "guide-a09": [],
+    "a10": [],
+    "a11": [
+      [
+        "parent",
+        "guide-a11"
+      ],
+      [
+        "supports",
+        "guide-a11"
+      ],
+      [
+        "depends_on",
+        "b06"
+      ]
+    ],
+    "guide-a11": [],
+    "a12": [
+      [
+        "depends_on",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "field-intake-prompts"
+      ],
+      [
+        "depends_on",
+        "field-intake-empty"
+      ],
+      [
+        "depends_on",
+        "intake"
+      ],
+      [
+        "depends_on",
+        "field-history-priorsuffix"
+      ],
+      [
+        "depends_on",
+        "field-history-roles"
+      ],
+      [
+        "depends_on",
+        "history"
+      ],
+      [
+        "depends_on",
+        "field-request-method"
+      ],
+      [
+        "depends_on",
+        "field-request-resource"
+      ],
+      [
+        "depends_on",
+        "field-request-stream"
+      ],
+      [
+        "depends_on",
+        "field-request-context-retrieval-mode"
+      ],
+      [
+        "depends_on",
+        "field-request-context-semantic-ranker"
+      ],
+      [
+        "depends_on",
+        "field-request-context-semantic-captions"
+      ],
+      [
+        "depends_on",
+        "field-request-context-suggest-followup--d3076f17"
+      ],
+      [
+        "depends_on",
+        "field-request-context-top"
+      ],
+      [
+        "depends_on",
+        "field-request-context-exclude-category"
+      ],
+      [
+        "depends_on",
+        "field-request-context-prompt-template"
+      ],
+      [
+        "depends_on",
+        "field-request-context-prompt-template-prefix"
+      ],
+      [
+        "depends_on",
+        "field-request-context-prompt-template-suffix"
+      ],
+      [
+        "depends_on",
+        "field-request-context-approach"
+      ],
+      [
+        "depends_on",
+        "request"
+      ],
+      [
+        "depends_on",
+        "field-stream-choice"
+      ],
+      [
+        "depends_on",
+        "field-stream-blockedreason"
+      ],
+      [
+        "depends_on",
+        "stream"
+      ],
+      [
+        "depends_on",
+        "field-format-list"
+      ],
+      [
+        "depends_on",
+        "field-format-citation"
+      ],
+      [
+        "depends_on",
+        "field-format-questionmarkers"
+      ],
+      [
+        "depends_on",
+        "format"
+      ],
+      [
+        "depends_on",
+        "field-failure-messages-400"
+      ],
+      [
+        "depends_on",
+        "field-failure-messages-default"
+      ],
+      [
+        "depends_on",
+        "failure"
+      ],
+      [
+        "depends_on",
+        "field-reset-restoreprompts"
+      ],
+      [
+        "depends_on",
+        "field-reset-clearthread"
+      ],
+      [
+        "depends_on",
+        "reset"
+      ]
+    ],
+    "a13": [
+      [
+        "parent",
+        "guide-a13"
+      ],
+      [
+        "supports",
+        "guide-a13"
+      ]
+    ],
+    "guide-a13": [],
+    "block-aca-balance": [
+      [
+        "parent",
+        "b01"
+      ],
+      [
+        "parent",
+        "b03"
+      ]
+    ],
+    "b01": [],
+    "block-document-permissions": [
+      [
+        "parent",
+        "b02"
+      ]
+    ],
+    "b02": [],
+    "b03": [],
+    "block-load-test": [
+      [
+        "parent",
+        "b04"
+      ]
+    ],
+    "b04": [],
+    "block-keyless": [
+      [
+        "parent",
+        "b05"
+      ]
+    ],
+    "b05": [],
+    "block-apim-balance": [
+      [
+        "parent",
+        "b06"
+      ]
+    ],
+    "b06": [],
+    "control": [
+      [
+        "depends_on",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "test-clean"
+      ]
+    ],
+    "skills": [
+      [
+        "depends_on",
+        "test-exchange"
+      ]
+    ],
+    "browser": [
+      [
+        "depends_on",
+        "interface"
+      ],
+      [
+        "parent",
+        "intake"
+      ],
+      [
+        "parent",
+        "history"
+      ],
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "parent",
+        "stream"
+      ],
+      [
+        "parent",
+        "format"
+      ],
+      [
+        "parent",
+        "failure"
+      ],
+      [
+        "parent",
+        "reset"
+      ]
+    ],
+    "interface": [
+      [
+        "depends_on",
+        "adapter"
+      ],
+      [
+        "depends_on",
+        "test-raw"
+      ]
+    ],
+    "adapter": [
+      [
+        "parent",
+        "select"
+      ],
+      [
+        "parent",
+        "nest"
+      ],
+      [
+        "parent",
+        "serve"
+      ],
+      [
+        "parent",
+        "translate"
+      ]
+    ],
+    "field-intake-prompts": [
+      [
+        "depends_on",
+        "intake"
+      ]
+    ],
+    "field-intake-empty": [
+      [
+        "depends_on",
+        "intake"
+      ]
+    ],
+    "intake": [
+      [
+        "parent",
+        "field-intake-prompts"
+      ],
+      [
+        "parent",
+        "field-intake-empty"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ]
+    ],
+    "field-history-priorsuffix": [
+      [
+        "depends_on",
+        "history"
+      ]
+    ],
+    "field-history-roles": [
+      [
+        "depends_on",
+        "history"
+      ]
+    ],
+    "history": [
+      [
+        "parent",
+        "field-history-priorsuffix"
+      ],
+      [
+        "parent",
+        "field-history-roles"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ]
+    ],
+    "field-request-method": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-resource": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-stream": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-retrieval-mode": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-semantic-ranker": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-semantic-captions": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-suggest-followup--d3076f17": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-top": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-exclude-category": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-prompt-template": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-prompt-template-prefix": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-prompt-template-suffix": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "field-request-context-approach": [
+      [
+        "depends_on",
+        "request"
+      ]
+    ],
+    "request": [
+      [
+        "parent",
+        "field-request-method"
+      ],
+      [
+        "parent",
+        "field-request-resource"
+      ],
+      [
+        "parent",
+        "field-request-stream"
+      ],
+      [
+        "parent",
+        "field-request-context-retrieval-mode"
+      ],
+      [
+        "parent",
+        "field-request-context-semantic-ranker"
+      ],
+      [
+        "parent",
+        "field-request-context-semantic-captions"
+      ],
+      [
+        "parent",
+        "field-request-context-suggest-followup--d3076f17"
+      ],
+      [
+        "parent",
+        "field-request-context-top"
+      ],
+      [
+        "parent",
+        "field-request-context-exclude-category"
+      ],
+      [
+        "parent",
+        "field-request-context-prompt-template"
+      ],
+      [
+        "parent",
+        "field-request-context-prompt-template-prefix"
+      ],
+      [
+        "parent",
+        "field-request-context-prompt-template-suffix"
+      ],
+      [
+        "parent",
+        "field-request-context-approach"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "test-raw"
+      ]
+    ],
+    "field-stream-choice": [
+      [
+        "depends_on",
+        "stream"
+      ]
+    ],
+    "field-stream-blockedreason": [
+      [
+        "depends_on",
+        "stream"
+      ]
+    ],
+    "stream": [
+      [
+        "parent",
+        "field-stream-choice"
+      ],
+      [
+        "parent",
+        "field-stream-blockedreason"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "test-recorded"
+      ]
+    ],
+    "field-format-list": [
+      [
+        "depends_on",
+        "format"
+      ]
+    ],
+    "field-format-citation": [
+      [
+        "depends_on",
+        "format"
+      ]
+    ],
+    "field-format-questionmarkers": [
+      [
+        "depends_on",
+        "format"
+      ]
+    ],
+    "format": [
+      [
+        "parent",
+        "field-format-list"
+      ],
+      [
+        "parent",
+        "field-format-citation"
+      ],
+      [
+        "parent",
+        "field-format-questionmarkers"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "test-recorded"
+      ]
+    ],
+    "field-failure-messages-400": [
+      [
+        "depends_on",
+        "failure"
+      ]
+    ],
+    "field-failure-messages-default": [
+      [
+        "depends_on",
+        "failure"
+      ]
+    ],
+    "failure": [
+      [
+        "parent",
+        "field-failure-messages-400"
+      ],
+      [
+        "parent",
+        "field-failure-messages-default"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ]
+    ],
+    "field-reset-restoreprompts": [
+      [
+        "depends_on",
+        "reset"
+      ]
+    ],
+    "field-reset-clearthread": [
+      [
+        "depends_on",
+        "reset"
+      ]
+    ],
+    "reset": [
+      [
+        "parent",
+        "field-reset-restoreprompts"
+      ],
+      [
+        "parent",
+        "field-reset-clearthread"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ]
+    ],
+    "field-select-method": [
+      [
+        "depends_on",
+        "select"
+      ]
+    ],
+    "field-select-from": [
+      [
+        "depends_on",
+        "select"
+      ]
+    ],
+    "field-select-to": [
+      [
+        "depends_on",
+        "select"
+      ]
+    ],
+    "field-select-stream": [
+      [
+        "depends_on",
+        "select"
+      ]
+    ],
+    "select": [
+      [
+        "parent",
+        "field-select-method"
+      ],
+      [
+        "parent",
+        "field-select-from"
+      ],
+      [
+        "parent",
+        "field-select-to"
+      ],
+      [
+        "parent",
+        "field-select-stream"
+      ],
+      [
+        "depends_on",
+        "recipe-join"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ]
+    ],
+    "field-nest-into": [
+      [
+        "depends_on",
+        "nest"
+      ]
+    ],
+    "field-nest-allow": [
+      [
+        "depends_on",
+        "nest"
+      ]
+    ],
+    "field-nest-ignoredefaults": [
+      [
+        "depends_on",
+        "nest"
+      ]
+    ],
+    "nest": [
+      [
+        "parent",
+        "field-nest-into"
+      ],
+      [
+        "parent",
+        "field-nest-allow"
+      ],
+      [
+        "parent",
+        "field-nest-ignoredefaults"
+      ],
+      [
+        "depends_on",
+        "recipe-join"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ]
+    ],
+    "field-serve-contenttype": [
+      [
+        "depends_on",
+        "serve"
+      ]
+    ],
+    "serve": [
+      [
+        "parent",
+        "field-serve-contenttype"
+      ],
+      [
+        "depends_on",
+        "recipe-join"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "test-raw"
+      ]
+    ],
+    "field-translate-context": [
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "field-translate-text": [
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "field-translate-field": [
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "field-translate-destination": [
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "field-translate-followups": [
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "translate": [
+      [
+        "parent",
+        "field-translate-context"
+      ],
+      [
+        "parent",
+        "field-translate-text"
+      ],
+      [
+        "parent",
+        "field-translate-field"
+      ],
+      [
+        "parent",
+        "field-translate-destination"
+      ],
+      [
+        "parent",
+        "field-translate-followups"
+      ],
+      [
+        "depends_on",
+        "recipe-join"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "test-recorded"
+      ]
+    ],
+    "recipe-client": [
+      [
+        "depends_on",
+        "test-original"
+      ]
+    ],
+    "recipe-join": [
+      [
+        "depends_on",
+        "test-fit"
+      ]
+    ],
+    "recipe-conversation": [
+      [
+        "depends_on",
+        "test-fit"
+      ],
+      [
+        "depends_on",
+        "test-exchange"
+      ]
+    ],
+    "test-clean": [
+      [
+        "parent",
+        "learn-check"
+      ],
+      [
+        "supports",
+        "learn-check"
+      ]
+    ],
+    "test-original": [
+      [
+        "depends_on",
+        "test-exchange"
+      ],
+      [
+        "parent",
+        "case-initial"
+      ],
+      [
+        "supports",
+        "case-initial"
+      ],
+      [
+        "parent",
+        "case-suggestion"
+      ],
+      [
+        "supports",
+        "case-suggestion"
+      ],
+      [
+        "parent",
+        "case-refund"
+      ],
+      [
+        "supports",
+        "case-refund"
+      ],
+      [
+        "parent",
+        "case-follow-up"
+      ],
+      [
+        "supports",
+        "case-follow-up"
+      ],
+      [
+        "parent",
+        "case-reset"
+      ],
+      [
+        "supports",
+        "case-reset"
+      ],
+      [
+        "parent",
+        "case-after-reset"
+      ],
+      [
+        "supports",
+        "case-after-reset"
+      ],
+      [
+        "parent",
+        "case-filtered"
+      ],
+      [
+        "supports",
+        "case-filtered"
+      ],
+      [
+        "parent",
+        "case-unavailable"
+      ],
+      [
+        "supports",
+        "case-unavailable"
+      ],
+      [
+        "parent",
+        "case-recovery"
+      ],
+      [
+        "supports",
+        "case-recovery"
+      ],
+      [
+        "parent",
+        "case-clear"
+      ],
+      [
+        "supports",
+        "case-clear"
+      ],
+      [
+        "parent",
+        "case-empty"
+      ],
+      [
+        "supports",
+        "case-empty"
+      ],
+      [
+        "parent",
+        "case-restart"
+      ],
+      [
+        "supports",
+        "case-restart"
+      ],
+      [
+        "parent",
+        "case-repeat-1"
+      ],
+      [
+        "supports",
+        "case-repeat-1"
+      ],
+      [
+        "parent",
+        "case-repeat-2"
+      ],
+      [
+        "supports",
+        "case-repeat-2"
+      ],
+      [
+        "parent",
+        "case-repeat-3"
+      ],
+      [
+        "supports",
+        "case-repeat-3"
+      ],
+      [
+        "parent",
+        "case-repeat-4"
+      ],
+      [
+        "supports",
+        "case-repeat-4"
+      ],
+      [
+        "parent",
+        "case-repeat-5"
+      ],
+      [
+        "supports",
+        "case-repeat-5"
+      ],
+      [
+        "parent",
+        "case-repeat-6"
+      ],
+      [
+        "supports",
+        "case-repeat-6"
+      ],
+      [
+        "parent",
+        "case-repeat-7"
+      ],
+      [
+        "supports",
+        "case-repeat-7"
+      ],
+      [
+        "parent",
+        "case-repeat-8"
+      ],
+      [
+        "supports",
+        "case-repeat-8"
+      ],
+      [
+        "parent",
+        "case-repeat-9"
+      ],
+      [
+        "supports",
+        "case-repeat-9"
+      ],
+      [
+        "parent",
+        "case-repeat-10"
+      ],
+      [
+        "supports",
+        "case-repeat-10"
+      ],
+      [
+        "parent",
+        "case-repeat-11"
+      ],
+      [
+        "supports",
+        "case-repeat-11"
+      ],
+      [
+        "parent",
+        "case-repeat-12"
+      ],
+      [
+        "supports",
+        "case-repeat-12"
+      ],
+      [
+        "parent",
+        "recorded-partial"
+      ],
+      [
+        "supports",
+        "recorded-partial"
+      ],
+      [
+        "parent",
+        "recorded-rental"
+      ],
+      [
+        "supports",
+        "recorded-rental"
+      ],
+      [
+        "parent",
+        "recorded-follow-up"
+      ],
+      [
+        "supports",
+        "recorded-follow-up"
+      ]
+    ],
+    "test-raw": [
+      [
+        "depends_on",
+        "test-exchange"
+      ],
+      [
+        "parent",
+        "observed-direct"
+      ],
+      [
+        "supports",
+        "observed-direct"
+      ]
+    ],
+    "test-fit": [
+      [
+        "depends_on",
+        "test-exchange"
+      ],
+      [
+        "parent",
+        "observed-adapted"
+      ],
+      [
+        "supports",
+        "observed-adapted"
+      ],
+      [
+        "parent",
+        "observed-rebuilt"
+      ],
+      [
+        "supports",
+        "observed-rebuilt"
+      ],
+      [
+        "parent",
+        "guard-unknown-field"
+      ],
+      [
+        "supports",
+        "guard-unknown-field"
+      ],
+      [
+        "parent",
+        "guard-client-identity"
+      ],
+      [
+        "supports",
+        "guard-client-identity"
+      ],
+      [
+        "parent",
+        "guard-custom-prompt"
+      ],
+      [
+        "supports",
+        "guard-custom-prompt"
+      ],
+      [
+        "parent",
+        "guard-unknown-frame"
+      ],
+      [
+        "supports",
+        "guard-unknown-frame"
+      ],
+      [
+        "parent",
+        "guard-numeric-delta"
+      ],
+      [
+        "supports",
+        "guard-numeric-delta"
+      ],
+      [
+        "parent",
+        "guard-empty-output"
+      ],
+      [
+        "supports",
+        "guard-empty-output"
+      ],
+      [
+        "parent",
+        "guard-unmapped-citations"
+      ],
+      [
+        "supports",
+        "guard-unmapped-citations"
+      ],
+      [
+        "parent",
+        "guard-unmapped-suggestions"
+      ],
+      [
+        "supports",
+        "guard-unmapped-suggestions"
+      ],
+      [
+        "parent",
+        "guard-wrong-type"
+      ],
+      [
+        "supports",
+        "guard-wrong-type"
+      ]
+    ],
+    "test-recorded": [
+      [
+        "depends_on",
+        "test-exchange"
+      ],
+      [
+        "parent",
+        "observed-rich"
+      ],
+      [
+        "supports",
+        "observed-rich"
+      ],
+      [
+        "parent",
+        "observed-digit"
+      ],
+      [
+        "supports",
+        "observed-digit"
+      ]
+    ],
+    "test-exchange": [
+      [
+        "parent",
+        "return-case"
+      ],
+      [
+        "supports",
+        "return-case"
+      ],
+      [
+        "parent",
+        "return-stale"
+      ],
+      [
+        "supports",
+        "return-stale"
+      ]
+    ],
+    "case-initial": [],
+    "case-suggestion": [],
+    "case-refund": [],
+    "case-follow-up": [],
+    "case-reset": [],
+    "case-after-reset": [],
+    "case-filtered": [],
+    "case-unavailable": [],
+    "case-recovery": [],
+    "case-clear": [],
+    "case-empty": [],
+    "case-restart": [],
+    "case-repeat-1": [],
+    "case-repeat-2": [],
+    "case-repeat-3": [],
+    "case-repeat-4": [],
+    "case-repeat-5": [],
+    "case-repeat-6": [],
+    "case-repeat-7": [],
+    "case-repeat-8": [],
+    "case-repeat-9": [],
+    "case-repeat-10": [],
+    "case-repeat-11": [],
+    "case-repeat-12": [],
+    "recorded-partial": [],
+    "recorded-rental": [],
+    "recorded-follow-up": [],
+    "learn-check": [],
+    "observed-direct": [
+      [
+        "depends_on",
+        "return-case"
+      ]
+    ],
+    "observed-adapted": [
+      [
+        "depends_on",
+        "return-case"
+      ]
+    ],
+    "observed-rebuilt": [
+      [
+        "depends_on",
+        "return-case"
+      ]
+    ],
+    "observed-rich": [
+      [
+        "depends_on",
+        "return-case"
+      ]
+    ],
+    "observed-digit": [],
+    "guard-unknown-field": [],
+    "guard-client-identity": [],
+    "guard-custom-prompt": [],
+    "guard-unknown-frame": [],
+    "guard-numeric-delta": [],
+    "guard-empty-output": [],
+    "guard-unmapped-citations": [],
+    "guard-unmapped-suggestions": [],
+    "guard-wrong-type": [],
+    "return-case": [],
+    "return-stale": []
+  },
+  "sources": {
+    "bootstrap/blocks/azure-openai-starter": [
+      "src-azure-openai-starter"
+    ],
+    "bootstrap/blocks/openai-aca-lb": [
+      "src-openai-aca-lb"
+    ],
+    "bootstrap/blocks/openai-apim-lb": [
+      "src-openai-apim-lb"
+    ],
+    "bootstrap/catalog.py": [
+      "control",
+      "test-clean"
+    ],
+    "bootstrap/index.json": [
+      "a01",
+      "a02",
+      "a03",
+      "a04",
+      "a05",
+      "a06",
+      "a07",
+      "a08",
+      "a09",
+      "a10",
+      "a11",
+      "a12",
+      "a13",
+      "b01",
+      "b02",
+      "b03",
+      "b04",
+      "b05",
+      "b06",
+      "src-agent-openai-java-banking-assistant",
+      "src-assistant-data-openai-python-promptflow",
+      "src-azure-openai-chat-frontend",
+      "src-azure-openai-starter",
+      "src-azure-search-openai-demo",
+      "src-azure-search-openai-demo-csharp",
+      "src-azure-search-openai-demo-java",
+      "src-azure-search-openai-javascript",
+      "src-contoso-chat",
+      "src-contoso-chat-csharp-prompty",
+      "src-contoso-creative-writer",
+      "src-openai-aca-lb",
+      "src-openai-apim-lb",
+      "src-serverless-chat-langchainjs",
+      "src-summarization-openai-csharp-prompty",
+      "src-summarization-openai-python-promptflow"
+    ],
+    "bootstrap/originals/agent-openai-java-banking-assistant/": [
+      "src-agent-openai-java-banking-assistant"
+    ],
+    "bootstrap/originals/agent-openai-java-banking-assistant/app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/CopilotApplication.java": [
+      "a10"
+    ],
+    "bootstrap/originals/agent-openai-java-banking-assistant/app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/controller/ChatController.java": [
+      "a10"
+    ],
+    "bootstrap/originals/assistant-data-openai-python-promptflow/": [
+      "src-assistant-data-openai-python-promptflow"
+    ],
+    "bootstrap/originals/assistant-data-openai-python-promptflow/src/copilot_sdk_flow/chat.py": [
+      "a08"
+    ],
+    "bootstrap/originals/assistant-data-openai-python-promptflow/src/copilot_sdk_flow/entry.py": [
+      "a08"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/": [
+      "src-azure-openai-chat-frontend"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/index.html": [
+      "a12",
+      "field-request-context-exclude-category",
+      "field-request-context-prompt-template",
+      "field-request-context-prompt-template-prefix",
+      "field-request-context-prompt-template-suffix",
+      "field-request-context-retrieval-mode",
+      "field-request-context-semantic-captions",
+      "field-request-context-semantic-ranker",
+      "field-request-context-suggest-followup--d3076f17",
+      "field-request-context-top",
+      "field-request-resource",
+      "field-request-stream"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts": [
+      "a12",
+      "field-reset-clearthread",
+      "field-reset-restoreprompts"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-controller.ts": [
+      "field-failure-messages-400",
+      "field-failure-messages-default",
+      "field-intake-empty"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/src/config/global-config.js": [
+      "field-intake-empty",
+      "field-intake-prompts",
+      "field-request-context-approach",
+      "field-request-method"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts": [
+      "field-request-context-approach",
+      "field-request-context-exclude-category",
+      "field-request-context-prompt-template",
+      "field-request-context-prompt-template-prefix",
+      "field-request-context-prompt-template-suffix",
+      "field-request-context-retrieval-mode",
+      "field-request-context-semantic-captions",
+      "field-request-context-semantic-ranker",
+      "field-request-context-suggest-followup--d3076f17",
+      "field-request-context-top",
+      "field-request-method",
+      "field-request-resource",
+      "field-request-stream"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts": [
+      "field-format-citation",
+      "field-format-list",
+      "field-format-questionmarkers",
+      "field-stream-blockedreason",
+      "field-stream-choice"
+    ],
+    "bootstrap/originals/azure-openai-chat-frontend/src/utils/index.ts": [
+      "field-history-priorsuffix",
+      "field-history-roles"
+    ],
+    "bootstrap/originals/azure-openai-starter/": [
+      "src-azure-openai-starter"
+    ],
+    "bootstrap/originals/azure-openai-starter/src/python/requirements.txt": [
+      "b05"
+    ],
+    "bootstrap/originals/azure-openai-starter/src/python/responses_example_entra.py": [
+      "b05"
+    ],
+    "bootstrap/originals/azure-openai-starter/tests/test_python_credentials.py": [
+      "b05"
+    ],
+    "bootstrap/originals/azure-search-openai-demo-csharp/": [
+      "src-azure-search-openai-demo-csharp"
+    ],
+    "bootstrap/originals/azure-search-openai-demo-csharp/app/backend/Program.cs": [
+      "a01"
+    ],
+    "bootstrap/originals/azure-search-openai-demo-csharp/app/backend/Services/ReadRetrieveReadChatService.cs": [
+      "a01"
+    ],
+    "bootstrap/originals/azure-search-openai-demo-java/": [
+      "src-azure-search-openai-demo-java"
+    ],
+    "bootstrap/originals/azure-search-openai-demo-java/app/backend/src/main/java/com/microsoft/openai/samples/rag/Application.java": [
+      "a09"
+    ],
+    "bootstrap/originals/azure-search-openai-demo-java/app/backend/src/main/java/com/microsoft/openai/samples/rag/chat/langchain4j/ChatController.java": [
+      "a09"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/": [
+      "src-azure-search-openai-demo"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/app/backend/app.py": [
+      "a04",
+      "field-select-from",
+      "field-select-method",
+      "field-select-stream",
+      "field-select-to",
+      "field-serve-contenttype"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py": [
+      "a04",
+      "field-nest-allow",
+      "field-nest-ignoredefaults",
+      "field-nest-into",
+      "field-translate-context",
+      "field-translate-destination",
+      "field-translate-field",
+      "field-translate-followups",
+      "field-translate-text"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/app/backend/core/authentication.py": [
+      "b02"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/docs/login_and_acl.md": [
+      "b02"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/locustfile.py": [
+      "b04"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/scripts/load-balance-aca-setup.sh": [
+      "b03"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/scripts/manageacl.py": [
+      "b02"
+    ],
+    "bootstrap/originals/azure-search-openai-demo/scripts/verify_search_index_acls.py": [
+      "b02"
+    ],
+    "bootstrap/originals/azure-search-openai-javascript/": [
+      "src-azure-search-openai-javascript"
+    ],
+    "bootstrap/originals/azure-search-openai-javascript/packages/search/src/app.ts": [
+      "a11"
+    ],
+    "bootstrap/originals/azure-search-openai-javascript/packages/search/src/routes/root.ts": [
+      "a11"
+    ],
+    "bootstrap/originals/contoso-chat-csharp-prompty/": [
+      "src-contoso-chat-csharp-prompty"
+    ],
+    "bootstrap/originals/contoso-chat-csharp-prompty/src/ContosoChatAPI/ContosoChatAPI/Program.cs": [
+      "a02"
+    ],
+    "bootstrap/originals/contoso-chat-csharp-prompty/src/ContosoChatAPI/ContosoChatAPI/Services/ChatService.cs": [
+      "a02"
+    ],
+    "bootstrap/originals/contoso-chat/": [
+      "src-contoso-chat"
+    ],
+    "bootstrap/originals/contoso-chat/src/api/contoso_chat/chat_request.py": [
+      "a06"
+    ],
+    "bootstrap/originals/contoso-chat/src/api/main.py": [
+      "a06"
+    ],
+    "bootstrap/originals/contoso-creative-writer/": [
+      "src-contoso-creative-writer"
+    ],
+    "bootstrap/originals/contoso-creative-writer/src/api/main.py": [
+      "a05"
+    ],
+    "bootstrap/originals/contoso-creative-writer/src/api/orchestrator.py": [
+      "a05"
+    ],
+    "bootstrap/originals/openai-aca-lb/": [
+      "src-openai-aca-lb"
+    ],
+    "bootstrap/originals/openai-aca-lb/src/Program.cs": [
+      "b01",
+      "b03"
+    ],
+    "bootstrap/originals/openai-aca-lb/src/RetryMiddleware.cs": [
+      "b01",
+      "b03"
+    ],
+    "bootstrap/originals/openai-aca-lb/src/YarpConfiguration.cs": [
+      "b01",
+      "b03"
+    ],
+    "bootstrap/originals/openai-apim-lb/": [
+      "src-openai-apim-lb"
+    ],
+    "bootstrap/originals/openai-apim-lb/apim-policy.xml": [
+      "b06"
+    ],
+    "bootstrap/originals/openai-apim-lb/docs/how-the-policy-works.md": [
+      "b06"
+    ],
+    "bootstrap/originals/openai-apim-lb/infra/main.bicep": [
+      "b06"
+    ],
+    "bootstrap/originals/openai-apim-lb/infra/modules/apim/policies/api_policy.xml": [
+      "b06"
+    ],
+    "bootstrap/originals/serverless-chat-langchainjs/": [
+      "src-serverless-chat-langchainjs"
+    ],
+    "bootstrap/originals/serverless-chat-langchainjs/packages/api/src/functions/chats-post.ts": [
+      "a13"
+    ],
+    "bootstrap/originals/serverless-chat-langchainjs/packages/webapp/src/components/chat.ts": [
+      "a13"
+    ],
+    "bootstrap/originals/summarization-openai-csharp-prompty/": [
+      "src-summarization-openai-csharp-prompty"
+    ],
+    "bootstrap/originals/summarization-openai-csharp-prompty/src/SummarizationAPI/SummarizationAPI/Program.cs": [
+      "a03"
+    ],
+    "bootstrap/originals/summarization-openai-csharp-prompty/src/SummarizationAPI/SummarizationAPI/Services/SummarizationService.cs": [
+      "a03"
+    ],
+    "bootstrap/originals/summarization-openai-python-promptflow/": [
+      "src-summarization-openai-python-promptflow"
+    ],
+    "bootstrap/originals/summarization-openai-python-promptflow/src/app.py": [
+      "a07"
+    ],
+    "bootstrap/originals/summarization-openai-python-promptflow/src/summarizationapp/summarize.py": [
+      "a07"
+    ],
+    "bootstrap/paths/agent-openai-java-banking-assistant.jsonl": [
+      "src-agent-openai-java-banking-assistant"
+    ],
+    "bootstrap/paths/assistant-data-openai-python-promptflow.jsonl": [
+      "src-assistant-data-openai-python-promptflow"
+    ],
+    "bootstrap/paths/azure-openai-chat-frontend.jsonl": [
+      "src-azure-openai-chat-frontend"
+    ],
+    "bootstrap/paths/azure-openai-starter.jsonl": [
+      "src-azure-openai-starter"
+    ],
+    "bootstrap/paths/azure-search-openai-demo-csharp.jsonl": [
+      "src-azure-search-openai-demo-csharp"
+    ],
+    "bootstrap/paths/azure-search-openai-demo-java.jsonl": [
+      "src-azure-search-openai-demo-java"
+    ],
+    "bootstrap/paths/azure-search-openai-demo.jsonl": [
+      "src-azure-search-openai-demo"
+    ],
+    "bootstrap/paths/azure-search-openai-javascript.jsonl": [
+      "src-azure-search-openai-javascript"
+    ],
+    "bootstrap/paths/contoso-chat-csharp-prompty.jsonl": [
+      "src-contoso-chat-csharp-prompty"
+    ],
+    "bootstrap/paths/contoso-chat.jsonl": [
+      "src-contoso-chat"
+    ],
+    "bootstrap/paths/contoso-creative-writer.jsonl": [
+      "src-contoso-creative-writer"
+    ],
+    "bootstrap/paths/openai-aca-lb.jsonl": [
+      "src-openai-aca-lb"
+    ],
+    "bootstrap/paths/openai-apim-lb.jsonl": [
+      "src-openai-apim-lb"
+    ],
+    "bootstrap/paths/serverless-chat-langchainjs.jsonl": [
+      "src-serverless-chat-langchainjs"
+    ],
+    "bootstrap/paths/summarization-openai-csharp-prompty.jsonl": [
+      "src-summarization-openai-csharp-prompty"
+    ],
+    "bootstrap/paths/summarization-openai-python-promptflow.jsonl": [
+      "src-summarization-openai-python-promptflow"
+    ],
+    "bootstrap/state.json": [
+      "bootstrap"
+    ],
+    "bootstrap/templates/agent-openai-java-banking-assistant": [
+      "src-agent-openai-java-banking-assistant"
+    ],
+    "bootstrap/templates/assistant-data-openai-python-promptflow": [
+      "src-assistant-data-openai-python-promptflow"
+    ],
+    "bootstrap/templates/azure-openai-chat-frontend": [
+      "src-azure-openai-chat-frontend"
+    ],
+    "bootstrap/templates/azure-search-openai-demo": [
+      "src-azure-search-openai-demo"
+    ],
+    "bootstrap/templates/azure-search-openai-demo-csharp": [
+      "src-azure-search-openai-demo-csharp"
+    ],
+    "bootstrap/templates/azure-search-openai-demo-java": [
+      "src-azure-search-openai-demo-java"
+    ],
+    "bootstrap/templates/azure-search-openai-javascript": [
+      "src-azure-search-openai-javascript"
+    ],
+    "bootstrap/templates/contoso-chat": [
+      "src-contoso-chat"
+    ],
+    "bootstrap/templates/contoso-chat-csharp-prompty": [
+      "src-contoso-chat-csharp-prompty"
+    ],
+    "bootstrap/templates/contoso-creative-writer": [
+      "src-contoso-creative-writer"
+    ],
+    "bootstrap/templates/serverless-chat-langchainjs": [
+      "src-serverless-chat-langchainjs"
+    ],
+    "bootstrap/templates/summarization-openai-csharp-prompty": [
+      "src-summarization-openai-csharp-prompty"
+    ],
+    "bootstrap/templates/summarization-openai-python-promptflow": [
+      "src-summarization-openai-python-promptflow"
+    ],
+    "compatibility/microsoft-twin/build.py": [
+      "recipe-client",
+      "recipe-conversation",
+      "recipe-join"
+    ],
+    "compatibility/microsoft-twin/design.json": [
+      "adapter",
+      "authority",
+      "block-aca-balance",
+      "block-apim-balance",
+      "block-document-permissions",
+      "block-keyless",
+      "block-load-test",
+      "failure",
+      "feedback",
+      "field-nest-allow",
+      "field-nest-ignoredefaults",
+      "field-nest-into",
+      "field-select-from",
+      "field-select-method",
+      "field-select-stream",
+      "field-select-to",
+      "field-serve-contenttype",
+      "field-translate-context",
+      "field-translate-destination",
+      "field-translate-field",
+      "field-translate-followups",
+      "field-translate-text",
+      "fn-audio",
+      "fn-capture",
+      "fn-compose",
+      "fn-customer",
+      "fn-display",
+      "fn-generate",
+      "fn-history",
+      "fn-research",
+      "fn-retrieve",
+      "fn-revise",
+      "fn-route",
+      "fn-summarize",
+      "fn-tools",
+      "fn-transcribe",
+      "fn-transport",
+      "format",
+      "goal-analytics",
+      "goal-banking",
+      "goal-client",
+      "goal-field",
+      "goal-rag",
+      "goal-retail",
+      "goal-serverless",
+      "goal-writer",
+      "history",
+      "intake",
+      "interface",
+      "isolate",
+      "nest",
+      "preserve",
+      "request",
+      "reset",
+      "select",
+      "serve",
+      "stream",
+      "translate"
+    ],
+    "compatibility/microsoft-twin/exchange.json": [
+      "return-case",
+      "return-stale"
+    ],
+    "compatibility/microsoft-twin/exchange.py": [
+      "test-exchange"
+    ],
+    "compatibility/microsoft-twin/exercise.py": [
+      "test-fit",
+      "test-raw"
+    ],
+    "compatibility/microsoft-twin/fields.json": [
+      "field-failure-messages-400",
+      "field-failure-messages-default",
+      "field-format-citation",
+      "field-format-list",
+      "field-format-questionmarkers",
+      "field-history-priorsuffix",
+      "field-history-roles",
+      "field-intake-empty",
+      "field-intake-prompts",
+      "field-request-context-approach",
+      "field-request-context-exclude-category",
+      "field-request-context-prompt-template",
+      "field-request-context-prompt-template-prefix",
+      "field-request-context-prompt-template-suffix",
+      "field-request-context-retrieval-mode",
+      "field-request-context-semantic-captions",
+      "field-request-context-semantic-ranker",
+      "field-request-context-suggest-followup--d3076f17",
+      "field-request-context-top",
+      "field-request-method",
+      "field-request-resource",
+      "field-request-stream",
+      "field-reset-clearthread",
+      "field-reset-restoreprompts",
+      "field-stream-blockedreason",
+      "field-stream-choice"
+    ],
+    "compatibility/microsoft-twin/fixtures/chat-followup.jsonlines": [
+      "test-recorded"
+    ],
+    "compatibility/microsoft-twin/learn-observation.json": [
+      "guide-a01",
+      "guide-a04",
+      "guide-a09",
+      "guide-a11",
+      "guide-a13",
+      "learn-check"
+    ],
+    "compatibility/microsoft-twin/results.json": [
+      "guard-client-identity",
+      "guard-custom-prompt",
+      "guard-empty-output",
+      "guard-numeric-delta",
+      "guard-unknown-field",
+      "guard-unknown-frame",
+      "guard-unmapped-citations",
+      "guard-unmapped-suggestions",
+      "guard-wrong-type",
+      "observed-adapted",
+      "observed-digit",
+      "observed-direct",
+      "observed-rebuilt",
+      "observed-rich"
+    ],
+    "compatibility/skills-lab/state.json": [
+      "skills"
+    ],
+    "compatibility/state.json": [
+      "compatibility"
+    ],
+    "compatibility/twin-01/results.json": [
+      "case-after-reset",
+      "case-clear",
+      "case-empty",
+      "case-filtered",
+      "case-follow-up",
+      "case-initial",
+      "case-recovery",
+      "case-refund",
+      "case-repeat-1",
+      "case-repeat-10",
+      "case-repeat-11",
+      "case-repeat-12",
+      "case-repeat-2",
+      "case-repeat-3",
+      "case-repeat-4",
+      "case-repeat-5",
+      "case-repeat-6",
+      "case-repeat-7",
+      "case-repeat-8",
+      "case-repeat-9",
+      "case-reset",
+      "case-restart",
+      "case-suggestion",
+      "case-unavailable",
+      "recorded-follow-up",
+      "recorded-partial",
+      "recorded-rental",
+      "test-original"
+    ],
+    "compatibility/twin-01/state.json": [
+      "browser"
+    ],
+    "reference/comparisons/github/awesome-copilot": [
+      "ref-github-awesome-copilot"
+    ],
+    "reference/comparisons/github/spec-kit": [
+      "ref-github-spec-kit"
+    ],
+    "reference/corpus/Azure--azure-sdk-for-python.jsonl.gz": [
+      "ref-azure-azure-sdk-for-python"
+    ],
+    "reference/corpus/Azure--opendigitaltwins-building.jsonl.gz": [
+      "ref-azure-opendigitaltwins-building"
+    ],
+    "reference/corpus/Azure--opendigitaltwins-dtdl.jsonl.gz": [
+      "ref-azure-opendigitaltwins-dtdl"
+    ],
+    "reference/corpus/Azure-Samples--AI-Gateway.jsonl.gz": [
+      "ref-azure-samples-ai-gateway"
+    ],
+    "reference/corpus/Azure-Samples--agent-skills-dotnet-demo.jsonl.gz": [
+      "ref-azure-samples-agent-skills-dotnet-demo"
+    ],
+    "reference/corpus/Azure-Samples--app-service-agentic-semantic-kernel-ai-foundry-agent.jsonl.gz": [
+      "ref-azure-samples-app-service-agentic-5bb2e69e"
+    ],
+    "reference/corpus/Azure-Samples--azd-ai-starter-basic.jsonl.gz": [
+      "ref-azure-samples-azd-ai-starter-basic"
+    ],
+    "reference/corpus/Azure-Samples--azure-ai-content-understanding-dotnet.jsonl.gz": [
+      "ref-azure-samples-azure-ai-content-un-18fb5781"
+    ],
+    "reference/corpus/Azure-Samples--azure-ai-content-understanding-python.jsonl.gz": [
+      "ref-azure-samples-azure-ai-content-un-2984f53b"
+    ],
+    "reference/corpus/Azure-Samples--azureai-samples.jsonl.gz": [
+      "ref-azure-samples-azureai-samples"
+    ],
+    "reference/corpus/Azure-Samples--digital-twins-samples.jsonl.gz": [
+      "ref-azure-samples-digital-twins-samples"
+    ],
+    "reference/corpus/Azure-Samples--remote-mcp-functions-javascript.jsonl.gz": [
+      "ref-azure-samples-remote-mcp-function-37f8060e"
+    ],
+    "reference/corpus/MicrosoftDocs--Agent-Skills.jsonl.gz": [
+      "ref-microsoftdocs-agent-skills"
+    ],
+    "reference/corpus/MicrosoftDocs--mcp.jsonl.gz": [
+      "ref-microsoftdocs-mcp"
+    ],
+    "reference/corpus/OfficeDev--microsoft-365-agents-toolkit.jsonl.gz": [
+      "ref-officedev-microsoft-365-agents-toolkit"
+    ],
+    "reference/corpus/github--awesome-copilot.jsonl.gz": [
+      "ref-github-awesome-copilot"
+    ],
+    "reference/corpus/github--spec-kit.jsonl.gz": [
+      "ref-github-spec-kit"
+    ],
+    "reference/corpus/microsoft--AdaptiveCards.jsonl.gz": [
+      "ref-microsoft-adaptivecards"
+    ],
+    "reference/corpus/microsoft--Agent-Framework-Samples.jsonl.gz": [
+      "ref-microsoft-agent-framework-samples"
+    ],
+    "reference/corpus/microsoft--Agent365-Samples.jsonl.gz": [
+      "ref-microsoft-agent365-samples"
+    ],
+    "reference/corpus/microsoft--Agent365-devTools.jsonl.gz": [
+      "ref-microsoft-agent365-devtools"
+    ],
+    "reference/corpus/microsoft--AgentSchema.jsonl.gz": [
+      "ref-microsoft-agentschema"
+    ],
+    "reference/corpus/microsoft--Agents-for-js.jsonl.gz": [
+      "ref-microsoft-agents-for-js"
+    ],
+    "reference/corpus/microsoft--Agents.jsonl.gz": [
+      "ref-microsoft-agents"
+    ],
+    "reference/corpus/microsoft--agent-framework.jsonl.gz": [
+      "ref-microsoft-agent-framework"
+    ],
+    "reference/corpus/microsoft--agentic-agile-template.jsonl.gz": [
+      "ref-microsoft-agentic-agile-template"
+    ],
+    "reference/corpus/microsoft--ai-agents-for-beginners.jsonl.gz": [
+      "ref-microsoft-ai-agents-for-beginners"
+    ],
+    "reference/corpus/microsoft--azure-skills.jsonl.gz": [
+      "ref-microsoft-azure-skills"
+    ],
+    "reference/corpus/microsoft--cat-agent-skills.jsonl.gz": [
+      "ref-microsoft-cat-agent-skills"
+    ],
+    "reference/corpus/microsoft--fabric-samples.jsonl.gz": [
+      "ref-microsoft-fabric-samples"
+    ],
+    "reference/corpus/microsoft--foundry-dev-tools.jsonl.gz": [
+      "ref-microsoft-foundry-dev-tools"
+    ],
+    "reference/corpus/microsoft--graphrag.jsonl.gz": [
+      "ref-microsoft-graphrag"
+    ],
+    "reference/corpus/microsoft--hve-core.jsonl.gz": [
+      "ref-microsoft-hve-core"
+    ],
+    "reference/corpus/microsoft--m365-agent-templates.jsonl.gz": [
+      "ref-microsoft-m365-agent-templates"
+    ],
+    "reference/corpus/microsoft--mcp-for-beginners.jsonl.gz": [
+      "ref-microsoft-mcp-for-beginners"
+    ],
+    "reference/corpus/microsoft--mcp-interactiveUI-samples.jsonl.gz": [
+      "ref-microsoft-mcp-interactiveui-samples"
+    ],
+    "reference/corpus/microsoft--mcp.jsonl.gz": [
+      "ref-microsoft-mcp"
+    ],
+    "reference/corpus/microsoft--skills-for-copilot-studio.jsonl.gz": [
+      "ref-microsoft-skills-for-copilot-studio"
+    ],
+    "reference/corpus/microsoft--skills.jsonl.gz": [
+      "ref-microsoft-skills"
+    ],
+    "reference/corpus/microsoft--waza.jsonl.gz": [
+      "ref-microsoft-waza"
+    ],
+    "reference/corpus/microsoft--wiqd.jsonl.gz": [
+      "ref-microsoft-wiqd"
+    ],
+    "reference/originals/Azure--azure-sdk-for-python/": [
+      "ref-azure-azure-sdk-for-python"
+    ],
+    "reference/originals/Azure--opendigitaltwins-building/": [
+      "ref-azure-opendigitaltwins-building"
+    ],
+    "reference/originals/Azure--opendigitaltwins-dtdl/": [
+      "ref-azure-opendigitaltwins-dtdl"
+    ],
+    "reference/originals/Azure-Samples--AI-Gateway/": [
+      "ref-azure-samples-ai-gateway"
+    ],
+    "reference/originals/Azure-Samples--agent-skills-dotnet-demo/": [
+      "ref-azure-samples-agent-skills-dotnet-demo"
+    ],
+    "reference/originals/Azure-Samples--app-service-agentic-semantic-kernel-ai-foundry-agent/": [
+      "ref-azure-samples-app-service-agentic-5bb2e69e"
+    ],
+    "reference/originals/Azure-Samples--azd-ai-starter-basic/": [
+      "ref-azure-samples-azd-ai-starter-basic"
+    ],
+    "reference/originals/Azure-Samples--azure-ai-content-understanding-dotnet/": [
+      "ref-azure-samples-azure-ai-content-un-18fb5781"
+    ],
+    "reference/originals/Azure-Samples--azure-ai-content-understanding-python/": [
+      "ref-azure-samples-azure-ai-content-un-2984f53b"
+    ],
+    "reference/originals/Azure-Samples--azureai-samples/": [
+      "ref-azure-samples-azureai-samples"
+    ],
+    "reference/originals/Azure-Samples--digital-twins-samples/": [
+      "ref-azure-samples-digital-twins-samples"
+    ],
+    "reference/originals/Azure-Samples--remote-mcp-functions-javascript/": [
+      "ref-azure-samples-remote-mcp-function-37f8060e"
+    ],
+    "reference/originals/MicrosoftDocs--Agent-Skills/": [
+      "ref-microsoftdocs-agent-skills"
+    ],
+    "reference/originals/MicrosoftDocs--mcp/": [
+      "ref-microsoftdocs-mcp"
+    ],
+    "reference/originals/OfficeDev--microsoft-365-agents-toolkit/": [
+      "ref-officedev-microsoft-365-agents-toolkit"
+    ],
+    "reference/originals/github--awesome-copilot/": [
+      "ref-github-awesome-copilot"
+    ],
+    "reference/originals/github--spec-kit/": [
+      "ref-github-spec-kit"
+    ],
+    "reference/originals/microsoft--AdaptiveCards/": [
+      "ref-microsoft-adaptivecards"
+    ],
+    "reference/originals/microsoft--Agent-Framework-Samples/": [
+      "ref-microsoft-agent-framework-samples"
+    ],
+    "reference/originals/microsoft--Agent365-Samples/": [
+      "ref-microsoft-agent365-samples"
+    ],
+    "reference/originals/microsoft--Agent365-devTools/": [
+      "ref-microsoft-agent365-devtools"
+    ],
+    "reference/originals/microsoft--AgentSchema/": [
+      "ref-microsoft-agentschema"
+    ],
+    "reference/originals/microsoft--Agents-for-js/": [
+      "ref-microsoft-agents-for-js"
+    ],
+    "reference/originals/microsoft--Agents/": [
+      "ref-microsoft-agents"
+    ],
+    "reference/originals/microsoft--agent-framework/": [
+      "ref-microsoft-agent-framework"
+    ],
+    "reference/originals/microsoft--agentic-agile-template/": [
+      "ref-microsoft-agentic-agile-template"
+    ],
+    "reference/originals/microsoft--ai-agents-for-beginners/": [
+      "ref-microsoft-ai-agents-for-beginners"
+    ],
+    "reference/originals/microsoft--azure-skills/": [
+      "ref-microsoft-azure-skills"
+    ],
+    "reference/originals/microsoft--cat-agent-skills/": [
+      "ref-microsoft-cat-agent-skills"
+    ],
+    "reference/originals/microsoft--fabric-samples/": [
+      "ref-microsoft-fabric-samples"
+    ],
+    "reference/originals/microsoft--foundry-dev-tools/": [
+      "ref-microsoft-foundry-dev-tools"
+    ],
+    "reference/originals/microsoft--graphrag/": [
+      "ref-microsoft-graphrag"
+    ],
+    "reference/originals/microsoft--hve-core/": [
+      "ref-microsoft-hve-core"
+    ],
+    "reference/originals/microsoft--m365-agent-templates/": [
+      "ref-microsoft-m365-agent-templates"
+    ],
+    "reference/originals/microsoft--mcp-for-beginners/": [
+      "ref-microsoft-mcp-for-beginners"
+    ],
+    "reference/originals/microsoft--mcp-interactiveUI-samples/": [
+      "ref-microsoft-mcp-interactiveui-samples"
+    ],
+    "reference/originals/microsoft--mcp/": [
+      "ref-microsoft-mcp"
+    ],
+    "reference/originals/microsoft--skills-for-copilot-studio/": [
+      "ref-microsoft-skills-for-copilot-studio"
+    ],
+    "reference/originals/microsoft--skills/": [
+      "ref-microsoft-skills"
+    ],
+    "reference/originals/microsoft--waza/": [
+      "ref-microsoft-waza"
+    ],
+    "reference/originals/microsoft--wiqd/": [
+      "ref-microsoft-wiqd"
+    ],
+    "reference/sources.lock.json": [
+      "ref-azure-azure-sdk-for-python",
+      "ref-azure-opendigitaltwins-building",
+      "ref-azure-opendigitaltwins-dtdl",
+      "ref-azure-samples-agent-skills-dotnet-demo",
+      "ref-azure-samples-ai-gateway",
+      "ref-azure-samples-app-service-agentic-5bb2e69e",
+      "ref-azure-samples-azd-ai-starter-basic",
+      "ref-azure-samples-azure-ai-content-un-18fb5781",
+      "ref-azure-samples-azure-ai-content-un-2984f53b",
+      "ref-azure-samples-azureai-samples",
+      "ref-azure-samples-digital-twins-samples",
+      "ref-azure-samples-remote-mcp-function-37f8060e",
+      "ref-github-awesome-copilot",
+      "ref-github-spec-kit",
+      "ref-microsoft-adaptivecards",
+      "ref-microsoft-agent-framework",
+      "ref-microsoft-agent-framework-samples",
+      "ref-microsoft-agent365-devtools",
+      "ref-microsoft-agent365-samples",
+      "ref-microsoft-agentic-agile-template",
+      "ref-microsoft-agents",
+      "ref-microsoft-agents-for-js",
+      "ref-microsoft-agentschema",
+      "ref-microsoft-ai-agents-for-beginners",
+      "ref-microsoft-azure-skills",
+      "ref-microsoft-cat-agent-skills",
+      "ref-microsoft-fabric-samples",
+      "ref-microsoft-foundry-dev-tools",
+      "ref-microsoft-graphrag",
+      "ref-microsoft-hve-core",
+      "ref-microsoft-m365-agent-templates",
+      "ref-microsoft-mcp",
+      "ref-microsoft-mcp-for-beginners",
+      "ref-microsoft-mcp-interactiveui-samples",
+      "ref-microsoft-skills",
+      "ref-microsoft-skills-for-copilot-studio",
+      "ref-microsoft-waza",
+      "ref-microsoft-wiqd",
+      "ref-microsoftdocs-agent-skills",
+      "ref-microsoftdocs-mcp",
+      "ref-officedev-microsoft-365-agents-toolkit"
+    ],
+    "reference/state.json": [
+      "reference"
+    ],
+    "reference/upstream/Azure-Samples/AI-Gateway": [
+      "ref-azure-samples-ai-gateway"
+    ],
+    "reference/upstream/Azure-Samples/agent-skills-dotnet-demo": [
+      "ref-azure-samples-agent-skills-dotnet-demo"
+    ],
+    "reference/upstream/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent": [
+      "ref-azure-samples-app-service-agentic-5bb2e69e"
+    ],
+    "reference/upstream/Azure-Samples/azd-ai-starter-basic": [
+      "ref-azure-samples-azd-ai-starter-basic"
+    ],
+    "reference/upstream/Azure-Samples/azure-ai-content-understanding-dotnet": [
+      "ref-azure-samples-azure-ai-content-un-18fb5781"
+    ],
+    "reference/upstream/Azure-Samples/azure-ai-content-understanding-python": [
+      "ref-azure-samples-azure-ai-content-un-2984f53b"
+    ],
+    "reference/upstream/Azure-Samples/azureai-samples": [
+      "ref-azure-samples-azureai-samples"
+    ],
+    "reference/upstream/Azure-Samples/digital-twins-samples": [
+      "ref-azure-samples-digital-twins-samples"
+    ],
+    "reference/upstream/Azure-Samples/remote-mcp-functions-javascript": [
+      "ref-azure-samples-remote-mcp-function-37f8060e"
+    ],
+    "reference/upstream/Azure/azure-sdk-for-python": [
+      "ref-azure-azure-sdk-for-python"
+    ],
+    "reference/upstream/Azure/opendigitaltwins-building": [
+      "ref-azure-opendigitaltwins-building"
+    ],
+    "reference/upstream/Azure/opendigitaltwins-dtdl": [
+      "ref-azure-opendigitaltwins-dtdl"
+    ],
+    "reference/upstream/MicrosoftDocs/Agent-Skills": [
+      "ref-microsoftdocs-agent-skills"
+    ],
+    "reference/upstream/MicrosoftDocs/mcp": [
+      "ref-microsoftdocs-mcp"
+    ],
+    "reference/upstream/OfficeDev/microsoft-365-agents-toolkit": [
+      "ref-officedev-microsoft-365-agents-toolkit"
+    ],
+    "reference/upstream/microsoft/AdaptiveCards": [
+      "ref-microsoft-adaptivecards"
+    ],
+    "reference/upstream/microsoft/Agent-Framework-Samples": [
+      "ref-microsoft-agent-framework-samples"
+    ],
+    "reference/upstream/microsoft/Agent365-Samples": [
+      "ref-microsoft-agent365-samples"
+    ],
+    "reference/upstream/microsoft/Agent365-devTools": [
+      "ref-microsoft-agent365-devtools"
+    ],
+    "reference/upstream/microsoft/AgentSchema": [
+      "ref-microsoft-agentschema"
+    ],
+    "reference/upstream/microsoft/Agents": [
+      "ref-microsoft-agents"
+    ],
+    "reference/upstream/microsoft/Agents-for-js": [
+      "ref-microsoft-agents-for-js"
+    ],
+    "reference/upstream/microsoft/agent-framework": [
+      "ref-microsoft-agent-framework"
+    ],
+    "reference/upstream/microsoft/agentic-agile-template": [
+      "ref-microsoft-agentic-agile-template"
+    ],
+    "reference/upstream/microsoft/ai-agents-for-beginners": [
+      "ref-microsoft-ai-agents-for-beginners"
+    ],
+    "reference/upstream/microsoft/azure-skills": [
+      "ref-microsoft-azure-skills"
+    ],
+    "reference/upstream/microsoft/cat-agent-skills": [
+      "ref-microsoft-cat-agent-skills"
+    ],
+    "reference/upstream/microsoft/fabric-samples": [
+      "ref-microsoft-fabric-samples"
+    ],
+    "reference/upstream/microsoft/foundry-dev-tools": [
+      "ref-microsoft-foundry-dev-tools"
+    ],
+    "reference/upstream/microsoft/graphrag": [
+      "ref-microsoft-graphrag"
+    ],
+    "reference/upstream/microsoft/hve-core": [
+      "ref-microsoft-hve-core"
+    ],
+    "reference/upstream/microsoft/m365-agent-templates": [
+      "ref-microsoft-m365-agent-templates"
+    ],
+    "reference/upstream/microsoft/mcp": [
+      "ref-microsoft-mcp"
+    ],
+    "reference/upstream/microsoft/mcp-for-beginners": [
+      "ref-microsoft-mcp-for-beginners"
+    ],
+    "reference/upstream/microsoft/mcp-interactiveUI-samples": [
+      "ref-microsoft-mcp-interactiveui-samples"
+    ],
+    "reference/upstream/microsoft/skills": [
+      "ref-microsoft-skills"
+    ],
+    "reference/upstream/microsoft/skills-for-copilot-studio": [
+      "ref-microsoft-skills-for-copilot-studio"
+    ],
+    "reference/upstream/microsoft/waza": [
+      "ref-microsoft-waza"
+    ],
+    "reference/upstream/microsoft/wiqd": [
+      "ref-microsoft-wiqd"
+    ],
+    "state.json": [
+      "system"
+    ]
+  }
+}

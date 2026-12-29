@@ -1,0 +1,192 @@
+{
+  "control": "Unmodified A12 build and selected functions from pinned A04 in a local Quart host",
+  "scope": "Synthetic identity, session and final provider. No deployed backend, search, streaming model or Azure identity.",
+  "pins": [
+    {
+      "application": "A12",
+      "source": "azure-openai-chat-frontend",
+      "revision": "617e50fd4928402c7d803311dc0545ec70b7ef0b"
+    },
+    {
+      "application": "A04",
+      "source": "azure-search-openai-demo",
+      "revision": "9e8fe4299478c9d9512028e8483581bc79ab577d"
+    }
+  ],
+  "selected_blobs": {
+    "app.py": "001d2df2a4f733e56ff8c4606f93bd0488a40847",
+    "approaches/chatreadretrieveread.py": "7647fe5f85abf32d7b4fa9d137261e045b7bd53a"
+  },
+  "direct": {
+    "compatible": false,
+    "http": [
+      {
+        "route": "/chat",
+        "status": 200,
+        "mime": "application/json",
+        "frames": [
+          "object"
+        ],
+        "settings": {},
+        "messages": 1,
+        "server_stream": false
+      }
+    ],
+    "ui": [
+      {
+        "answer": "",
+        "error": "Sorry, we are having some problems. Please try again later.",
+        "entries": 2
+      }
+    ]
+  },
+  "adapted": {
+    "compatible": true,
+    "http": [
+      {
+        "route": "/chat/stream",
+        "status": 200,
+        "mime": "application/json-lines",
+        "frames": [
+          "response.context",
+          "response.output_text.delta",
+          "response.context"
+        ],
+        "settings": {
+          "retrieval_mode": "hybrid",
+          "top": 3,
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true
+        },
+        "messages": 1,
+        "server_stream": true
+      },
+      {
+        "route": "/chat/stream",
+        "status": 200,
+        "mime": "application/json-lines",
+        "frames": [
+          "response.context",
+          "response.output_text.delta",
+          "response.context"
+        ],
+        "settings": {
+          "retrieval_mode": "hybrid",
+          "top": 3,
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true
+        },
+        "messages": 3,
+        "server_stream": true
+      },
+      {
+        "route": "/chat/stream",
+        "status": 200,
+        "mime": "application/json-lines",
+        "frames": [
+          "response.context",
+          "response.output_text.delta",
+          "response.context"
+        ],
+        "settings": {
+          "retrieval_mode": "hybrid",
+          "top": 3,
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true
+        },
+        "messages": 1,
+        "server_stream": true
+      }
+    ],
+    "ui": [
+      {
+        "answer": "Local answer.",
+        "error": "",
+        "entries": 2
+      },
+      {
+        "answer": "History received.",
+        "error": "",
+        "entries": 4
+      },
+      {
+        "answer": "Local answer.",
+        "error": "",
+        "entries": 2
+      }
+    ]
+  },
+  "model_reconstruction": {
+    "same_requests": true,
+    "same_http_and_rendered_results": true,
+    "turns": 3,
+    "variant": {
+      "field": "field-request-context-top",
+      "before": 3,
+      "after": 2,
+      "client": [
+        2,
+        2,
+        2
+      ],
+      "handler": [
+        2,
+        2,
+        2
+      ],
+      "remaining_request_and_result_equal": true
+    }
+  },
+  "refused": [
+    "unknown field",
+    "client identity",
+    "custom prompt",
+    "unknown frame",
+    "numeric delta",
+    "empty output",
+    "unmapped citations",
+    "unmapped suggestions",
+    "wrong type"
+  ],
+  "recorded": {
+    "input": {
+      "answer": "The capital of France is Paris. [Benefit_Options-2.pdf]. ",
+      "citations": 1,
+      "suggestions": 1
+    },
+    "envelope_only": {
+      "visible_answer": "",
+      "citations": 0,
+      "suggestions": 0
+    },
+    "counterfactual": {
+      "change": "2 to X in the citation filename, single frame",
+      "visible_answer": "The capital of France is Paris. 1. ",
+      "citations": 1,
+      "suggestions": 0
+    },
+    "adapter": "held",
+    "reason": "sources need a separate mapping"
+  },
+  "boundaries": {
+    "test-raw": [
+      "select",
+      "nest",
+      "translate"
+    ],
+    "test-fit": [
+      "intake",
+      "history",
+      "request",
+      "select",
+      "nest",
+      "serve",
+      "translate",
+      "stream",
+      "reset"
+    ]
+  }
+}

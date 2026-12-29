@@ -1,0 +1,4217 @@
+{
+  "intent-msft-a01": {
+    "class": "intent.expression.v1",
+    "title": "Search and chat over documents (.NET)",
+    "expression": "Search and chat over documents (.NET)",
+    "source": "compatibility/microsoft-twin/objects.json#/a01",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-rag.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo-csharp.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a02": {
+    "class": "intent.expression.v1",
+    "title": "Contoso retail assistant (.NET)",
+    "expression": "Contoso retail assistant (.NET)",
+    "source": "compatibility/microsoft-twin/objects.json#/a02",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-retail.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-contoso-chat-csharp-prompty.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-customer.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a03": {
+    "class": "intent.expression.v1",
+    "title": "Transcribe and summarize incident reports (.NET)",
+    "expression": "Transcribe and summarize incident reports (.NET)",
+    "source": "compatibility/microsoft-twin/objects.json#/a03",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-field.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-summarization-openai-csharp-prompty.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-audio.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-transcribe.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-summarize.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a04": {
+    "class": "intent.expression.v1",
+    "title": "Search and chat over documents (Python)",
+    "expression": "Search and chat over documents (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/a04",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-rag.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a05": {
+    "class": "intent.expression.v1",
+    "title": "Contoso creative writer (Python)",
+    "expression": "Contoso creative writer (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/a05",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-writer.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-contoso-creative-writer.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-research.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-compose.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-revise.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a06": {
+    "class": "intent.expression.v1",
+    "title": "Contoso retail assistant (Python)",
+    "expression": "Contoso retail assistant (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/a06",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-retail.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-contoso-chat.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-customer.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a07": {
+    "class": "intent.expression.v1",
+    "title": "Transcribe and summarize incident reports (Python)",
+    "expression": "Transcribe and summarize incident reports (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/a07",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-field.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-summarization-openai-python-promptflow.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-audio.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-transcribe.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-summarize.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a08": {
+    "class": "intent.expression.v1",
+    "title": "Analyze orders with an assistant (Python)",
+    "expression": "Analyze orders with an assistant (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/a08",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-analytics.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-assistant-data-openai-python-promptflow.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-tools.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a09": {
+    "class": "intent.expression.v1",
+    "title": "Search and chat over documents (Java)",
+    "expression": "Search and chat over documents (Java)",
+    "source": "compatibility/microsoft-twin/objects.json#/a09",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-rag.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo-java.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a10": {
+    "class": "intent.expression.v1",
+    "title": "Multi-agent banking assistant (Java)",
+    "expression": "Multi-agent banking assistant (Java)",
+    "source": "compatibility/microsoft-twin/objects.json#/a10",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-banking.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-agent-openai-java-banking-assistant.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-route.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-tools.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a11": {
+    "class": "intent.expression.v1",
+    "title": "Search and chat over documents (JavaScript)",
+    "expression": "Search and chat over documents (JavaScript)",
+    "source": "compatibility/microsoft-twin/objects.json#/a11",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-rag.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-javascript.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a12": {
+    "class": "intent.expression.v1",
+    "title": "Azure OpenAI chat frontend (JavaScript)",
+    "expression": "Azure OpenAI chat frontend (JavaScript)",
+    "source": "compatibility/microsoft-twin/objects.json#/a12",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-client.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-openai-chat-frontend.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-history.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-transport.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-a13": {
+    "class": "intent.expression.v1",
+    "title": "Serverless chat with LangChain.js (JavaScript)",
+    "expression": "Serverless chat with LangChain.js (JavaScript)",
+    "source": "compatibility/microsoft-twin/objects.json#/a13",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-goal-serverless.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-serverless-chat-langchainjs.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-history.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "maps_to",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-adapter": {
+    "class": "intent.intervention.v1",
+    "title": "Join the two interfaces without changing either original",
+    "expression": "Join the two interfaces without changing either original",
+    "source": "compatibility/microsoft-twin/objects.json#/adapter",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-interface.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-authority.json#/id"
+      }
+    ]
+  },
+  "intent-msft-authority": {
+    "class": "intent.instance.v1",
+    "title": "A local result cannot authorize live services, release or a claim of user acceptance.",
+    "expression": "A local result cannot authorize live services, release or a claim of user acceptance.",
+    "source": "compatibility/microsoft-twin/objects.json#/authority",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-b01": {
+    "class": "intent.expression.v1",
+    "title": "Container Apps load balancing (.NET)",
+    "expression": "Container Apps load balancing (.NET)",
+    "source": "compatibility/microsoft-twin/objects.json#/b01",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-block-aca-balance.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-openai-aca-lb.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a01.json#/id"
+      }
+    ]
+  },
+  "intent-msft-b02": {
+    "class": "intent.expression.v1",
+    "title": "Filter documents by user permissions (Python)",
+    "expression": "Filter documents by user permissions (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/b02",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-block-document-permissions.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-b03": {
+    "class": "intent.expression.v1",
+    "title": "Container Apps load balancing (Python)",
+    "expression": "Container Apps load balancing (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/b03",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-block-aca-balance.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-openai-aca-lb.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-b04": {
+    "class": "intent.expression.v1",
+    "title": "Exercise chat requests with Locust (Python)",
+    "expression": "Exercise chat requests with Locust (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/b04",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-block-load-test.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-b05": {
+    "class": "intent.expression.v1",
+    "title": "Use the Responses API with Entra ID (Python)",
+    "expression": "Use the Responses API with Entra ID (Python)",
+    "source": "compatibility/microsoft-twin/objects.json#/b05",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-block-keyless.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-openai-starter.json#/id"
+      }
+    ]
+  },
+  "intent-msft-b06": {
+    "class": "intent.expression.v1",
+    "title": "API Management load balancing (JavaScript)",
+    "expression": "API Management load balancing (JavaScript)",
+    "source": "compatibility/microsoft-twin/objects.json#/b06",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-block-apim-balance.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-openai-apim-lb.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a11.json#/id"
+      }
+    ]
+  },
+  "intent-msft-block-aca-balance": {
+    "class": "intent.instance.v1",
+    "title": "Container Apps load balancing",
+    "expression": "Container Apps load balancing",
+    "source": "compatibility/microsoft-twin/objects.json#/block-aca-balance",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-block-apim-balance": {
+    "class": "intent.instance.v1",
+    "title": "API Management load balancing",
+    "expression": "API Management load balancing",
+    "source": "compatibility/microsoft-twin/objects.json#/block-apim-balance",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-block-document-permissions": {
+    "class": "intent.instance.v1",
+    "title": "Filter documents by user permissions",
+    "expression": "Filter documents by user permissions",
+    "source": "compatibility/microsoft-twin/objects.json#/block-document-permissions",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-block-keyless": {
+    "class": "intent.instance.v1",
+    "title": "Use the Responses API with Entra ID",
+    "expression": "Use the Responses API with Entra ID",
+    "source": "compatibility/microsoft-twin/objects.json#/block-keyless",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-block-load-test": {
+    "class": "intent.instance.v1",
+    "title": "Exercise chat requests with Locust",
+    "expression": "Exercise chat requests with Locust",
+    "source": "compatibility/microsoft-twin/objects.json#/block-load-test",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-bootstrap": {
+    "class": "intent.instance.v1",
+    "title": "Recover a clean Microsoft application",
+    "expression": "Recover a clean Microsoft application",
+    "source": "compatibility/microsoft-twin/objects.json#/bootstrap",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-browser": {
+    "class": "intent.instance.v1",
+    "title": "Reconstruct a chat client independently",
+    "expression": "Reconstruct a chat client independently",
+    "source": "compatibility/microsoft-twin/objects.json#/browser",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-control.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-isolate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-after-reset": {
+    "class": "intent.instance.v1",
+    "title": "after-reset",
+    "expression": "after-reset",
+    "source": "compatibility/microsoft-twin/objects.json#/case-after-reset",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-clear": {
+    "class": "intent.instance.v1",
+    "title": "clear",
+    "expression": "clear",
+    "source": "compatibility/microsoft-twin/objects.json#/case-clear",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-empty": {
+    "class": "intent.instance.v1",
+    "title": "empty",
+    "expression": "empty",
+    "source": "compatibility/microsoft-twin/objects.json#/case-empty",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-filtered": {
+    "class": "intent.instance.v1",
+    "title": "filtered",
+    "expression": "filtered",
+    "source": "compatibility/microsoft-twin/objects.json#/case-filtered",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-follow-up": {
+    "class": "intent.instance.v1",
+    "title": "follow-up",
+    "expression": "follow-up",
+    "source": "compatibility/microsoft-twin/objects.json#/case-follow-up",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-initial": {
+    "class": "intent.instance.v1",
+    "title": "initial",
+    "expression": "initial",
+    "source": "compatibility/microsoft-twin/objects.json#/case-initial",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-recovery": {
+    "class": "intent.instance.v1",
+    "title": "recovery",
+    "expression": "recovery",
+    "source": "compatibility/microsoft-twin/objects.json#/case-recovery",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-refund": {
+    "class": "intent.instance.v1",
+    "title": "refund",
+    "expression": "refund",
+    "source": "compatibility/microsoft-twin/objects.json#/case-refund",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-1": {
+    "class": "intent.instance.v1",
+    "title": "repeat-1",
+    "expression": "repeat-1",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-1",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-10": {
+    "class": "intent.instance.v1",
+    "title": "repeat-10",
+    "expression": "repeat-10",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-10",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-11": {
+    "class": "intent.instance.v1",
+    "title": "repeat-11",
+    "expression": "repeat-11",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-11",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-12": {
+    "class": "intent.instance.v1",
+    "title": "repeat-12",
+    "expression": "repeat-12",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-12",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-2": {
+    "class": "intent.instance.v1",
+    "title": "repeat-2",
+    "expression": "repeat-2",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-2",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-3": {
+    "class": "intent.instance.v1",
+    "title": "repeat-3",
+    "expression": "repeat-3",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-3",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-4": {
+    "class": "intent.instance.v1",
+    "title": "repeat-4",
+    "expression": "repeat-4",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-4",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-5": {
+    "class": "intent.instance.v1",
+    "title": "repeat-5",
+    "expression": "repeat-5",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-5",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-6": {
+    "class": "intent.instance.v1",
+    "title": "repeat-6",
+    "expression": "repeat-6",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-6",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-7": {
+    "class": "intent.instance.v1",
+    "title": "repeat-7",
+    "expression": "repeat-7",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-7",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-8": {
+    "class": "intent.instance.v1",
+    "title": "repeat-8",
+    "expression": "repeat-8",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-8",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-repeat-9": {
+    "class": "intent.instance.v1",
+    "title": "repeat-9",
+    "expression": "repeat-9",
+    "source": "compatibility/microsoft-twin/objects.json#/case-repeat-9",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-reset": {
+    "class": "intent.instance.v1",
+    "title": "reset",
+    "expression": "reset",
+    "source": "compatibility/microsoft-twin/objects.json#/case-reset",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-restart": {
+    "class": "intent.instance.v1",
+    "title": "restart",
+    "expression": "restart",
+    "source": "compatibility/microsoft-twin/objects.json#/case-restart",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-suggestion": {
+    "class": "intent.instance.v1",
+    "title": "suggestion",
+    "expression": "suggestion",
+    "source": "compatibility/microsoft-twin/objects.json#/case-suggestion",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-case-unavailable": {
+    "class": "intent.instance.v1",
+    "title": "unavailable",
+    "expression": "unavailable",
+    "source": "compatibility/microsoft-twin/objects.json#/case-unavailable",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-compatibility": {
+    "class": "intent.instance.v1",
+    "title": "Measure actual fit and return a scoped finding",
+    "expression": "Measure actual fit and return a scoped finding",
+    "source": "compatibility/microsoft-twin/objects.json#/compatibility",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-control": {
+    "class": "intent.instance.v1",
+    "title": "Maintain a stable Microsoft control across comparisons",
+    "expression": "Maintain a stable Microsoft control across comparisons",
+    "source": "compatibility/microsoft-twin/objects.json#/control",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-failure": {
+    "class": "intent.intervention.v1",
+    "title": "Report failures and preserve partial text",
+    "expression": "Report failures and preserve partial text",
+    "source": "compatibility/microsoft-twin/objects.json#/failure",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-failure-messages-400.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-failure-messages-default.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-feedback": {
+    "class": "intent.instance.v1",
+    "title": "Trace failures to the earliest broken dependency and preserve unaffected behavior.",
+    "expression": "Trace failures to the earliest broken dependency and preserve unaffected behavior.",
+    "source": "compatibility/microsoft-twin/objects.json#/feedback",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-failure-messages-400": {
+    "class": "intent.instance.v1",
+    "title": "Bind failure/messages/400",
+    "expression": "Bind failure/messages/400",
+    "source": "compatibility/microsoft-twin/objects.json#/field-failure-messages-400",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-failure.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-failure-messages-default": {
+    "class": "intent.instance.v1",
+    "title": "Bind failure/messages/default",
+    "expression": "Bind failure/messages/default",
+    "source": "compatibility/microsoft-twin/objects.json#/field-failure-messages-default",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-failure.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-format-citation": {
+    "class": "intent.instance.v1",
+    "title": "Bind format/citation",
+    "expression": "Bind format/citation",
+    "source": "compatibility/microsoft-twin/objects.json#/field-format-citation",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-format.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-format-list": {
+    "class": "intent.instance.v1",
+    "title": "Bind format/list",
+    "expression": "Bind format/list",
+    "source": "compatibility/microsoft-twin/objects.json#/field-format-list",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-format.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-format-questionmarkers": {
+    "class": "intent.instance.v1",
+    "title": "Bind format/questionMarkers",
+    "expression": "Bind format/questionMarkers",
+    "source": "compatibility/microsoft-twin/objects.json#/field-format-questionmarkers",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-format.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-history-priorsuffix": {
+    "class": "intent.instance.v1",
+    "title": "Bind history/priorSuffix",
+    "expression": "Bind history/priorSuffix",
+    "source": "compatibility/microsoft-twin/objects.json#/field-history-priorsuffix",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-history.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-history-roles": {
+    "class": "intent.instance.v1",
+    "title": "Bind history/roles",
+    "expression": "Bind history/roles",
+    "source": "compatibility/microsoft-twin/objects.json#/field-history-roles",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-history.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-intake-empty": {
+    "class": "intent.instance.v1",
+    "title": "Bind intake/empty",
+    "expression": "Bind intake/empty",
+    "source": "compatibility/microsoft-twin/objects.json#/field-intake-empty",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-intake.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-intake-prompts": {
+    "class": "intent.instance.v1",
+    "title": "Bind intake/prompts",
+    "expression": "Bind intake/prompts",
+    "source": "compatibility/microsoft-twin/objects.json#/field-intake-prompts",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-intake.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-nest-allow": {
+    "class": "intent.instance.v1",
+    "title": "Bind nest/allow",
+    "expression": "Bind nest/allow",
+    "source": "compatibility/microsoft-twin/objects.json#/field-nest-allow",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-nest.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-nest-ignoredefaults": {
+    "class": "intent.instance.v1",
+    "title": "Bind nest/ignoreDefaults",
+    "expression": "Bind nest/ignoreDefaults",
+    "source": "compatibility/microsoft-twin/objects.json#/field-nest-ignoredefaults",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-nest.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-nest-into": {
+    "class": "intent.instance.v1",
+    "title": "Bind nest/into",
+    "expression": "Bind nest/into",
+    "source": "compatibility/microsoft-twin/objects.json#/field-nest-into",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-nest.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-approach": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/approach",
+    "expression": "Bind request/context/approach",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-approach",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-exclude-category": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/exclude_category",
+    "expression": "Bind request/context/exclude_category",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-exclude-category",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-prompt-template": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/prompt_template",
+    "expression": "Bind request/context/prompt_template",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-prompt-template",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-prompt-template-prefix": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/prompt_template_prefix",
+    "expression": "Bind request/context/prompt_template_prefix",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-prompt-template-prefix",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-prompt-template-suffix": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/prompt_template_suffix",
+    "expression": "Bind request/context/prompt_template_suffix",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-prompt-template-suffix",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-retrieval-mode": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/retrieval_mode",
+    "expression": "Bind request/context/retrieval_mode",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-retrieval-mode",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-semantic-captions": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/semantic_captions",
+    "expression": "Bind request/context/semantic_captions",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-semantic-captions",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-semantic-ranker": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/semantic_ranker",
+    "expression": "Bind request/context/semantic_ranker",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-semantic-ranker",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-suggest-followup--d3076f17": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/suggest_followup_questions",
+    "expression": "Bind request/context/suggest_followup_questions",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-suggest-followup--d3076f17",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-context-top": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/context/top",
+    "expression": "Bind request/context/top",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-context-top",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-method": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/method",
+    "expression": "Bind request/method",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-method",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-resource": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/resource",
+    "expression": "Bind request/resource",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-resource",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-request-stream": {
+    "class": "intent.instance.v1",
+    "title": "Bind request/stream",
+    "expression": "Bind request/stream",
+    "source": "compatibility/microsoft-twin/objects.json#/field-request-stream",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-reset-clearthread": {
+    "class": "intent.instance.v1",
+    "title": "Bind reset/clearThread",
+    "expression": "Bind reset/clearThread",
+    "source": "compatibility/microsoft-twin/objects.json#/field-reset-clearthread",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reset.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-reset-restoreprompts": {
+    "class": "intent.instance.v1",
+    "title": "Bind reset/restorePrompts",
+    "expression": "Bind reset/restorePrompts",
+    "source": "compatibility/microsoft-twin/objects.json#/field-reset-restoreprompts",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reset.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-select-from": {
+    "class": "intent.instance.v1",
+    "title": "Bind select/from",
+    "expression": "Bind select/from",
+    "source": "compatibility/microsoft-twin/objects.json#/field-select-from",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-select.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-select-method": {
+    "class": "intent.instance.v1",
+    "title": "Bind select/method",
+    "expression": "Bind select/method",
+    "source": "compatibility/microsoft-twin/objects.json#/field-select-method",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-select.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-select-stream": {
+    "class": "intent.instance.v1",
+    "title": "Bind select/stream",
+    "expression": "Bind select/stream",
+    "source": "compatibility/microsoft-twin/objects.json#/field-select-stream",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-select.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-select-to": {
+    "class": "intent.instance.v1",
+    "title": "Bind select/to",
+    "expression": "Bind select/to",
+    "source": "compatibility/microsoft-twin/objects.json#/field-select-to",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-select.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-serve-contenttype": {
+    "class": "intent.instance.v1",
+    "title": "Bind serve/contentType",
+    "expression": "Bind serve/contentType",
+    "source": "compatibility/microsoft-twin/objects.json#/field-serve-contenttype",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-serve.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-stream-blockedreason": {
+    "class": "intent.instance.v1",
+    "title": "Bind stream/blockedReason",
+    "expression": "Bind stream/blockedReason",
+    "source": "compatibility/microsoft-twin/objects.json#/field-stream-blockedreason",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-stream.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-stream-choice": {
+    "class": "intent.instance.v1",
+    "title": "Bind stream/choice",
+    "expression": "Bind stream/choice",
+    "source": "compatibility/microsoft-twin/objects.json#/field-stream-choice",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-stream.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-translate-context": {
+    "class": "intent.instance.v1",
+    "title": "Bind translate/context",
+    "expression": "Bind translate/context",
+    "source": "compatibility/microsoft-twin/objects.json#/field-translate-context",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-translate-destination": {
+    "class": "intent.instance.v1",
+    "title": "Bind translate/destination",
+    "expression": "Bind translate/destination",
+    "source": "compatibility/microsoft-twin/objects.json#/field-translate-destination",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-translate-field": {
+    "class": "intent.instance.v1",
+    "title": "Bind translate/field",
+    "expression": "Bind translate/field",
+    "source": "compatibility/microsoft-twin/objects.json#/field-translate-field",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-translate-followups": {
+    "class": "intent.instance.v1",
+    "title": "Bind translate/followups",
+    "expression": "Bind translate/followups",
+    "source": "compatibility/microsoft-twin/objects.json#/field-translate-followups",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-field-translate-text": {
+    "class": "intent.instance.v1",
+    "title": "Bind translate/text",
+    "expression": "Bind translate/text",
+    "source": "compatibility/microsoft-twin/objects.json#/field-translate-text",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-audio": {
+    "class": "intent.instance.v1",
+    "title": "Obtain the recording",
+    "expression": "Obtain the recording",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-audio",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-capture": {
+    "class": "intent.instance.v1",
+    "title": "Capture the question",
+    "expression": "Capture the question",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-capture",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-compose": {
+    "class": "intent.instance.v1",
+    "title": "Write a draft",
+    "expression": "Write a draft",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-compose",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-customer": {
+    "class": "intent.instance.v1",
+    "title": "Resolve sample customer context",
+    "expression": "Resolve sample customer context",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-customer",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-display": {
+    "class": "intent.instance.v1",
+    "title": "Present a usable reply",
+    "expression": "Present a usable reply",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-display",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-generate": {
+    "class": "intent.instance.v1",
+    "title": "Generate a response",
+    "expression": "Generate a response",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-generate",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-history": {
+    "class": "intent.instance.v1",
+    "title": "Collect prior turns",
+    "expression": "Collect prior turns",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-history",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-research": {
+    "class": "intent.instance.v1",
+    "title": "Select source material",
+    "expression": "Select source material",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-research",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-retrieve": {
+    "class": "intent.instance.v1",
+    "title": "Find supporting records",
+    "expression": "Find supporting records",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-retrieve",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-revise": {
+    "class": "intent.instance.v1",
+    "title": "Review the draft",
+    "expression": "Review the draft",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-revise",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-route": {
+    "class": "intent.instance.v1",
+    "title": "Choose a specialist",
+    "expression": "Choose a specialist",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-route",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-summarize": {
+    "class": "intent.instance.v1",
+    "title": "Reduce a transcript to an issue",
+    "expression": "Reduce a transcript to an issue",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-summarize",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-tools": {
+    "class": "intent.instance.v1",
+    "title": "Select a data operation",
+    "expression": "Select a data operation",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-tools",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-transcribe": {
+    "class": "intent.instance.v1",
+    "title": "Convert speech to text",
+    "expression": "Convert speech to text",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-transcribe",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-fn-transport": {
+    "class": "intent.instance.v1",
+    "title": "Exchange the request and response",
+    "expression": "Exchange the request and response",
+    "source": "compatibility/microsoft-twin/objects.json#/fn-transport",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      }
+    ]
+  },
+  "intent-msft-format": {
+    "class": "intent.intervention.v1",
+    "title": "Render steps, citations and follow-ups",
+    "expression": "Render steps, citations and follow-ups",
+    "source": "compatibility/microsoft-twin/objects.json#/format",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-format-list.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-format-citation.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-format-questionmarkers.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-analytics": {
+    "class": "intent.instance.v1",
+    "title": "Answer an operational question from orders",
+    "expression": "Answer an operational question from orders",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-analytics",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-tools.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-banking": {
+    "class": "intent.instance.v1",
+    "title": "Route a banking request to a specialist",
+    "expression": "Route a banking request to a specialist",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-banking",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-route.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-tools.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-client": {
+    "class": "intent.instance.v1",
+    "title": "Preserve a multi-turn chat in a browser",
+    "expression": "Preserve a multi-turn chat in a browser",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-client",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-history.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-transport.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-field": {
+    "class": "intent.instance.v1",
+    "title": "Turn a spoken incident into a concise report",
+    "expression": "Turn a spoken incident into a concise report",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-field",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-audio.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-transcribe.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-summarize.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-rag": {
+    "class": "intent.instance.v1",
+    "title": "Answer a question from documents",
+    "expression": "Answer a question from documents",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-rag",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-retail": {
+    "class": "intent.instance.v1",
+    "title": "Answer a product question in customer context",
+    "expression": "Answer a product question in customer context",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-retail",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-customer.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-generate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-serverless": {
+    "class": "intent.instance.v1",
+    "title": "Answer from documents through a function",
+    "expression": "Answer from documents through a function",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-serverless",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-capture.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-history.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-retrieve.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-generate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-display.json#/id"
+      }
+    ]
+  },
+  "intent-msft-goal-writer": {
+    "class": "intent.instance.v1",
+    "title": "Create a draft from product evidence",
+    "expression": "Create a draft from product evidence",
+    "source": "compatibility/microsoft-twin/objects.json#/goal-writer",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-research.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-compose.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-fn-revise.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-client-identity": {
+    "class": "intent.instance.v1",
+    "title": "Decline client identity",
+    "expression": "Decline client identity",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-client-identity",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-custom-prompt": {
+    "class": "intent.instance.v1",
+    "title": "Decline custom prompt",
+    "expression": "Decline custom prompt",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-custom-prompt",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-empty-output": {
+    "class": "intent.instance.v1",
+    "title": "Decline empty output",
+    "expression": "Decline empty output",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-empty-output",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-numeric-delta": {
+    "class": "intent.instance.v1",
+    "title": "Decline numeric delta",
+    "expression": "Decline numeric delta",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-numeric-delta",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-unknown-field": {
+    "class": "intent.instance.v1",
+    "title": "Decline unknown field",
+    "expression": "Decline unknown field",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-unknown-field",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-unknown-frame": {
+    "class": "intent.instance.v1",
+    "title": "Decline unknown frame",
+    "expression": "Decline unknown frame",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-unknown-frame",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-unmapped-citations": {
+    "class": "intent.instance.v1",
+    "title": "Decline unmapped citations",
+    "expression": "Decline unmapped citations",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-unmapped-citations",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-unmapped-suggestions": {
+    "class": "intent.instance.v1",
+    "title": "Decline unmapped suggestions",
+    "expression": "Decline unmapped suggestions",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-unmapped-suggestions",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guard-wrong-type": {
+    "class": "intent.instance.v1",
+    "title": "Decline wrong type",
+    "expression": "Decline wrong type",
+    "source": "compatibility/microsoft-twin/objects.json#/guard-wrong-type",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guide-a01": {
+    "class": "intent.instance.v1",
+    "title": "Start the .NET Search and chat over documents sample",
+    "expression": "Start the .NET Search and chat over documents sample",
+    "source": "compatibility/microsoft-twin/objects.json#/guide-a01",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-a01.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-a01.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guide-a04": {
+    "class": "intent.instance.v1",
+    "title": "Start the Python Search and chat over documents sample",
+    "expression": "Start the Python Search and chat over documents sample",
+    "source": "compatibility/microsoft-twin/objects.json#/guide-a04",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-a04.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guide-a09": {
+    "class": "intent.instance.v1",
+    "title": "Start the Java Search and chat over documents sample",
+    "expression": "Start the Java Search and chat over documents sample",
+    "source": "compatibility/microsoft-twin/objects.json#/guide-a09",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-a09.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-a09.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guide-a11": {
+    "class": "intent.instance.v1",
+    "title": "Start the JavaScript Search and chat over documents sample",
+    "expression": "Start the JavaScript Search and chat over documents sample",
+    "source": "compatibility/microsoft-twin/objects.json#/guide-a11",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-a11.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-a11.json#/id"
+      }
+    ]
+  },
+  "intent-msft-guide-a13": {
+    "class": "intent.instance.v1",
+    "title": "Start the JavaScript Serverless chat with LangChain.js sample",
+    "expression": "Start the JavaScript Serverless chat with LangChain.js sample",
+    "source": "compatibility/microsoft-twin/objects.json#/guide-a13",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-a13.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-a13.json#/id"
+      }
+    ]
+  },
+  "intent-msft-history": {
+    "class": "intent.intervention.v1",
+    "title": "Preserve conversation history",
+    "expression": "Preserve conversation history",
+    "source": "compatibility/microsoft-twin/objects.json#/history",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-history-priorsuffix.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-history-roles.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-history.json#/id"
+      }
+    ]
+  },
+  "intent-msft-intake": {
+    "class": "intent.intervention.v1",
+    "title": "Collect the draft",
+    "expression": "Collect the draft",
+    "source": "compatibility/microsoft-twin/objects.json#/intake",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-intake-prompts.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-intake-empty.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-capture.json#/id"
+      }
+    ]
+  },
+  "intent-msft-interface": {
+    "class": "intent.problem.v1",
+    "title": "A working client and a working server can still disagree on the wire",
+    "expression": "A working client and a working server can still disagree on the wire",
+    "source": "compatibility/microsoft-twin/objects.json#/interface",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      }
+    ]
+  },
+  "intent-msft-isolate": {
+    "class": "intent.instance.v1",
+    "title": "Treat incoming data as inert. Use a reviewed local driver with synthetic values.",
+    "expression": "Treat incoming data as inert. Use a reviewed local driver with synthetic values.",
+    "source": "compatibility/microsoft-twin/objects.json#/isolate",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-learn-check": {
+    "class": "intent.instance.v1",
+    "title": "Recheck the listings and current source revisions",
+    "expression": "Recheck the listings and current source revisions",
+    "source": "compatibility/microsoft-twin/objects.json#/learn-check",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-clean.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-openai-aca-lb.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-openai-starter.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-openai-apim-lb.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo-csharp.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-contoso-chat-csharp-prompty.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-summarization-openai-csharp-prompty.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-contoso-creative-writer.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-contoso-chat.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-summarization-openai-python-promptflow.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-assistant-data-openai-python-promptflow.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-demo-java.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-agent-openai-java-banking-assistant.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-search-openai-javascript.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-azure-openai-chat-frontend.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-src-serverless-chat-langchainjs.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-clean.json#/id"
+      }
+    ]
+  },
+  "intent-msft-nest": {
+    "class": "intent.intervention.v1",
+    "title": "Carry retrieval options to the service",
+    "expression": "Carry retrieval options to the service",
+    "source": "compatibility/microsoft-twin/objects.json#/nest",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-adapter.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-nest-into.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-nest-allow.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-nest-ignoredefaults.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-transport.json#/id"
+      }
+    ]
+  },
+  "intent-msft-observed-adapted": {
+    "class": "intent.instance.v1",
+    "title": "Three local turns preserved settings and history",
+    "expression": "Three local turns preserved settings and history",
+    "source": "compatibility/microsoft-twin/objects.json#/observed-adapted",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-observed-digit": {
+    "class": "intent.instance.v1",
+    "title": "Change one character in the citation and compare the visible answer",
+    "expression": "Change one character in the citation and compare the visible answer",
+    "source": "compatibility/microsoft-twin/objects.json#/observed-digit",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-recorded.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-recorded.json#/id"
+      }
+    ]
+  },
+  "intent-msft-observed-direct": {
+    "class": "intent.instance.v1",
+    "title": "A successful status concealed an unusable reply",
+    "expression": "A successful status concealed an unusable reply",
+    "source": "compatibility/microsoft-twin/objects.json#/observed-direct",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-raw.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-raw.json#/id"
+      }
+    ]
+  },
+  "intent-msft-observed-rebuilt": {
+    "class": "intent.instance.v1",
+    "title": "Compare the assembled model to the control",
+    "expression": "Compare the assembled model to the control",
+    "source": "compatibility/microsoft-twin/objects.json#/observed-rebuilt",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-fit.json#/id"
+      }
+    ]
+  },
+  "intent-msft-observed-rich": {
+    "class": "intent.instance.v1",
+    "title": "Protect answers with citations and follow-up questions",
+    "expression": "Protect answers with citations and follow-up questions",
+    "source": "compatibility/microsoft-twin/objects.json#/observed-rich",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-recorded.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-recorded.json#/id"
+      }
+    ]
+  },
+  "intent-msft-preserve": {
+    "class": "intent.instance.v1",
+    "title": "Pin every revision and preserve the original bytes.",
+    "expression": "Pin every revision and preserve the original bytes.",
+    "source": "compatibility/microsoft-twin/objects.json#/preserve",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-recipe-client": {
+    "class": "intent.expression.v1",
+    "title": "Recreate the client model",
+    "expression": "Recreate the client model",
+    "source": "compatibility/microsoft-twin/objects.json#/recipe-client",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-intake.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-history.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-stream.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-format.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-failure.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-reset.json#/id"
+      }
+    ]
+  },
+  "intent-msft-recipe-conversation": {
+    "class": "intent.expression.v1",
+    "title": "Run the combined lifecycle, including recovery and reset",
+    "expression": "Run the combined lifecycle, including recovery and reset",
+    "source": "compatibility/microsoft-twin/objects.json#/recipe-conversation",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-intake.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-history.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-select.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-nest.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-serve.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-stream.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-format.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-failure.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-reset.json#/id"
+      }
+    ]
+  },
+  "intent-msft-recipe-join": {
+    "class": "intent.expression.v1",
+    "title": "Translate the streaming exchange",
+    "expression": "Translate the streaming exchange",
+    "source": "compatibility/microsoft-twin/objects.json#/recipe-join",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-select.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-nest.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-serve.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-translate.json#/id"
+      }
+    ]
+  },
+  "intent-msft-recorded-follow-up": {
+    "class": "intent.instance.v1",
+    "title": "follow-up",
+    "expression": "follow-up",
+    "source": "compatibility/microsoft-twin/objects.json#/recorded-follow-up",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-recorded-partial": {
+    "class": "intent.instance.v1",
+    "title": "partial",
+    "expression": "partial",
+    "source": "compatibility/microsoft-twin/objects.json#/recorded-partial",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-recorded-rental": {
+    "class": "intent.instance.v1",
+    "title": "rental",
+    "expression": "rental",
+    "source": "compatibility/microsoft-twin/objects.json#/recorded-rental",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-original.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-azure-sdk-for-python": {
+    "class": "intent.instance.v1",
+    "title": "Use the Azure AI evaluation SDK and agent samples. Scope is limited to two SDK folders.",
+    "expression": "Use the Azure AI evaluation SDK and agent samples. Scope is limited to two SDK folders.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-azure-sdk-for-python",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-opendigitaltwins-building": {
+    "class": "intent.instance.v1",
+    "title": "Compare an older building ontology only.",
+    "expression": "Compare an older building ontology only.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-opendigitaltwins-building",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-opendigitaltwins-dtdl": {
+    "class": "intent.instance.v1",
+    "title": "Represent twin identity and relationships. DTDL alone cannot execute behavior.",
+    "expression": "Represent twin identity and relationships. DTDL alone cannot execute behavior.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-opendigitaltwins-dtdl",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-agent-skills-dotnet-demo": {
+    "class": "intent.instance.v1",
+    "title": "Look up historical .NET skill examples. Use the maintained framework samples for new work.",
+    "expression": "Look up historical .NET skill examples. Use the maintained framework samples for new work.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-agent-skills-dotnet-demo",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-ai-gateway": {
+    "class": "intent.instance.v1",
+    "title": "Study API Management patterns for tool and model routing.",
+    "expression": "Study API Management patterns for tool and model routing.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-ai-gateway",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-app-service-agentic-5bb2e69e": {
+    "class": "intent.instance.v1",
+    "title": "Compare two agent providers in a .NET app. Check reuse terms first.",
+    "expression": "Compare two agent providers in a .NET app. Check reuse terms first.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-app-service-agentic-5bb2e69e",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-azd-ai-starter-basic": {
+    "class": "intent.instance.v1",
+    "title": "Inspect a Foundry starter project before any Azure provisioning.",
+    "expression": "Inspect a Foundry starter project before any Azure provisioning.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-azd-ai-starter-basic",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-azure-ai-content-un-18fb5781": {
+    "class": "intent.instance.v1",
+    "title": "Compare field extraction examples and integration tests in .NET.",
+    "expression": "Compare field extraction examples and integration tests in .NET.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-azure-ai-content-un-18fb5781",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-azure-ai-content-un-2984f53b": {
+    "class": "intent.instance.v1",
+    "title": "Examine field extraction and confidence in Python.",
+    "expression": "Examine field extraction and confidence in Python.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-azure-ai-content-un-2984f53b",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-azureai-samples": {
+    "class": "intent.instance.v1",
+    "title": "Review community-led Azure AI samples, simulators and graders.",
+    "expression": "Review community-led Azure AI samples, simulators and graders.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-azureai-samples",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-digital-twins-samples": {
+    "class": "intent.instance.v1",
+    "title": "Inspect concrete Azure Digital Twins instances and relationships.",
+    "expression": "Inspect concrete Azure Digital Twins instances and relationships.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-digital-twins-samples",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-azure-samples-remote-mcp-function-37f8060e": {
+    "class": "intent.instance.v1",
+    "title": "Inspect a remote MCP service and companion UI.",
+    "expression": "Inspect a remote MCP service and companion UI.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-azure-samples-remote-mcp-function-37f8060e",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-github-awesome-copilot": {
+    "class": "intent.instance.v1",
+    "title": "Browse community contributions as comparisons only.",
+    "expression": "Browse community contributions as comparisons only.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-github-awesome-copilot",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-github-spec-kit": {
+    "class": "intent.instance.v1",
+    "title": "Compare spec-driven planning and tasks. Separate GitHub project.",
+    "expression": "Compare spec-driven planning and tasks. Separate GitHub project.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-github-spec-kit",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-adaptivecards": {
+    "class": "intent.instance.v1",
+    "title": "Check card payloads against versioned schemas.",
+    "expression": "Check card payloads against versioned schemas.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-adaptivecards",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agent-framework": {
+    "class": "intent.instance.v1",
+    "title": "Build typed workflows, load file skills and compare progress with final results.",
+    "expression": "Build typed workflows, load file skills and compare progress with final results.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agent-framework",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agent-framework-samples": {
+    "class": "intent.instance.v1",
+    "title": "Compare workflow, evaluation and tracing examples.",
+    "expression": "Compare workflow, evaluation and tracing examples.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agent-framework-samples",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agent365-devtools": {
+    "class": "intent.instance.v1",
+    "title": "Explore the CLI setup and workflow guidance.",
+    "expression": "Explore the CLI setup and workflow guidance.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agent365-devtools",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agent365-samples": {
+    "class": "intent.instance.v1",
+    "title": "Explore how agents integrate with Agent 365.",
+    "expression": "Explore how agents integrate with Agent 365.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agent365-samples",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agentic-agile-template": {
+    "class": "intent.instance.v1",
+    "title": "Frame a story with testable acceptance criteria.",
+    "expression": "Frame a story with testable acceptance criteria.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agentic-agile-template",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agents": {
+    "class": "intent.instance.v1",
+    "title": "Check configuration against the SDK schema.",
+    "expression": "Check configuration against the SDK schema.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agents",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agents-for-js": {
+    "class": "intent.instance.v1",
+    "title": "Compare the JavaScript agent SDK and card actions.",
+    "expression": "Compare the JavaScript agent SDK and card actions.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agents-for-js",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-agentschema": {
+    "class": "intent.instance.v1",
+    "title": "Check the agent manifest and the selected agent type separately.",
+    "expression": "Check the agent manifest and the selected agent type separately.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-agentschema",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-ai-agents-for-beginners": {
+    "class": "intent.instance.v1",
+    "title": "Walk through tool use, retrieval, memory and multi-agent lessons.",
+    "expression": "Walk through tool use, retrieval, memory and multi-agent lessons.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-ai-agents-for-beginners",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-azure-skills": {
+    "class": "intent.instance.v1",
+    "title": "Use Azure-specific guidance for Foundry agents, datasets and regression review.",
+    "expression": "Use Azure-specific guidance for Foundry agents, datasets and regression review.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-azure-skills",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-cat-agent-skills": {
+    "class": "intent.instance.v1",
+    "title": "Compare Copilot Studio skill submissions and evaluation design.",
+    "expression": "Compare Copilot Studio skill submissions and evaluation design.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-cat-agent-skills",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-fabric-samples": {
+    "class": "intent.instance.v1",
+    "title": "Review Fabric ontology examples for linked entities.",
+    "expression": "Review Fabric ontology examples for linked entities.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-fabric-samples",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-foundry-dev-tools": {
+    "class": "intent.instance.v1",
+    "title": "Evaluate Foundry developer tooling for VS Code.",
+    "expression": "Evaluate Foundry developer tooling for VS Code.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-foundry-dev-tools",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-graphrag": {
+    "class": "intent.instance.v1",
+    "title": "Investigate graph-based retrieval and extraction when evidence spans documents.",
+    "expression": "Investigate graph-based retrieval and extraction when evidence spans documents.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-graphrag",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-hve-core": {
+    "class": "intent.instance.v1",
+    "title": "Build and review reusable instructions, agents and skills with HVE Core.",
+    "expression": "Build and review reusable instructions, agents and skills with HVE Core.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-hve-core",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-m365-agent-templates": {
+    "class": "intent.instance.v1",
+    "title": "Use real template structures with adversarial and multi-turn evaluation sets.",
+    "expression": "Use real template structures with adversarial and multi-turn evaluation sets.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-m365-agent-templates",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-mcp": {
+    "class": "intent.instance.v1",
+    "title": "Look up Microsoft MCP servers, tool integration examples and tests.",
+    "expression": "Look up Microsoft MCP servers, tool integration examples and tests.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-mcp",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-mcp-for-beginners": {
+    "class": "intent.instance.v1",
+    "title": "Practice MCP servers, clients and interactive apps.",
+    "expression": "Practice MCP servers, clients and interactive apps.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-mcp-for-beginners",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-mcp-interactiveui-samples": {
+    "class": "intent.instance.v1",
+    "title": "Exercise approvals and interactive MCP responses.",
+    "expression": "Exercise approvals and interactive MCP responses.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-mcp-interactiveui-samples",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-skills": {
+    "class": "intent.instance.v1",
+    "title": "Create, validate and evaluate SDK-specific coding skills.",
+    "expression": "Create, validate and evaluate SDK-specific coding skills.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-skills",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-skills-for-copilot-studio": {
+    "class": "intent.instance.v1",
+    "title": "Inspect Copilot Studio authoring and card examples.",
+    "expression": "Inspect Copilot Studio authoring and card examples.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-skills-for-copilot-studio",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-waza": {
+    "class": "intent.instance.v1",
+    "title": "Use Waza to define trials, graders, evidence and controlled comparisons.",
+    "expression": "Use Waza to define trials, graders, evidence and controlled comparisons.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-waza",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoft-wiqd": {
+    "class": "intent.instance.v1",
+    "title": "Inspect Work IQ developer extensions and skill schema.",
+    "expression": "Inspect Work IQ developer extensions and skill schema.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoft-wiqd",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoftdocs-agent-skills": {
+    "class": "intent.instance.v1",
+    "title": "Explore Azure service skills generated from Microsoft Learn.",
+    "expression": "Explore Azure service skills generated from Microsoft Learn.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoftdocs-agent-skills",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-microsoftdocs-mcp": {
+    "class": "intent.instance.v1",
+    "title": "Generate a skill from official documentation and retrieve fresh code examples.",
+    "expression": "Generate a skill from official documentation and retrieve fresh code examples.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-microsoftdocs-mcp",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-ref-officedev-microsoft-365-agents-toolkit": {
+    "class": "intent.instance.v1",
+    "title": "Scaffold a declarative agent containing a skill.",
+    "expression": "Scaffold a declarative agent containing a skill.",
+    "source": "compatibility/microsoft-twin/objects.json#/ref-officedev-microsoft-365-agents-toolkit",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-reference": {
+    "class": "intent.instance.v1",
+    "title": "Consult related methods without activating them",
+    "expression": "Consult related methods without activating them",
+    "source": "compatibility/microsoft-twin/objects.json#/reference",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-system.json#/id"
+      }
+    ]
+  },
+  "intent-msft-request": {
+    "class": "intent.intervention.v1",
+    "title": "Send the request",
+    "expression": "Send the request",
+    "source": "compatibility/microsoft-twin/objects.json#/request",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-method.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-resource.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-stream.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-retrieval-mode.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-semantic-ranker.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-semantic-captions.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-suggest-followup--d3076f17.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-top.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-exclude-category.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-prompt-template.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-prompt-template-prefix.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-prompt-template-suffix.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-request-context-approach.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-transport.json#/id"
+      }
+    ]
+  },
+  "intent-msft-reset": {
+    "class": "intent.intervention.v1",
+    "title": "Clear the active conversation",
+    "expression": "Clear the active conversation",
+    "source": "compatibility/microsoft-twin/objects.json#/reset",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-reset-restoreprompts.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-reset-clearthread.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-history.json#/id"
+      }
+    ]
+  },
+  "intent-msft-return-case": {
+    "class": "intent.instance.v1",
+    "title": "Return evidence and reopen only the unsupported claims",
+    "expression": "Return evidence and reopen only the unsupported claims",
+    "source": "compatibility/microsoft-twin/objects.json#/return-case",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-exchange.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-observed-direct.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-observed-adapted.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-observed-rebuilt.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-observed-rich.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-exchange.json#/id"
+      }
+    ]
+  },
+  "intent-msft-return-stale": {
+    "class": "intent.instance.v1",
+    "title": "Hold an answer for a different run",
+    "expression": "Hold an answer for a different run",
+    "source": "compatibility/microsoft-twin/objects.json#/return-stale",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-test-exchange.json#/id"
+      },
+      {
+        "relation": "supports",
+        "ref": "intent-msft-test-exchange.json#/id"
+      }
+    ]
+  },
+  "intent-msft-select": {
+    "class": "intent.intervention.v1",
+    "title": "Select the streaming route",
+    "expression": "Select the streaming route",
+    "source": "compatibility/microsoft-twin/objects.json#/select",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-adapter.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-select-method.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-select-from.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-select-to.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-select-stream.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-transport.json#/id"
+      }
+    ]
+  },
+  "intent-msft-serve": {
+    "class": "intent.intervention.v1",
+    "title": "Use the Python chat handler",
+    "expression": "Use the Python chat handler",
+    "source": "compatibility/microsoft-twin/objects.json#/serve",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-adapter.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-serve-contenttype.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-transport.json#/id"
+      }
+    ]
+  },
+  "intent-msft-skills": {
+    "class": "intent.instance.v1",
+    "title": "Compare revision matching directly and through a workflow",
+    "expression": "Compare revision matching directly and through a workflow",
+    "source": "compatibility/microsoft-twin/objects.json#/skills",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-reference.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-ref-microsoft-agent-framework.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-agent-openai-java-banking-assistant": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/agent-openai-java-banking-assistant",
+    "expression": "Recover Azure-Samples/agent-openai-java-banking-assistant",
+    "source": "compatibility/microsoft-twin/objects.json#/src-agent-openai-java-banking-assistant",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-assistant-data-openai-python-promptflow": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/assistant-data-openai-python-promptflow",
+    "expression": "Recover Azure-Samples/assistant-data-openai-python-promptflow",
+    "source": "compatibility/microsoft-twin/objects.json#/src-assistant-data-openai-python-promptflow",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-azure-openai-chat-frontend": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/azure-openai-chat-frontend",
+    "expression": "Recover Azure-Samples/azure-openai-chat-frontend",
+    "source": "compatibility/microsoft-twin/objects.json#/src-azure-openai-chat-frontend",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-azure-openai-starter": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/azure-openai-starter",
+    "expression": "Recover Azure-Samples/azure-openai-starter",
+    "source": "compatibility/microsoft-twin/objects.json#/src-azure-openai-starter",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-azure-search-openai-demo": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/azure-search-openai-demo",
+    "expression": "Recover Azure-Samples/azure-search-openai-demo",
+    "source": "compatibility/microsoft-twin/objects.json#/src-azure-search-openai-demo",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-azure-search-openai-demo-csharp": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/azure-search-openai-demo-csharp",
+    "expression": "Recover Azure-Samples/azure-search-openai-demo-csharp",
+    "source": "compatibility/microsoft-twin/objects.json#/src-azure-search-openai-demo-csharp",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-azure-search-openai-demo-java": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/azure-search-openai-demo-java",
+    "expression": "Recover Azure-Samples/azure-search-openai-demo-java",
+    "source": "compatibility/microsoft-twin/objects.json#/src-azure-search-openai-demo-java",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-azure-search-openai-javascript": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/azure-search-openai-javascript",
+    "expression": "Recover Azure-Samples/azure-search-openai-javascript",
+    "source": "compatibility/microsoft-twin/objects.json#/src-azure-search-openai-javascript",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-contoso-chat": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/contoso-chat",
+    "expression": "Recover Azure-Samples/contoso-chat",
+    "source": "compatibility/microsoft-twin/objects.json#/src-contoso-chat",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-contoso-chat-csharp-prompty": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/contoso-chat-csharp-prompty",
+    "expression": "Recover Azure-Samples/contoso-chat-csharp-prompty",
+    "source": "compatibility/microsoft-twin/objects.json#/src-contoso-chat-csharp-prompty",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-contoso-creative-writer": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/contoso-creative-writer",
+    "expression": "Recover Azure-Samples/contoso-creative-writer",
+    "source": "compatibility/microsoft-twin/objects.json#/src-contoso-creative-writer",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-openai-aca-lb": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/openai-aca-lb",
+    "expression": "Recover Azure-Samples/openai-aca-lb",
+    "source": "compatibility/microsoft-twin/objects.json#/src-openai-aca-lb",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-openai-apim-lb": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/openai-apim-lb",
+    "expression": "Recover Azure-Samples/openai-apim-lb",
+    "source": "compatibility/microsoft-twin/objects.json#/src-openai-apim-lb",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-serverless-chat-langchainjs": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/serverless-chat-langchainjs",
+    "expression": "Recover Azure-Samples/serverless-chat-langchainjs",
+    "source": "compatibility/microsoft-twin/objects.json#/src-serverless-chat-langchainjs",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-summarization-openai-csharp-prompty": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/summarization-openai-csharp-prompty",
+    "expression": "Recover Azure-Samples/summarization-openai-csharp-prompty",
+    "source": "compatibility/microsoft-twin/objects.json#/src-summarization-openai-csharp-prompty",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-src-summarization-openai-python-promptflow": {
+    "class": "intent.instance.v1",
+    "title": "Recover Azure-Samples/summarization-openai-python-promptflow",
+    "expression": "Recover Azure-Samples/summarization-openai-python-promptflow",
+    "source": "compatibility/microsoft-twin/objects.json#/src-summarization-openai-python-promptflow",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-bootstrap.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-preserve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-stream": {
+    "class": "intent.intervention.v1",
+    "title": "Read answer fragments",
+    "expression": "Read answer fragments",
+    "source": "compatibility/microsoft-twin/objects.json#/stream",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-browser.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a12.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-stream-choice.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-stream-blockedreason.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-transport.json#/id"
+      }
+    ]
+  },
+  "intent-msft-system": {
+    "class": "intent.instance.v1",
+    "title": "Test a custom component against unchanged Microsoft applications and trace the result to the affected requirement.",
+    "expression": "Test a custom component against unchanged Microsoft applications and trace the result to the affected requirement.",
+    "source": "compatibility/microsoft-twin/objects.json#/system",
+    "links": []
+  },
+  "intent-msft-test-clean": {
+    "class": "intent.instance.v1",
+    "title": "Verify all pins, source paths and selected bytes",
+    "expression": "Verify all pins, source paths and selected bytes",
+    "source": "compatibility/microsoft-twin/objects.json#/test-clean",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-control.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-reference.json#/id"
+      }
+    ]
+  },
+  "intent-msft-test-exchange": {
+    "class": "intent.instance.v1",
+    "title": "Return evidence to the model through typed ports",
+    "expression": "Return evidence to the model through typed ports",
+    "source": "compatibility/microsoft-twin/objects.json#/test-exchange",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-skills.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-feedback.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-recipe-conversation.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-test-original.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-test-fit.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-test-raw.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-test-recorded.json#/id"
+      }
+    ]
+  },
+  "intent-msft-test-fit": {
+    "class": "intent.instance.v1",
+    "title": "Confirm the adapted conversation",
+    "expression": "Confirm the adapted conversation",
+    "source": "compatibility/microsoft-twin/objects.json#/test-fit",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-recipe-conversation.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-recipe-join.json#/id"
+      }
+    ]
+  },
+  "intent-msft-test-original": {
+    "class": "intent.instance.v1",
+    "title": "Reproduce the 27 first comparison cases",
+    "expression": "Reproduce the 27 first comparison cases",
+    "source": "compatibility/microsoft-twin/objects.json#/test-original",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-recipe-client.json#/id"
+      }
+    ]
+  },
+  "intent-msft-test-raw": {
+    "class": "intent.instance.v1",
+    "title": "Detect the direct protocol mismatch",
+    "expression": "Detect the direct protocol mismatch",
+    "source": "compatibility/microsoft-twin/objects.json#/test-raw",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-interface.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-request.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-serve.json#/id"
+      }
+    ]
+  },
+  "intent-msft-test-recorded": {
+    "class": "intent.instance.v1",
+    "title": "Preserve citations and suggestions in a recorded Python response",
+    "expression": "Preserve citations and suggestions in a recorded Python response",
+    "source": "compatibility/microsoft-twin/objects.json#/test-recorded",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-compatibility.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-translate.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-format.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-stream.json#/id"
+      }
+    ]
+  },
+  "intent-msft-translate": {
+    "class": "intent.intervention.v1",
+    "title": "Return text and withhold internal context",
+    "expression": "Return text and withhold internal context",
+    "source": "compatibility/microsoft-twin/objects.json#/translate",
+    "links": [
+      {
+        "relation": "parent",
+        "ref": "intent-msft-adapter.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-a04.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-translate-context.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-translate-text.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-translate-field.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-translate-destination.json#/id"
+      },
+      {
+        "relation": "depends_on",
+        "ref": "intent-msft-field-translate-followups.json#/id"
+      },
+      {
+        "relation": "implements",
+        "ref": "intent-msft-fn-transport.json#/id"
+      }
+    ]
+  }
+}

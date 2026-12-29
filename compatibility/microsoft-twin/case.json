@@ -1,0 +1,811 @@
+{
+  "definition": {
+    "baselineRef": "objects.json#/control",
+    "beneficiary": "Application implementer",
+    "correctionRefs": [
+      "objects.json#/interface"
+    ],
+    "evidenceRefs": [
+      "results.json",
+      "exchange.json"
+    ],
+    "intentRef": "objects.json#/system",
+    "protectedConditions": [
+      "preserve",
+      "isolate",
+      "feedback",
+      "authority"
+    ],
+    "revision": 1,
+    "scopeRef": "objects.json#/compatibility"
+  },
+  "solution": {
+    "authority": "Local comparison only",
+    "binding": null,
+    "components": [
+      {
+        "id": "intake@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "Blank input submits.",
+        "delta": [
+          "field-intake-prompts",
+          "field-intake-empty"
+        ],
+        "event": "intake",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "A suggestion fills the draft.",
+        "inputs": {
+          "value": "Draft"
+        },
+        "methodRef": "model.json#/catalog/nodes/intake@1",
+        "nextState": "Question",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "Question",
+        "referent": "objects.json#/intake",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "Draft"
+      },
+      {
+        "id": "history@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "Context disappears.",
+        "delta": [
+          "field-history-priorsuffix",
+          "field-history-roles"
+        ],
+        "event": "history",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Prior messages retain roles and separators.",
+        "inputs": {
+          "value": "Question"
+        },
+        "methodRef": "model.json#/catalog/nodes/history@1",
+        "nextState": "History",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "History",
+        "referent": "objects.json#/history",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "Question"
+      },
+      {
+        "id": "request@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "An option falls back silently.",
+        "delta": [
+          "field-request-method",
+          "field-request-resource",
+          "field-request-stream",
+          "field-request-context-retrieval-mode",
+          "field-request-context-semantic-ranker",
+          "field-request-context-semantic-captions",
+          "field-request-context-suggest-followup--d3076f17",
+          "field-request-context-top",
+          "field-request-context-exclude-category",
+          "field-request-context-prompt-template",
+          "field-request-context-prompt-template-prefix",
+          "field-request-context-prompt-template-suffix",
+          "field-request-context-approach"
+        ],
+        "event": "request",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Messages and settings agree.",
+        "inputs": {
+          "value": "History"
+        },
+        "methodRef": "model.json#/catalog/nodes/request@1",
+        "nextState": "ChatRequest",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "ChatRequest",
+        "referent": "objects.json#/request",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "History"
+      },
+      {
+        "id": "select@1",
+        "class": "operation",
+        "parentRef": "objects.json#/adapter",
+        "counterexample": "A successful HTTP status conceals a non-streaming reply.",
+        "delta": [
+          "field-select-method",
+          "field-select-from",
+          "field-select-to",
+          "field-select-stream"
+        ],
+        "event": "select",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Streaming reaches the correct handler.",
+        "inputs": {
+          "value": "ChatRequest"
+        },
+        "methodRef": "model.json#/catalog/nodes/select@1",
+        "nextState": "Routed",
+        "obligationRefs": [
+          "adapter"
+        ],
+        "output": "Routed",
+        "referent": "objects.json#/select",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "ChatRequest"
+      },
+      {
+        "id": "nest@1",
+        "class": "operation",
+        "parentRef": "objects.json#/adapter",
+        "counterexample": "Controls are lost or the client supplies server identity.",
+        "delta": [
+          "field-nest-into",
+          "field-nest-allow",
+          "field-nest-ignoredefaults"
+        ],
+        "event": "nest",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Retain ordered messages and authorized settings.",
+        "inputs": {
+          "value": "Routed"
+        },
+        "methodRef": "model.json#/catalog/nodes/nest@1",
+        "nextState": "PythonRequest",
+        "obligationRefs": [
+          "adapter"
+        ],
+        "output": "PythonRequest",
+        "referent": "objects.json#/nest",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "Routed"
+      },
+      {
+        "id": "serve@1",
+        "class": "operation",
+        "parentRef": "objects.json#/adapter",
+        "counterexample": "A test bypasses the handler.",
+        "delta": [
+          "field-serve-contenttype"
+        ],
+        "event": "serve",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Actual route receives settings and emits typed records.",
+        "inputs": {
+          "value": "PythonRequest"
+        },
+        "methodRef": "model.json#/catalog/nodes/serve@1",
+        "nextState": "PythonFrames",
+        "obligationRefs": [
+          "adapter"
+        ],
+        "output": "PythonFrames",
+        "referent": "objects.json#/serve",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "PythonRequest"
+      },
+      {
+        "id": "translate@1",
+        "class": "operation",
+        "parentRef": "objects.json#/adapter",
+        "counterexample": "Metadata crosses the boundary or unknown events disappear.",
+        "delta": [
+          "field-translate-context",
+          "field-translate-text",
+          "field-translate-field",
+          "field-translate-destination",
+          "field-translate-followups"
+        ],
+        "event": "translate",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Only answer content reaches the client.",
+        "inputs": {
+          "value": "PythonFrames"
+        },
+        "methodRef": "model.json#/catalog/nodes/translate@1",
+        "nextState": "ClientFrames",
+        "obligationRefs": [
+          "adapter"
+        ],
+        "output": "ClientFrames",
+        "referent": "objects.json#/translate",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "PythonFrames"
+      },
+      {
+        "id": "stream@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "Unknown event appears as a valid blank reply.",
+        "delta": [
+          "field-stream-choice",
+          "field-stream-blockedreason"
+        ],
+        "event": "stream",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Text arrives in order.",
+        "inputs": {
+          "value": "ClientFrames"
+        },
+        "methodRef": "model.json#/catalog/nodes/stream@1",
+        "nextState": "Answer",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "Answer",
+        "referent": "objects.json#/stream",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "ClientFrames"
+      },
+      {
+        "id": "format@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "Formatting changes the next request.",
+        "delta": [
+          "field-format-list",
+          "field-format-citation",
+          "field-format-questionmarkers"
+        ],
+        "event": "format",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Follow-up becomes the next question.",
+        "inputs": {
+          "value": "Answer"
+        },
+        "methodRef": "model.json#/catalog/nodes/format@1",
+        "nextState": "Presentation",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "Presentation",
+        "referent": "objects.json#/format",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "Answer"
+      },
+      {
+        "id": "failure@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "A failure becomes an answer.",
+        "delta": [
+          "field-failure-messages-400",
+          "field-failure-messages-default"
+        ],
+        "event": "failure",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Filtered text stops at the right point.",
+        "inputs": {
+          "value": "Presentation"
+        },
+        "methodRef": "model.json#/catalog/nodes/failure@1",
+        "nextState": "Outcome",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "Outcome",
+        "referent": "objects.json#/failure",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "Presentation"
+      },
+      {
+        "id": "reset@1",
+        "class": "operation",
+        "parentRef": "objects.json#/browser",
+        "counterexample": "Only the display clears.",
+        "delta": [
+          "field-reset-restoreprompts",
+          "field-reset-clearthread"
+        ],
+        "event": "reset",
+        "failure": "hold",
+        "fidelity": "Bounded local case",
+        "guard": "Next request omits old history.",
+        "inputs": {
+          "value": "Outcome"
+        },
+        "methodRef": "model.json#/catalog/nodes/reset@1",
+        "nextState": "Ready",
+        "obligationRefs": [
+          "browser"
+        ],
+        "output": "Ready",
+        "referent": "objects.json#/reset",
+        "roleRefs": [
+          "reviewer"
+        ],
+        "state": "Outcome"
+      }
+    ],
+    "effects": [],
+    "handoffs": [
+      {
+        "acceptance": "Prior messages retain roles and separators.",
+        "contractRef": "model.json#/catalog/nodes/history@1",
+        "producer": "intake@1",
+        "recipient": "history@1",
+        "recovery": "Stop and review history"
+      },
+      {
+        "acceptance": "Messages and settings agree.",
+        "contractRef": "model.json#/catalog/nodes/request@1",
+        "producer": "history@1",
+        "recipient": "request@1",
+        "recovery": "Stop and review request"
+      },
+      {
+        "acceptance": "Streaming reaches the correct handler.",
+        "contractRef": "model.json#/catalog/nodes/select@1",
+        "producer": "request@1",
+        "recipient": "select@1",
+        "recovery": "Stop and review select"
+      },
+      {
+        "acceptance": "Retain ordered messages and authorized settings.",
+        "contractRef": "model.json#/catalog/nodes/nest@1",
+        "producer": "select@1",
+        "recipient": "nest@1",
+        "recovery": "Stop and review nest"
+      },
+      {
+        "acceptance": "Actual route receives settings and emits typed records.",
+        "contractRef": "model.json#/catalog/nodes/serve@1",
+        "producer": "nest@1",
+        "recipient": "serve@1",
+        "recovery": "Stop and review serve"
+      },
+      {
+        "acceptance": "Only answer content reaches the client.",
+        "contractRef": "model.json#/catalog/nodes/translate@1",
+        "producer": "serve@1",
+        "recipient": "translate@1",
+        "recovery": "Stop and review translate"
+      },
+      {
+        "acceptance": "Text arrives in order.",
+        "contractRef": "model.json#/catalog/nodes/stream@1",
+        "producer": "translate@1",
+        "recipient": "stream@1",
+        "recovery": "Stop and review stream"
+      },
+      {
+        "acceptance": "Follow-up becomes the next question.",
+        "contractRef": "model.json#/catalog/nodes/format@1",
+        "producer": "stream@1",
+        "recipient": "format@1",
+        "recovery": "Stop and review format"
+      },
+      {
+        "acceptance": "Filtered text stops at the right point.",
+        "contractRef": "model.json#/catalog/nodes/failure@1",
+        "producer": "format@1",
+        "recipient": "failure@1",
+        "recovery": "Stop and review failure"
+      },
+      {
+        "acceptance": "Next request omits old history.",
+        "contractRef": "model.json#/catalog/nodes/reset@1",
+        "producer": "failure@1",
+        "recipient": "reset@1",
+        "recovery": "Stop and review reset"
+      }
+    ],
+    "holds": [
+      "test-raw",
+      "test-recorded"
+    ],
+    "id": "microsoft-chat@1",
+    "methods": [
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/intake@1",
+        "criteria": [
+          "A suggestion fills the draft."
+        ],
+        "id": "intake@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/history@1",
+        "criteria": [
+          "Prior messages retain roles and separators."
+        ],
+        "id": "history@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/request@1",
+        "criteria": [
+          "Messages and settings agree."
+        ],
+        "id": "request@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/select@1",
+        "criteria": [
+          "Streaming reaches the correct handler."
+        ],
+        "id": "select@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/nest@1",
+        "criteria": [
+          "Retain ordered messages and authorized settings."
+        ],
+        "id": "nest@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/serve@1",
+        "criteria": [
+          "Actual route receives settings and emits typed records."
+        ],
+        "id": "serve@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/translate@1",
+        "criteria": [
+          "Only answer content reaches the client."
+        ],
+        "id": "translate@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/stream@1",
+        "criteria": [
+          "Text arrives in order."
+        ],
+        "id": "stream@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/format@1",
+        "criteria": [
+          "Follow-up becomes the next question."
+        ],
+        "id": "format@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/failure@1",
+        "criteria": [
+          "Filtered text stops at the right point."
+        ],
+        "id": "failure@1"
+      },
+      {
+        "authority": "local simulation",
+        "contractRef": "model.json#/catalog/nodes/reset@1",
+        "criteria": [
+          "Next request omits old history."
+        ],
+        "id": "reset@1"
+      }
+    ],
+    "mode": "prototype",
+    "obligations": [
+      {
+        "id": "browser",
+        "benefit": "Reconstruct a chat client independently",
+        "gap": "An affected input, version or response changes.",
+        "owner": "Application reviewer",
+        "partRefs": [
+          "intake@1",
+          "history@1",
+          "request@1",
+          "stream@1",
+          "format@1",
+          "failure@1",
+          "reset@1"
+        ],
+        "test": "Observe the selected operation and the next request."
+      },
+      {
+        "id": "adapter",
+        "benefit": "Join the two interfaces without changing either original",
+        "gap": "An affected input, version or response changes.",
+        "owner": "Application reviewer",
+        "partRefs": [
+          "select@1",
+          "nest@1",
+          "serve@1",
+          "translate@1"
+        ],
+        "test": "Observe the selected operation and the next request."
+      }
+    ],
+    "owner": "Application reviewer",
+    "purpose": "Test a custom component against unchanged Microsoft applications and trace the result to the affected requirement.",
+    "relationships": [
+      {
+        "from": "intake@1",
+        "to": "history@1",
+        "port": "Question",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "history@1",
+        "to": "request@1",
+        "port": "History",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "request@1",
+        "to": "select@1",
+        "port": "ChatRequest",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "select@1",
+        "to": "nest@1",
+        "port": "Routed",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "nest@1",
+        "to": "serve@1",
+        "port": "PythonRequest",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "serve@1",
+        "to": "translate@1",
+        "port": "PythonFrames",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "translate@1",
+        "to": "stream@1",
+        "port": "ClientFrames",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "stream@1",
+        "to": "format@1",
+        "port": "Answer",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "format@1",
+        "to": "failure@1",
+        "port": "Presentation",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      },
+      {
+        "from": "failure@1",
+        "to": "reset@1",
+        "port": "Outcome",
+        "predicate": "precedes",
+        "reopenWhen": "Producer or consumer changes",
+        "sourceRef": "objects.json#/recipe-conversation"
+      }
+    ],
+    "resultRef": "exchange.json#/response",
+    "revision": 1,
+    "roles": [
+      {
+        "binding": null,
+        "id": "reviewer",
+        "methodRefs": [
+          "intake@1",
+          "history@1",
+          "request@1",
+          "select@1",
+          "nest@1",
+          "serve@1",
+          "translate@1",
+          "stream@1",
+          "format@1",
+          "failure@1",
+          "reset@1"
+        ],
+        "perspective": "Compare behavior",
+        "skillRef": null
+      }
+    ]
+  },
+  "case": {
+    "id": "local-chat@1",
+    "alternatives": [
+      "direct",
+      "adapted"
+    ],
+    "asOf": "2026-12-28",
+    "closed": false,
+    "benefit": "Find lost settings and missing answers before deployment",
+    "cost": null,
+    "decision": "revise",
+    "hostParity": "Partial",
+    "lesson": "Check both handler inputs and browser output.",
+    "nextOwner": "Application reviewer",
+    "obligations": [
+      {
+        "id": "test-original",
+        "condition": "Reproduce the 27 first comparison cases",
+        "evidenceRefs": [
+          "../twin-01/results.json"
+        ],
+        "nextOwner": "reader",
+        "verdict": "unknown"
+      },
+      {
+        "id": "test-raw",
+        "condition": "Detect the direct protocol mismatch",
+        "evidenceRefs": [
+          "results.json#/direct"
+        ],
+        "nextOwner": "evidence-owner",
+        "verdict": "unknown"
+      },
+      {
+        "id": "test-fit",
+        "condition": "Confirm the adapted conversation",
+        "evidenceRefs": [
+          "results.json#/adapted"
+        ],
+        "nextOwner": "reader",
+        "verdict": "unknown"
+      },
+      {
+        "id": "test-recorded",
+        "condition": "Preserve citations and suggestions in a recorded Python response",
+        "evidenceRefs": [
+          "results.json#/recorded"
+        ],
+        "nextOwner": "evidence-owner",
+        "verdict": "unknown"
+      }
+    ],
+    "reopenWhen": "Revision, port or evidence changes",
+    "satisfaction": null,
+    "scenarios": [
+      {
+        "affected": [
+          "select",
+          "nest",
+          "translate"
+        ],
+        "change": "Connect without translation",
+        "evidenceRef": "results.json#/direct",
+        "expected": "A direct protocol mismatch",
+        "observed": "HTTP 200 and a client error",
+        "preserved": [
+          "intake",
+          "history"
+        ],
+        "verdict": "reopen"
+      },
+      {
+        "affected": [
+          "select",
+          "nest",
+          "translate"
+        ],
+        "change": "Apply the local mapping",
+        "evidenceRef": "results.json#/adapted",
+        "expected": "Plain answer with retrieval options",
+        "observed": "Matching turns and reset",
+        "preserved": [
+          "intake",
+          "history"
+        ],
+        "verdict": "keep"
+      },
+      {
+        "affected": [
+          "translate",
+          "stream",
+          "format"
+        ],
+        "change": "Use the recorded response with a citation",
+        "evidenceRef": "results.json#/recorded",
+        "expected": "Visible answer, citation and question",
+        "observed": "Held at the adapter",
+        "preserved": [
+          "intake",
+          "request"
+        ],
+        "verdict": "reopen"
+      }
+    ],
+    "sourceToRule": [
+      {
+        "source": "objects.json#/intake",
+        "rule": "model.json#/catalog/nodes/intake@1"
+      },
+      {
+        "source": "objects.json#/history",
+        "rule": "model.json#/catalog/nodes/history@1"
+      },
+      {
+        "source": "objects.json#/request",
+        "rule": "model.json#/catalog/nodes/request@1"
+      },
+      {
+        "source": "objects.json#/select",
+        "rule": "model.json#/catalog/nodes/select@1"
+      },
+      {
+        "source": "objects.json#/nest",
+        "rule": "model.json#/catalog/nodes/nest@1"
+      },
+      {
+        "source": "objects.json#/serve",
+        "rule": "model.json#/catalog/nodes/serve@1"
+      },
+      {
+        "source": "objects.json#/translate",
+        "rule": "model.json#/catalog/nodes/translate@1"
+      },
+      {
+        "source": "objects.json#/stream",
+        "rule": "model.json#/catalog/nodes/stream@1"
+      },
+      {
+        "source": "objects.json#/format",
+        "rule": "model.json#/catalog/nodes/format@1"
+      },
+      {
+        "source": "objects.json#/failure",
+        "rule": "model.json#/catalog/nodes/failure@1"
+      },
+      {
+        "source": "objects.json#/reset",
+        "rule": "model.json#/catalog/nodes/reset@1"
+      }
+    ]
+  }
+}

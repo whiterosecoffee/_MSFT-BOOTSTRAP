@@ -1,0 +1,49 @@
+{
+  "id": "microsoft-twin",
+  "version": 1,
+  "parent": "../state.json",
+  "purpose": "Turn a requirement into a model whose behavior can be traced to the Microsoft implementation.",
+  "owner": "Repository maintainer",
+  "branch": "main",
+  "status": "Reassembled and tested locally. Two claims reopened. Owner registration outstanding.",
+  "objectives": {
+    "primary": "Connect components to intent and downstream consumers.",
+    "immediate": "Compare A12 and A04 directly and with a model-defined adapter."
+  },
+  "design": "feature-design.md",
+  "index": "objects.json",
+  "reverse": "reverse.json",
+  "model": "model.json",
+  "evidence": [
+    "learn-observation.json",
+    "audit.json",
+    "results.json",
+    "exchange.json",
+    "rehearsal.json"
+  ],
+  "planned": [
+    {
+      "id": "rich-reply",
+      "input": "A04 frames with grounded text and a follow-up",
+      "output": "Preserved visible text, source and next request or a precise hold"
+    },
+    {
+      "id": "provider-comparison",
+      "input": "Another native sample and the same behavior",
+      "output": "Compare fit without changing the first two controls"
+    }
+  ],
+  "review": "../../review.md",
+  "case": "case.json",
+  "handoff": "handoff.json",
+  "dependencies": [
+    "../../bootstrap/state.json",
+    "../../reference/state.json",
+    "../twin-01/state.json",
+    "../skills-lab/state.json"
+  ],
+  "next": [
+    "Verify the handoff at its owning index before claiming registration.",
+    "Compare a candidate rich reply against the original citation, suggestion and next request."
+  ]
+}

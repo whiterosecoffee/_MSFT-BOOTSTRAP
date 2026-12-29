@@ -1,0 +1,348 @@
+{
+  "use": "Test a custom component against unchanged Microsoft applications and trace the result to the affected requirement.",
+  "families": {
+    "rag": [
+      "Answer a question from documents",
+      "Question",
+      "Grounded answer",
+      "capture retrieve generate display"
+    ],
+    "retail": [
+      "Answer a product question in customer context",
+      "Customer question",
+      "Product answer",
+      "capture customer retrieve generate"
+    ],
+    "field": [
+      "Turn a spoken incident into a concise report",
+      "Recording",
+      "Issue summary",
+      "audio transcribe summarize"
+    ],
+    "writer": [
+      "Create a draft from product evidence",
+      "Topic",
+      "Article",
+      "research compose revise"
+    ],
+    "analytics": [
+      "Answer an operational question from orders",
+      "Order query",
+      "Analysis",
+      "capture tools generate"
+    ],
+    "banking": [
+      "Route a banking request to a specialist",
+      "Customer question",
+      "Assistant response",
+      "capture route tools generate"
+    ],
+    "client": [
+      "Preserve a multi-turn chat in a browser",
+      "Draft",
+      "Conversation",
+      "capture history transport display"
+    ],
+    "serverless": [
+      "Answer from documents through a function",
+      "Messages",
+      "Conversation",
+      "capture history retrieve generate display"
+    ]
+  },
+  "functions": {
+    "capture": [
+      "Capture the question",
+      "Draft",
+      "Question"
+    ],
+    "retrieve": [
+      "Find supporting records",
+      "Query",
+      "Evidence"
+    ],
+    "generate": [
+      "Generate a response",
+      "Question and evidence",
+      "Answer"
+    ],
+    "display": [
+      "Present a usable reply",
+      "Answer",
+      "View"
+    ],
+    "customer": [
+      "Resolve sample customer context",
+      "Customer reference",
+      "Customer data"
+    ],
+    "audio": [
+      "Obtain the recording",
+      "Audio source",
+      "Audio"
+    ],
+    "transcribe": [
+      "Convert speech to text",
+      "Audio",
+      "Transcript"
+    ],
+    "summarize": [
+      "Reduce a transcript to an issue",
+      "Transcript",
+      "Report"
+    ],
+    "research": [
+      "Select source material",
+      "Topic",
+      "Notes"
+    ],
+    "compose": [
+      "Write a draft",
+      "Notes",
+      "Article"
+    ],
+    "revise": [
+      "Review the draft",
+      "Article",
+      "Edited article"
+    ],
+    "tools": [
+      "Select a data operation",
+      "Task",
+      "Operation result"
+    ],
+    "route": [
+      "Choose a specialist",
+      "Request",
+      "Specialist task"
+    ],
+    "history": [
+      "Collect prior turns",
+      "Conversation",
+      "Ordered messages"
+    ],
+    "transport": [
+      "Exchange the request and response",
+      "Request",
+      "Response"
+    ]
+  },
+  "assignments": {
+    "A01": [
+      "rag",
+      "ReplyAsync"
+    ],
+    "A02": [
+      "retail",
+      "GetResponseAsync"
+    ],
+    "A03": [
+      "field",
+      "GetResponseAsync"
+    ],
+    "A04": [
+      "rag",
+      "ChatReadRetrieveReadApproach"
+    ],
+    "A05": [
+      "writer",
+      "create_article"
+    ],
+    "A06": [
+      "retail",
+      "get_response"
+    ],
+    "A07": [
+      "field",
+      "flow_entry"
+    ],
+    "A08": [
+      "analytics",
+      "flow_entry_copilot_assistants"
+    ],
+    "A09": [
+      "rag",
+      "chatStream"
+    ],
+    "A10": [
+      "banking",
+      "openAIAsk"
+    ],
+    "A11": [
+      "rag",
+      "fastify.post('/chat'"
+    ],
+    "A12": [
+      "client",
+      "ChatComponent"
+    ],
+    "A13": [
+      "serverless",
+      "postChats"
+    ]
+  },
+  "blockinterfaces": {
+    "aca-balance": [
+      "Requests and replicas",
+      "Routed traffic"
+    ],
+    "document-permissions": [
+      "User entitlements",
+      "Eligible documents"
+    ],
+    "load-test": [
+      "Users and workload",
+      "Service measures"
+    ],
+    "keyless": [
+      "Identity and deployment",
+      "Authenticated response"
+    ],
+    "apim-balance": [
+      "Request and backend pool",
+      "Gateway routing decision"
+    ]
+  },
+  "client": {
+    "intake": [
+      "Collect the draft",
+      "Draft",
+      "Question",
+      "A suggestion fills the draft.",
+      "Blank input submits."
+    ],
+    "history": [
+      "Preserve conversation history",
+      "Question",
+      "History",
+      "Prior messages retain roles and separators.",
+      "Context disappears."
+    ],
+    "request": [
+      "Send the request",
+      "History",
+      "ChatRequest",
+      "Messages and settings agree.",
+      "An option falls back silently."
+    ],
+    "stream": [
+      "Read answer fragments",
+      "ClientFrames",
+      "Answer",
+      "Text arrives in order.",
+      "Unknown event appears as a valid blank reply."
+    ],
+    "format": [
+      "Render steps, citations and follow-ups",
+      "Answer",
+      "Presentation",
+      "Follow-up becomes the next question.",
+      "Formatting changes the next request."
+    ],
+    "failure": [
+      "Report failures and preserve partial text",
+      "Presentation",
+      "Outcome",
+      "Filtered text stops at the right point.",
+      "A failure becomes an answer."
+    ],
+    "reset": [
+      "Clear the active conversation",
+      "Outcome",
+      "Ready",
+      "Next request omits old history.",
+      "Only the display clears."
+    ]
+  },
+  "bridge": {
+    "select": [
+      "Select the streaming route",
+      "ChatRequest",
+      "Routed",
+      "Streaming reaches the correct handler.",
+      "A successful HTTP status conceals a non-streaming reply.",
+      {
+        "method": "POST",
+        "from": "/chat",
+        "to": "/chat/stream",
+        "stream": true
+      }
+    ],
+    "nest": [
+      "Carry retrieval options to the service",
+      "Routed",
+      "PythonRequest",
+      "Retain ordered messages and authorized settings.",
+      "Controls are lost or the client supplies server identity.",
+      {
+        "into": "overrides",
+        "allow": [
+          "retrieval_mode",
+          "top",
+          "semantic_ranker",
+          "semantic_captions",
+          "suggest_followup_questions"
+        ],
+        "ignoreDefaults": {
+          "approach": "rrr",
+          "exclude_category": "",
+          "prompt_template": "",
+          "prompt_template_prefix": "",
+          "prompt_template_suffix": ""
+        }
+      }
+    ],
+    "serve": [
+      "Use the Python chat handler",
+      "PythonRequest",
+      "PythonFrames",
+      "Actual route receives settings and emits typed records.",
+      "A test bypasses the handler.",
+      {
+        "contentType": "application/json-lines"
+      }
+    ],
+    "translate": [
+      "Return text and withhold internal context",
+      "PythonFrames",
+      "ClientFrames",
+      "Only answer content reaches the client.",
+      "Metadata crosses the boundary or unknown events disappear.",
+      {
+        "context": "response.context",
+        "text": "response.output_text.delta",
+        "field": "delta",
+        "destination": [
+          "choices",
+          0,
+          "delta",
+          "content"
+        ],
+        "followups": "followup_questions"
+      }
+    ]
+  },
+  "application": {
+    "id": "twin-01",
+    "version": 1
+  },
+  "policies": {
+    "preserve": "Pin every revision and preserve the original bytes.",
+    "isolate": "Treat incoming data as inert. Use a reviewed local driver with synthetic values.",
+    "feedback": "Trace failures to the earliest broken dependency and preserve unaffected behavior.",
+    "authority": "A local result cannot authorize live services, release or a claim of user acceptance."
+  },
+  "realizes": {
+    "intake": "capture",
+    "history": "history",
+    "request": "transport",
+    "select": "transport",
+    "nest": "transport",
+    "serve": "transport",
+    "translate": "transport",
+    "stream": "transport",
+    "format": "display",
+    "failure": "display",
+    "reset": "history"
+  }
+}

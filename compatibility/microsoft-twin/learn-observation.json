@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-28",
+  "source": "https://learn.microsoft.com/en-us/azure/developer/ai/intelligent-app-templates",
+  "comparison": "Point-in-time check of Learn listings and the 16 upstream default branch names, commits, trees and archive flags.",
+  "apps": [
+    "Azure-Samples/azure-search-openai-demo-csharp",
+    "Azure-Samples/contoso-chat-csharp-prompty",
+    "Azure-Samples/summarization-openai-csharp-prompty",
+    "Azure-Samples/azure-search-openai-demo",
+    "Azure-Samples/agent-openai-python-prompty",
+    "Azure-Samples/contoso-chat",
+    "Azure-Samples/summarization-openai-python-promptflow",
+    "Azure-Samples/assistant-data-openai-python-promptflow",
+    "Azure-Samples/azure-search-openai-demo-java",
+    "Azure-Samples/agent-openai-java-banking-assistant",
+    "Azure-Samples/azure-search-openai-javascript",
+    "Azure-Samples/azure-openai-chat-frontend",
+    "Azure-Samples/serverless-chat-langchainjs"
+  ],
+  "blocks": [
+    "Load balance with Azure Container Apps",
+    "Configure document security for the chat app",
+    "Load balance with Azure Container Apps",
+    "Load test the Python chat app with Locust",
+    "Use Azure OpenAI without keys",
+    "Load balance with API Management"
+  ],
+  "repositories": [
+    {
+      "source": "Azure-Samples/agent-openai-java-banking-assistant",
+      "archived": false,
+      "observed": "deb8fa669ec1a88caf5b1c9d5558a9f6330867b3",
+      "tree": "64dedb39f09176efd19df32886009151d08cff21",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/assistant-data-openai-python-promptflow",
+      "archived": true,
+      "observed": "74419084b6a9e394d30dd5f097324e5f4f054886",
+      "tree": "7e81643e465b4e0f6cec044b53515f2746173eb1",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/azure-openai-chat-frontend",
+      "archived": false,
+      "observed": "617e50fd4928402c7d803311dc0545ec70b7ef0b",
+      "tree": "51cddc8fa8c4f0c96a3460b3f37bb17a71ec7e4a",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/azure-openai-starter",
+      "archived": false,
+      "observed": "b2da5ff262369c01c389c6d29cf7cd989c72c537",
+      "tree": "7aec169b73557d9b871eae58f5e814a44549967d",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/azure-search-openai-demo",
+      "archived": false,
+      "observed": "9e8fe4299478c9d9512028e8483581bc79ab577d",
+      "tree": "746e0c97e9e14805ca0edccff966e43b281d5e7e",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/azure-search-openai-demo-csharp",
+      "archived": false,
+      "observed": "3aaa94555e5273791274d2af10e991874276905e",
+      "tree": "434f5a3c48ff19f01ade3651ed6c07cfbb55f042",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/azure-search-openai-demo-java",
+      "archived": false,
+      "observed": "c803990ba638447e7630b26f19a9d7a74cd0b423",
+      "tree": "7e994238125cfe812157a98487d6a7c71c507ff8",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/azure-search-openai-javascript",
+      "archived": false,
+      "observed": "a3cd81f2f2e9e02d65d1940f59f075ed14d4a88c",
+      "tree": "b34e07566645df35b4408e12bc9e88afd7d6c592",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/contoso-chat",
+      "archived": true,
+      "observed": "028921fe3209db3216075d34ced6c109de132533",
+      "tree": "3f7fe487813e2ab62f299c75c63f88f49892013a",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/contoso-chat-csharp-prompty",
+      "archived": true,
+      "observed": "e391028e8f149657bfc5ee1757a69e09777dd039",
+      "tree": "652955496353f86ccd60e775019cebf55b552739",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/contoso-creative-writer",
+      "archived": false,
+      "observed": "cf6387c349f100f8fd7ba6a48ba86f3b3952ccf8",
+      "tree": "59f2af9159e21c78a28742b677683db50f21d742",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/openai-aca-lb",
+      "archived": true,
+      "observed": "dd7831a93cc2474e15af38f6cbec834bfb7b8ff8",
+      "tree": "fd7d4b4bbc0a787470c45f3cb41515c248a59103",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/openai-apim-lb",
+      "archived": true,
+      "observed": "8e19727b795e19cf27453a34c9e7a83f6c089276",
+      "tree": "505a82137e809f428353cdc97f015a4a2e038873",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/serverless-chat-langchainjs",
+      "archived": false,
+      "observed": "263977144b2304fefb5a9740f85e110bfafe3c59",
+      "tree": "d0e501d1cef5124191f6f36afbfd984f45a99918",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/summarization-openai-csharp-prompty",
+      "archived": true,
+      "observed": "8cf3c29a465832ea8650a04ffa1198766083e78a",
+      "tree": "a045a4ecd2274a5da476c8c9bc34b340417af204",
+      "branch": "main",
+      "match": true
+    },
+    {
+      "source": "Azure-Samples/summarization-openai-python-promptflow",
+      "archived": true,
+      "observed": "2ae116a2fab5ee830d7fd31aa5c229f8a108a7af",
+      "tree": "d5b4618490aeb3e42a72a6756c28b10b7199f451",
+      "branch": "main",
+      "match": true
+    }
+  ],
+  "tutorials": {
+    "A01": "https://learn.microsoft.com/en-us/dotnet/ai/get-started-app-chat-template",
+    "A04": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-template",
+    "A09": "https://learn.microsoft.com/en-us/azure/developer/java/ai/get-started-app-chat-template",
+    "A11": "https://learn.microsoft.com/en-us/azure/developer/javascript/ai/get-started-app-chat-template",
+    "A13": "https://learn.microsoft.com/en-us/azure/developer/javascript/ai/get-started-app-chat-template-langchainjs"
+  }
+}

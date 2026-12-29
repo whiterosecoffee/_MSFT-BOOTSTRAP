@@ -1,0 +1,2 @@
+-r ../twin-01/requirements.txt
+quart==0.20.0

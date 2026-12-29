@@ -1,0 +1,515 @@
+{
+  "client": {
+    "id": "twin-01",
+    "version": 1,
+    "control": {
+      "application": "A12",
+      "source": "azure-openai-chat-frontend",
+      "revision": "617e50fd4928402c7d803311dc0545ec70b7ef0b"
+    },
+    "operations": {
+      "intake": {
+        "source": "src/config/global-config.js",
+        "prompts": [
+          "How to search and book rentals?",
+          "What is the refund policy?",
+          "How to contact a representative?"
+        ],
+        "empty": "skip-request"
+      },
+      "history": {
+        "source": "src/utils/index.ts",
+        "priorSuffix": "\n\n",
+        "roles": [
+          "user",
+          "assistant"
+        ]
+      },
+      "request": {
+        "source": "src/core/http/index.ts",
+        "method": "POST",
+        "resource": "chat",
+        "stream": true,
+        "context": {
+          "retrieval_mode": "hybrid",
+          "semantic_ranker": true,
+          "semantic_captions": false,
+          "suggest_followup_questions": true,
+          "top": 3,
+          "exclude_category": "",
+          "prompt_template": "",
+          "prompt_template_prefix": "",
+          "prompt_template_suffix": "",
+          "approach": "rrr"
+        }
+      },
+      "stream": {
+        "source": "src/core/parser/index.ts",
+        "choice": 0,
+        "blockedReason": "content_filter"
+      },
+      "format": {
+        "source": "src/core/parser/index.ts",
+        "list": "ordered",
+        "citation": "brackets",
+        "questionMarkers": [
+          "<<",
+          ">>"
+        ]
+      },
+      "failure": {
+        "source": "src/components/chat-controller.ts",
+        "messages": {
+          "400": "Unable to generate answer for this query. Please modify your question and try again.",
+          "default": "Sorry, we are having some problems. Please try again later."
+        }
+      },
+      "reset": {
+        "source": "src/components/chat-component.ts",
+        "restorePrompts": true,
+        "clearThread": true
+      }
+    }
+  },
+  "server": {
+    "application": "A04",
+    "source": "azure-search-openai-demo",
+    "revision": "9e8fe4299478c9d9512028e8483581bc79ab577d"
+  },
+  "adapter": {
+    "select": {
+      "method": "POST",
+      "from": "/chat",
+      "to": "/chat/stream",
+      "stream": true
+    },
+    "nest": {
+      "into": "overrides",
+      "allow": [
+        "retrieval_mode",
+        "top",
+        "semantic_ranker",
+        "semantic_captions",
+        "suggest_followup_questions"
+      ],
+      "ignoreDefaults": {
+        "approach": "rrr",
+        "exclude_category": "",
+        "prompt_template": "",
+        "prompt_template_prefix": "",
+        "prompt_template_suffix": ""
+      }
+    },
+    "serve": {
+      "contentType": "application/json-lines"
+    },
+    "translate": {
+      "context": "response.context",
+      "text": "response.output_text.delta",
+      "field": "delta",
+      "destination": [
+        "choices",
+        0,
+        "delta",
+        "content"
+      ],
+      "followups": "followup_questions"
+    }
+  },
+  "catalog": {
+    "id": "capsule.catalog",
+    "rev": 1,
+    "purposes": {
+      "browser": {
+        "owner": "Application reviewer",
+        "obligation": "objects.json#/browser",
+        "benefit": "Reconstruct a chat client independently",
+        "actual": "Observe the selected operation and the next request.",
+        "wrong": "An identical display hides a protocol error.",
+        "reopen": "An affected input, version or response changes."
+      },
+      "adapter": {
+        "owner": "Application reviewer",
+        "obligation": "objects.json#/adapter",
+        "benefit": "Join the two interfaces without changing either original",
+        "actual": "Observe the selected operation and the next request.",
+        "wrong": "An identical display hides a protocol error.",
+        "reopen": "An affected input, version or response changes."
+      }
+    },
+    "ports": {
+      "Draft": "Draft value in one synthetic client exchange.",
+      "Question": "Question value in one synthetic client exchange.",
+      "History": "History value in one synthetic client exchange.",
+      "ChatRequest": "ChatRequest value in one synthetic client exchange.",
+      "Routed": "Routed value in one synthetic client exchange.",
+      "PythonRequest": "PythonRequest value in one synthetic client exchange.",
+      "PythonFrames": "PythonFrames value in one synthetic client exchange.",
+      "ClientFrames": "ClientFrames value in one synthetic client exchange.",
+      "Answer": "Answer value in one synthetic client exchange.",
+      "Presentation": "Presentation value in one synthetic client exchange.",
+      "Outcome": "Outcome value in one synthetic client exchange.",
+      "Ready": "Ready value in one synthetic client exchange."
+    },
+    "nodes": {
+      "intake@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Collect the draft",
+        "method": "objects.json#/intake",
+        "inputs": {
+          "value": "Draft"
+        },
+        "output": "Question",
+        "accept": "A suggestion fills the draft.",
+        "defeat": "Blank input submits.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "history@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Preserve conversation history",
+        "method": "objects.json#/history",
+        "inputs": {
+          "value": "Question"
+        },
+        "output": "History",
+        "accept": "Prior messages retain roles and separators.",
+        "defeat": "Context disappears.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "request@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Send the request",
+        "method": "objects.json#/request",
+        "inputs": {
+          "value": "History"
+        },
+        "output": "ChatRequest",
+        "accept": "Messages and settings agree.",
+        "defeat": "An option falls back silently.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "select@1": {
+        "kind": "method",
+        "addresses": [
+          "adapter"
+        ],
+        "purpose": "Select the streaming route",
+        "method": "objects.json#/select",
+        "inputs": {
+          "value": "ChatRequest"
+        },
+        "output": "Routed",
+        "accept": "Streaming reaches the correct handler.",
+        "defeat": "A successful HTTP status conceals a non-streaming reply.",
+        "precedents": [
+          "A04"
+        ]
+      },
+      "nest@1": {
+        "kind": "method",
+        "addresses": [
+          "adapter"
+        ],
+        "purpose": "Carry retrieval options to the service",
+        "method": "objects.json#/nest",
+        "inputs": {
+          "value": "Routed"
+        },
+        "output": "PythonRequest",
+        "accept": "Retain ordered messages and authorized settings.",
+        "defeat": "Controls are lost or the client supplies server identity.",
+        "precedents": [
+          "A04"
+        ]
+      },
+      "serve@1": {
+        "kind": "method",
+        "addresses": [
+          "adapter"
+        ],
+        "purpose": "Use the Python chat handler",
+        "method": "objects.json#/serve",
+        "inputs": {
+          "value": "PythonRequest"
+        },
+        "output": "PythonFrames",
+        "accept": "Actual route receives settings and emits typed records.",
+        "defeat": "A test bypasses the handler.",
+        "precedents": [
+          "A04"
+        ]
+      },
+      "translate@1": {
+        "kind": "method",
+        "addresses": [
+          "adapter"
+        ],
+        "purpose": "Return text and withhold internal context",
+        "method": "objects.json#/translate",
+        "inputs": {
+          "value": "PythonFrames"
+        },
+        "output": "ClientFrames",
+        "accept": "Only answer content reaches the client.",
+        "defeat": "Metadata crosses the boundary or unknown events disappear.",
+        "precedents": [
+          "A04"
+        ]
+      },
+      "stream@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Read answer fragments",
+        "method": "objects.json#/stream",
+        "inputs": {
+          "value": "ClientFrames"
+        },
+        "output": "Answer",
+        "accept": "Text arrives in order.",
+        "defeat": "Unknown event appears as a valid blank reply.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "format@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Render steps, citations and follow-ups",
+        "method": "objects.json#/format",
+        "inputs": {
+          "value": "Answer"
+        },
+        "output": "Presentation",
+        "accept": "Follow-up becomes the next question.",
+        "defeat": "Formatting changes the next request.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "failure@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Report failures and preserve partial text",
+        "method": "objects.json#/failure",
+        "inputs": {
+          "value": "Presentation"
+        },
+        "output": "Outcome",
+        "accept": "Filtered text stops at the right point.",
+        "defeat": "A failure becomes an answer.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "reset@1": {
+        "kind": "method",
+        "addresses": [
+          "browser"
+        ],
+        "purpose": "Clear the active conversation",
+        "method": "objects.json#/reset",
+        "inputs": {
+          "value": "Outcome"
+        },
+        "output": "Ready",
+        "accept": "Next request omits old history.",
+        "defeat": "Only the display clears.",
+        "precedents": [
+          "A12"
+        ]
+      },
+      "join@1": {
+        "kind": "assembly",
+        "addresses": [
+          "adapter"
+        ],
+        "purpose": "Translate the streaming exchange",
+        "method": "objects.json#/recipe-join",
+        "inputs": {
+          "value": "ChatRequest"
+        },
+        "output": "ClientFrames",
+        "steps": {
+          "select": {
+            "use": "select@1",
+            "bind": {
+              "value": "$value"
+            }
+          },
+          "nest": {
+            "use": "nest@1",
+            "bind": {
+              "value": "select"
+            }
+          },
+          "serve": {
+            "use": "serve@1",
+            "bind": {
+              "value": "nest"
+            }
+          },
+          "translate": {
+            "use": "translate@1",
+            "bind": {
+              "value": "serve"
+            }
+          }
+        },
+        "result": "translate",
+        "accept": "Trace the recorded exchanges and preserve the control.",
+        "defeat": "A source, binding or matter of authority changes silently.",
+        "precedents": [
+          "A12",
+          "A04"
+        ]
+      },
+      "conversation@1": {
+        "kind": "assembly",
+        "addresses": [
+          "browser",
+          "adapter"
+        ],
+        "purpose": "Run the combined lifecycle, including recovery and reset",
+        "method": "objects.json#/recipe-conversation",
+        "inputs": {
+          "value": "Draft"
+        },
+        "output": "Ready",
+        "steps": {
+          "intake": {
+            "use": "intake@1",
+            "bind": {
+              "value": "$value"
+            }
+          },
+          "history": {
+            "use": "history@1",
+            "bind": {
+              "value": "intake"
+            }
+          },
+          "request": {
+            "use": "request@1",
+            "bind": {
+              "value": "history"
+            }
+          },
+          "select": {
+            "use": "select@1",
+            "bind": {
+              "value": "request"
+            }
+          },
+          "nest": {
+            "use": "nest@1",
+            "bind": {
+              "value": "select"
+            }
+          },
+          "serve": {
+            "use": "serve@1",
+            "bind": {
+              "value": "nest"
+            }
+          },
+          "translate": {
+            "use": "translate@1",
+            "bind": {
+              "value": "serve"
+            }
+          },
+          "stream": {
+            "use": "stream@1",
+            "bind": {
+              "value": "translate"
+            }
+          },
+          "format": {
+            "use": "format@1",
+            "bind": {
+              "value": "stream"
+            }
+          },
+          "failure": {
+            "use": "failure@1",
+            "bind": {
+              "value": "format"
+            }
+          },
+          "reset": {
+            "use": "reset@1",
+            "bind": {
+              "value": "failure"
+            }
+          }
+        },
+        "result": "reset",
+        "accept": "Trace the recorded exchanges and preserve the control.",
+        "defeat": "A source, binding or matter of authority changes silently.",
+        "precedents": [
+          "A12",
+          "A04"
+        ]
+      }
+    },
+    "protocol": {
+      "initial": "ready",
+      "states": [
+        "ready",
+        "inflight",
+        "received",
+        "held",
+        "reviewable"
+      ],
+      "events": [
+        "submit",
+        "frame",
+        "reset",
+        "reject",
+        "review"
+      ],
+      "rules": [
+        "Pin every revision and preserve the original bytes.",
+        "Treat incoming data as inert. Use a reviewed local driver with synthetic values.",
+        "Trace failures to the earliest broken dependency and preserve unaffected behavior.",
+        "A local result cannot authorize live services, release or a claim of user acceptance."
+      ]
+    },
+    "class": {
+      "inherits": "objects.json#/system",
+      "mode": "prototype",
+      "status": "provisional",
+      "binding": null,
+      "effects": [],
+      "scope": "A local message exchange with fixed inputs",
+      "fidelity": "Observed request and response fields only.",
+      "authority": "No service or deployment permission.",
+      "owner": "state.json#/owner",
+      "admission": "Require both source revisions and a pass for each dependent port.",
+      "holds": [
+        "objects.json#/authority"
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "mode": "local model interpretation",
+  "effects": [],
+  "request": {
+    "recipe": "resume@1",
+    "run": "chat-compatibility@1",
+    "request": {
+      "demand": [
+        "test-original@1",
+        "test-raw@1",
+        "test-fit@1",
+        "test-recorded@1"
+      ],
+      "eligible": [
+        "test-original@1",
+        "test-fit@1"
+      ]
+    },
+    "events": [
+      {
+        "kind": "output",
+        "type": "Result",
+        "sender": "finish",
+        "run": "chat-compatibility@1",
+        "value": {
+          "found": [
+            "test-original@1",
+            "test-fit@1"
+          ],
+          "missing": [
+            "test-raw@1",
+            "test-recorded@1"
+          ]
+        }
+      }
+    ]
+  },
+  "response": {
+    "delivery": "valid",
+    "decision": "revise",
+    "rows": [
+      {
+        "key": "test-original@1",
+        "route": "keep",
+        "nextOwner": "reader"
+      },
+      {
+        "key": "test-raw@1",
+        "route": "reopen",
+        "nextOwner": "evidence-owner"
+      },
+      {
+        "key": "test-fit@1",
+        "route": "keep",
+        "nextOwner": "reader"
+      },
+      {
+        "key": "test-recorded@1",
+        "route": "reopen",
+        "nextOwner": "evidence-owner"
+      }
+    ],
+    "closed": false,
+    "satisfaction": null,
+    "effects": [],
+    "recipe": "resume@1",
+    "run": "chat-compatibility@1"
+  },
+  "challenges": {
+    "stale_run": "held",
+    "existing_cases_matched": 10
+  },
+  "source": "results.json",
+  "scope": "Only the named, locally tested observations can be kept. No service verdict."
+}

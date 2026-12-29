@@ -1,0 +1,12 @@
+{
+  "objects": 225,
+  "resolved_links": 604,
+  "mode": "isolated empty index",
+  "model_round_trip": true,
+  "writer_blob": "254401e36646de0d493651de91fb9aa8881c7630",
+  "initial_revisions": 225,
+  "linked_after_fields": 11,
+  "real_registration": false,
+  "owner_writes": 0,
+  "receipt_export": false
+}

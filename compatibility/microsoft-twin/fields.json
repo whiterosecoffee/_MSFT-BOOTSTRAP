@@ -1,0 +1,116 @@
+{
+  "intake/prompts": {
+    "value": [
+      "How to search and book rentals?",
+      "What is the refund policy?",
+      "How to contact a representative?"
+    ],
+    "origin": "src/config/global-config.js"
+  },
+  "intake/empty": {
+    "value": "skip-request",
+    "origin": "src/config/global-config.js"
+  },
+  "history/priorSuffix": {
+    "value": "\n\n",
+    "origin": "src/utils/index.ts"
+  },
+  "history/roles": {
+    "value": [
+      "user",
+      "assistant"
+    ],
+    "origin": "src/utils/index.ts"
+  },
+  "request/method": {
+    "value": "POST",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/resource": {
+    "value": "chat",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/stream": {
+    "value": true,
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/retrieval_mode": {
+    "value": "hybrid",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/semantic_ranker": {
+    "value": true,
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/semantic_captions": {
+    "value": false,
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/suggest_followup_questions": {
+    "value": true,
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/top": {
+    "value": 3,
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/exclude_category": {
+    "value": "",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/prompt_template": {
+    "value": "",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/prompt_template_prefix": {
+    "value": "",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/prompt_template_suffix": {
+    "value": "",
+    "origin": "src/core/http/index.ts"
+  },
+  "request/context/approach": {
+    "value": "rrr",
+    "origin": "src/core/http/index.ts"
+  },
+  "stream/choice": {
+    "value": 0,
+    "origin": "src/core/parser/index.ts"
+  },
+  "stream/blockedReason": {
+    "value": "content_filter",
+    "origin": "src/core/parser/index.ts"
+  },
+  "failure/messages/400": {
+    "value": "Unable to generate answer for this query. Please modify your question and try again.",
+    "origin": "src/components/chat-controller.ts"
+  },
+  "failure/messages/default": {
+    "value": "Sorry, we are having some problems. Please try again later.",
+    "origin": "src/components/chat-controller.ts"
+  },
+  "reset/restorePrompts": {
+    "value": true,
+    "origin": "src/components/chat-component.ts"
+  },
+  "reset/clearThread": {
+    "value": true,
+    "origin": "src/components/chat-component.ts"
+  },
+  "format/list": {
+    "value": "ordered",
+    "origin": "src/core/parser/index.ts"
+  },
+  "format/citation": {
+    "value": "brackets",
+    "origin": "src/core/parser/index.ts"
+  },
+  "format/questionMarkers": {
+    "value": [
+      "<<",
+      ">>"
+    ],
+    "origin": "src/core/parser/index.ts"
+  }
+}

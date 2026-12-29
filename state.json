@@ -1,15 +1,15 @@
 {
   "id": "msft-bootstrap",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "parent": null,
   "owner": "Repository maintainer",
   "branch": "main",
-  "purpose": "Test independently reconstructed client capabilities against unmodified Microsoft Learn applications.",
+  "purpose": "Test a custom component against unchanged Microsoft applications and trace the result to the affected requirement.",
   "objectives": {
     "primary": "Maintain reproducible sources for the Learn application list.",
     "secondary": "Compare application behavior, requests and failure recovery on the same inputs."
   },
-  "status": "Verified the Learn snapshot and the first client twin with local fixtures. No live service evaluation.",
+  "status": "Verified source pins and the local plain chat case. Direct and rich-response compatibility remain open.",
   "children": {
     "bootstrap": "bootstrap/state.json",
     "reference": "reference/state.json",
@@ -22,9 +22,13 @@
     "learn": "bootstrap/index.json",
     "prior_snapshot": "2793cceb1bdd11f4fca9f5a27160db4e5c402f04",
     "reference": "reference/sources.lock.json",
-    "experiment": "compatibility/twin-01/results.json"
+    "experiment": "compatibility/twin-01/results.json",
+    "model": "compatibility/microsoft-twin/model.json",
+    "mapping": "compatibility/microsoft-twin/audit.json",
+    "feedback": "compatibility/microsoft-twin/exchange.json"
   },
   "next": [
+    "Protect source references and follow-up actions in the A04 to A12 test.",
     "Check upstream drift before updating an original.",
     "Extend Twin 01 with a case for stored conversations after a page reload."
   ]

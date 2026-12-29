@@ -8,6 +8,18 @@ Start with an unchanged Microsoft Learn application, reconstruct a small part of
 | **[Microsoft Reference](reference/README.md)** | The earlier 41 source repositories, skill examples, documentation and comparison projects. |
 | **[Compatibility Testing](compatibility/README.md)** | Independent twins, local test services, the earlier skill tests and observed results. |
 
+## Microsoft application twin
+
+[Start with the component map](compatibility/microsoft-twin/README.md) · [Architecture](compatibility/microsoft-twin/feature-design.md) · [Case and evidence](compatibility/microsoft-twin/case.json)
+
+The [second Learn check](compatibility/microsoft-twin/learn-observation.json) matched all 16 source pins. The [intent graph](compatibility/microsoft-twin/objects.json) connects 225 objects through 604 links. A local comparison joined A12 to selected A04 Python handlers. Plain chat passed through an adapter. Direct requests and rich responses still need work.
+
+Trace a setting from its intent identifier to its Microsoft source and affected tests.
+
+```sh
+python3 -B compatibility/microsoft-twin/audit.py --trace field-request-context-top
+```
+
 ## First working comparison
 
 [Twin 01](compatibility/twin-01/README.md) reconstructs the client behavior of the [Azure OpenAI chat frontend](bootstrap/originals/azure-openai-chat-frontend). Both clients matched at **27 checkpoints** in Chromium. Dropping two line breaks produced an identical display but changed the next request. The comparison caught it.

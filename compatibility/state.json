@@ -1,7 +1,7 @@
 {
   "id": "compatibility-testing",
   "parent": "../state.json",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "owner": "Repository maintainer",
   "branch": "main",
   "purpose": "Measure independent implementations against clean controls.",
@@ -9,15 +9,16 @@
     "primary": "Observe behavior and detect regressions",
     "next": "Exercise new cases without altering upstream samples"
   },
-  "status": "Client and skill checks reproduced locally.",
+  "status": "Verified the client baseline and local model reconstruction. Two interoperability gaps remain.",
   "children": {
     "twin-01": "twin-01/state.json",
-    "skills-lab": "skills-lab/state.json"
+    "skills-lab": "skills-lab/state.json",
+    "microsoft-twin": "microsoft-twin/state.json"
   },
   "input": "Frozen source and synthetic cases",
   "output": "Checks with observed differences and scope",
   "review": "../review.md",
   "next": [
-    "Review the limits of each result before extending it."
+    "Test a recorded A04 citation and next question without changing the original client or response."
   ]
 }

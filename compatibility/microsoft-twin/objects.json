@@ -1,0 +1,5410 @@
+{
+  "system": {
+    "kind": "intent",
+    "purpose": "Test a custom component against unchanged Microsoft applications and trace the result to the affected requirement.",
+    "revision": 1,
+    "source": "state.json#/purpose",
+    "links": []
+  },
+  "bootstrap": {
+    "kind": "scope",
+    "purpose": "Recover a clean Microsoft application",
+    "revision": 1,
+    "source": "bootstrap/state.json",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "reference": {
+    "kind": "scope",
+    "purpose": "Consult related methods without activating them",
+    "revision": 1,
+    "source": "reference/state.json",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "compatibility": {
+    "kind": "scope",
+    "purpose": "Measure actual fit and return a scoped finding",
+    "revision": 1,
+    "source": "compatibility/state.json",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "preserve": {
+    "kind": "constraint",
+    "purpose": "Pin every revision and preserve the original bytes.",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/policies/preserve",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "isolate": {
+    "kind": "constraint",
+    "purpose": "Treat incoming data as inert. Use a reviewed local driver with synthetic values.",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/policies/isolate",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "feedback": {
+    "kind": "constraint",
+    "purpose": "Trace failures to the earliest broken dependency and preserve unaffected behavior.",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/policies/feedback",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "authority": {
+    "kind": "constraint",
+    "purpose": "A local result cannot authorize live services, release or a claim of user acceptance.",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/policies/authority",
+    "links": [
+      [
+        "parent",
+        "system"
+      ]
+    ]
+  },
+  "fn-capture": {
+    "kind": "capability",
+    "purpose": "Capture the question",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/capture",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Draft",
+    "output": "Question"
+  },
+  "fn-retrieve": {
+    "kind": "capability",
+    "purpose": "Find supporting records",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/retrieve",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Query",
+    "output": "Evidence"
+  },
+  "fn-generate": {
+    "kind": "capability",
+    "purpose": "Generate a response",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/generate",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Question and evidence",
+    "output": "Answer"
+  },
+  "fn-display": {
+    "kind": "capability",
+    "purpose": "Present a usable reply",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/display",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Answer",
+    "output": "View"
+  },
+  "fn-customer": {
+    "kind": "capability",
+    "purpose": "Resolve sample customer context",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/customer",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Customer reference",
+    "output": "Customer data"
+  },
+  "fn-audio": {
+    "kind": "capability",
+    "purpose": "Obtain the recording",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/audio",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Audio source",
+    "output": "Audio"
+  },
+  "fn-transcribe": {
+    "kind": "capability",
+    "purpose": "Convert speech to text",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/transcribe",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Audio",
+    "output": "Transcript"
+  },
+  "fn-summarize": {
+    "kind": "capability",
+    "purpose": "Reduce a transcript to an issue",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/summarize",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Transcript",
+    "output": "Report"
+  },
+  "fn-research": {
+    "kind": "capability",
+    "purpose": "Select source material",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/research",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Topic",
+    "output": "Notes"
+  },
+  "fn-compose": {
+    "kind": "capability",
+    "purpose": "Write a draft",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/compose",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Notes",
+    "output": "Article"
+  },
+  "fn-revise": {
+    "kind": "capability",
+    "purpose": "Review the draft",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/revise",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Article",
+    "output": "Edited article"
+  },
+  "fn-tools": {
+    "kind": "capability",
+    "purpose": "Select a data operation",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/tools",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Task",
+    "output": "Operation result"
+  },
+  "fn-route": {
+    "kind": "capability",
+    "purpose": "Choose a specialist",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/route",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Request",
+    "output": "Specialist task"
+  },
+  "fn-history": {
+    "kind": "capability",
+    "purpose": "Collect prior turns",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/history",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Conversation",
+    "output": "Ordered messages"
+  },
+  "fn-transport": {
+    "kind": "capability",
+    "purpose": "Exchange the request and response",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/functions/transport",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Request",
+    "output": "Response"
+  },
+  "goal-rag": {
+    "kind": "intent",
+    "purpose": "Answer a question from documents",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/rag",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-capture"
+      ],
+      [
+        "depends_on",
+        "fn-retrieve"
+      ],
+      [
+        "depends_on",
+        "fn-generate"
+      ],
+      [
+        "depends_on",
+        "fn-display"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Question",
+    "output": "Grounded answer"
+  },
+  "goal-retail": {
+    "kind": "intent",
+    "purpose": "Answer a product question in customer context",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/retail",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-capture"
+      ],
+      [
+        "depends_on",
+        "fn-customer"
+      ],
+      [
+        "depends_on",
+        "fn-retrieve"
+      ],
+      [
+        "depends_on",
+        "fn-generate"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Customer question",
+    "output": "Product answer"
+  },
+  "goal-field": {
+    "kind": "intent",
+    "purpose": "Turn a spoken incident into a concise report",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/field",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-audio"
+      ],
+      [
+        "depends_on",
+        "fn-transcribe"
+      ],
+      [
+        "depends_on",
+        "fn-summarize"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Recording",
+    "output": "Issue summary"
+  },
+  "goal-writer": {
+    "kind": "intent",
+    "purpose": "Create a draft from product evidence",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/writer",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-research"
+      ],
+      [
+        "depends_on",
+        "fn-compose"
+      ],
+      [
+        "depends_on",
+        "fn-revise"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Topic",
+    "output": "Article"
+  },
+  "goal-analytics": {
+    "kind": "intent",
+    "purpose": "Answer an operational question from orders",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/analytics",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-capture"
+      ],
+      [
+        "depends_on",
+        "fn-tools"
+      ],
+      [
+        "depends_on",
+        "fn-generate"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Order query",
+    "output": "Analysis"
+  },
+  "goal-banking": {
+    "kind": "intent",
+    "purpose": "Route a banking request to a specialist",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/banking",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-capture"
+      ],
+      [
+        "depends_on",
+        "fn-route"
+      ],
+      [
+        "depends_on",
+        "fn-tools"
+      ],
+      [
+        "depends_on",
+        "fn-generate"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Customer question",
+    "output": "Assistant response"
+  },
+  "goal-client": {
+    "kind": "intent",
+    "purpose": "Preserve a multi-turn chat in a browser",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/client",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-capture"
+      ],
+      [
+        "depends_on",
+        "fn-history"
+      ],
+      [
+        "depends_on",
+        "fn-transport"
+      ],
+      [
+        "depends_on",
+        "fn-display"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Draft",
+    "output": "Conversation"
+  },
+  "goal-serverless": {
+    "kind": "intent",
+    "purpose": "Answer from documents through a function",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/families/serverless",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "fn-capture"
+      ],
+      [
+        "depends_on",
+        "fn-history"
+      ],
+      [
+        "depends_on",
+        "fn-retrieve"
+      ],
+      [
+        "depends_on",
+        "fn-generate"
+      ],
+      [
+        "depends_on",
+        "fn-display"
+      ]
+    ],
+    "status": "functional interpretation",
+    "input": "Messages",
+    "output": "Conversation"
+  },
+  "src-openai-aca-lb": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/openai-aca-lb",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/openai-aca-lb",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/openai-aca-lb",
+    "commit": "dd7831a93cc2474e15af38f6cbec834bfb7b8ff8",
+    "tree": "fd7d4b4bbc0a787470c45f3cb41515c248a59103",
+    "archived": true,
+    "paths": 78,
+    "inventory": "bootstrap/paths/openai-aca-lb.jsonl",
+    "submodule": "bootstrap/blocks/openai-aca-lb",
+    "mirror": "bootstrap/originals/openai-aca-lb/",
+    "included": [
+      "src/Program.cs",
+      "src/RetryMiddleware.cs",
+      "src/YarpConfiguration.cs",
+      "src/BackendConfig.cs",
+      "src/openai-loadbalancer.csproj",
+      "infra/main.bicep",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-azure-openai-starter": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/azure-openai-starter",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/azure-openai-starter",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-openai-starter",
+    "commit": "b2da5ff262369c01c389c6d29cf7cd989c72c537",
+    "tree": "7aec169b73557d9b871eae58f5e814a44549967d",
+    "archived": false,
+    "paths": 69,
+    "inventory": "bootstrap/paths/azure-openai-starter.jsonl",
+    "submodule": "bootstrap/blocks/azure-openai-starter",
+    "mirror": "bootstrap/originals/azure-openai-starter/",
+    "included": []
+  },
+  "src-openai-apim-lb": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/openai-apim-lb",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/openai-apim-lb",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/openai-apim-lb",
+    "commit": "8e19727b795e19cf27453a34c9e7a83f6c089276",
+    "tree": "505a82137e809f428353cdc97f015a4a2e038873",
+    "archived": true,
+    "paths": 45,
+    "inventory": "bootstrap/paths/openai-apim-lb.jsonl",
+    "submodule": "bootstrap/blocks/openai-apim-lb",
+    "mirror": "bootstrap/originals/openai-apim-lb/",
+    "included": [
+      "apim-policy.xml",
+      "infra/modules/apim/policies/api_policy.xml",
+      "docs/how-the-policy-works.md",
+      "infra/main.bicep",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-azure-search-openai-demo-csharp": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/azure-search-openai-demo-csharp",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/azure-search-openai-demo-csharp",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-search-openai-demo-csharp",
+    "commit": "3aaa94555e5273791274d2af10e991874276905e",
+    "tree": "434f5a3c48ff19f01ade3651ed6c07cfbb55f042",
+    "archived": false,
+    "paths": 289,
+    "inventory": "bootstrap/paths/azure-search-openai-demo-csharp.jsonl",
+    "submodule": "bootstrap/templates/azure-search-openai-demo-csharp",
+    "mirror": "bootstrap/originals/azure-search-openai-demo-csharp/",
+    "included": [
+      "app/backend/Program.cs",
+      "app/backend/Services/ReadRetrieveReadChatService.cs",
+      "LICENSE",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-contoso-chat-csharp-prompty": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/contoso-chat-csharp-prompty",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/contoso-chat-csharp-prompty",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/contoso-chat-csharp-prompty",
+    "commit": "e391028e8f149657bfc5ee1757a69e09777dd039",
+    "tree": "652955496353f86ccd60e775019cebf55b552739",
+    "archived": true,
+    "paths": 85,
+    "inventory": "bootstrap/paths/contoso-chat-csharp-prompty.jsonl",
+    "submodule": "bootstrap/templates/contoso-chat-csharp-prompty",
+    "mirror": "bootstrap/originals/contoso-chat-csharp-prompty/",
+    "included": [
+      "src/ContosoChatAPI/ContosoChatAPI/Program.cs",
+      "src/ContosoChatAPI/ContosoChatAPI/Services/ChatService.cs",
+      "src/ContosoChatAPI/ContosoChatAPI/chat.prompty",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-summarization-openai-csharp-prompty": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/summarization-openai-csharp-prompty",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/summarization-openai-csharp-prompty",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/summarization-openai-csharp-prompty",
+    "commit": "8cf3c29a465832ea8650a04ffa1198766083e78a",
+    "tree": "a045a4ecd2274a5da476c8c9bc34b340417af204",
+    "archived": true,
+    "paths": 85,
+    "inventory": "bootstrap/paths/summarization-openai-csharp-prompty.jsonl",
+    "submodule": "bootstrap/templates/summarization-openai-csharp-prompty",
+    "mirror": "bootstrap/originals/summarization-openai-csharp-prompty/",
+    "included": [
+      "src/SummarizationAPI/SummarizationAPI/Program.cs",
+      "src/SummarizationAPI/SummarizationAPI/Services/SummarizationService.cs",
+      "src/SummarizationAPI/SummarizationAPI/summarize.prompty",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-azure-search-openai-demo": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/azure-search-openai-demo",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/azure-search-openai-demo",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-search-openai-demo",
+    "commit": "9e8fe4299478c9d9512028e8483581bc79ab577d",
+    "tree": "746e0c97e9e14805ca0edccff966e43b281d5e7e",
+    "archived": false,
+    "paths": 663,
+    "inventory": "bootstrap/paths/azure-search-openai-demo.jsonl",
+    "submodule": "bootstrap/templates/azure-search-openai-demo",
+    "mirror": "bootstrap/originals/azure-search-openai-demo/",
+    "included": [
+      "app/backend/app.py",
+      "app/backend/approaches/chatreadretrieveread.py",
+      "scripts/manageacl.py",
+      "scripts/verify_search_index_acls.py",
+      "app/backend/core/authentication.py",
+      "docs/login_and_acl.md",
+      "scripts/load-balance-aca-setup.sh",
+      "locustfile.py",
+      "LICENSE",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-contoso-creative-writer": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/contoso-creative-writer",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/contoso-creative-writer",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/contoso-creative-writer",
+    "commit": "cf6387c349f100f8fd7ba6a48ba86f3b3952ccf8",
+    "tree": "59f2af9159e21c78a28742b677683db50f21d742",
+    "archived": false,
+    "paths": 187,
+    "inventory": "bootstrap/paths/contoso-creative-writer.jsonl",
+    "submodule": "bootstrap/templates/contoso-creative-writer",
+    "mirror": "bootstrap/originals/contoso-creative-writer/",
+    "included": [
+      "src/api/main.py",
+      "src/api/orchestrator.py",
+      "src/api/agents/writer/writer.prompty",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-contoso-chat": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/contoso-chat",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/contoso-chat",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/contoso-chat",
+    "commit": "028921fe3209db3216075d34ced6c109de132533",
+    "tree": "3f7fe487813e2ab62f299c75c63f88f49892013a",
+    "archived": true,
+    "paths": 203,
+    "inventory": "bootstrap/paths/contoso-chat.jsonl",
+    "submodule": "bootstrap/templates/contoso-chat",
+    "mirror": "bootstrap/originals/contoso-chat/",
+    "included": [
+      "src/api/main.py",
+      "src/api/contoso_chat/chat_request.py",
+      "src/api/contoso_chat/chat.prompty",
+      "LICENSE",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-summarization-openai-python-promptflow": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/summarization-openai-python-promptflow",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/summarization-openai-python-promptflow",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/summarization-openai-python-promptflow",
+    "commit": "2ae116a2fab5ee830d7fd31aa5c229f8a108a7af",
+    "tree": "d5b4618490aeb3e42a72a6756c28b10b7199f451",
+    "archived": true,
+    "paths": 68,
+    "inventory": "bootstrap/paths/summarization-openai-python-promptflow.jsonl",
+    "submodule": "bootstrap/templates/summarization-openai-python-promptflow",
+    "mirror": "bootstrap/originals/summarization-openai-python-promptflow/",
+    "included": [
+      "src/app.py",
+      "src/summarizationapp/summarize.py",
+      "src/summarizationapp/summarize.prompty",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-assistant-data-openai-python-promptflow": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/assistant-data-openai-python-promptflow",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/assistant-data-openai-python-promptflow",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/assistant-data-openai-python-promptflow",
+    "commit": "74419084b6a9e394d30dd5f097324e5f4f054886",
+    "tree": "7e81643e465b4e0f6cec044b53515f2746173eb1",
+    "archived": true,
+    "paths": 67,
+    "inventory": "bootstrap/paths/assistant-data-openai-python-promptflow.jsonl",
+    "submodule": "bootstrap/templates/assistant-data-openai-python-promptflow",
+    "mirror": "bootstrap/originals/assistant-data-openai-python-promptflow/",
+    "included": [
+      "src/copilot_sdk_flow/entry.py",
+      "src/copilot_sdk_flow/chat.py",
+      "src/copilot_sdk_flow/agent_arch/orchestrator.py",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-azure-search-openai-demo-java": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/azure-search-openai-demo-java",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/azure-search-openai-demo-java",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-search-openai-demo-java",
+    "commit": "c803990ba638447e7630b26f19a9d7a74cd0b423",
+    "tree": "7e994238125cfe812157a98487d6a7c71c507ff8",
+    "archived": false,
+    "paths": 436,
+    "inventory": "bootstrap/paths/azure-search-openai-demo-java.jsonl",
+    "submodule": "bootstrap/templates/azure-search-openai-demo-java",
+    "mirror": "bootstrap/originals/azure-search-openai-demo-java/",
+    "included": [
+      "app/backend/src/main/java/com/microsoft/openai/samples/rag/Application.java",
+      "app/backend/src/main/java/com/microsoft/openai/samples/rag/chat/langchain4j/ChatController.java",
+      "deploy/aca/azure.yaml",
+      "deploy/aks/azure.yaml",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md"
+    ]
+  },
+  "src-agent-openai-java-banking-assistant": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/agent-openai-java-banking-assistant",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/agent-openai-java-banking-assistant",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/agent-openai-java-banking-assistant",
+    "commit": "deb8fa669ec1a88caf5b1c9d5558a9f6330867b3",
+    "tree": "64dedb39f09176efd19df32886009151d08cff21",
+    "archived": false,
+    "paths": 259,
+    "inventory": "bootstrap/paths/agent-openai-java-banking-assistant.jsonl",
+    "submodule": "bootstrap/templates/agent-openai-java-banking-assistant",
+    "mirror": "bootstrap/originals/agent-openai-java-banking-assistant/",
+    "included": [
+      "app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/CopilotApplication.java",
+      "app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/controller/ChatController.java",
+      "LICENSE",
+      "LICENSE.md",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-azure-search-openai-javascript": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/azure-search-openai-javascript",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/azure-search-openai-javascript",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-search-openai-javascript",
+    "commit": "a3cd81f2f2e9e02d65d1940f59f075ed14d4a88c",
+    "tree": "b34e07566645df35b4408e12bc9e88afd7d6c592",
+    "archived": false,
+    "paths": 253,
+    "inventory": "bootstrap/paths/azure-search-openai-javascript.jsonl",
+    "submodule": "bootstrap/templates/azure-search-openai-javascript",
+    "mirror": "bootstrap/originals/azure-search-openai-javascript/",
+    "included": [
+      "packages/search/src/app.ts",
+      "packages/search/src/routes/root.ts",
+      "packages/webapp/src/api/index.ts",
+      "LICENSE",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "src-azure-openai-chat-frontend": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/azure-openai-chat-frontend",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/azure-openai-chat-frontend",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-openai-chat-frontend",
+    "commit": "617e50fd4928402c7d803311dc0545ec70b7ef0b",
+    "tree": "51cddc8fa8c4f0c96a3460b3f37bb17a71ec7e4a",
+    "archived": false,
+    "paths": 88,
+    "inventory": "bootstrap/paths/azure-openai-chat-frontend.jsonl",
+    "submodule": "bootstrap/templates/azure-openai-chat-frontend",
+    "mirror": "bootstrap/originals/azure-openai-chat-frontend/",
+    "included": [
+      ".devcontainer/devcontainer.json",
+      ".devcontainer/postCreateCommand.sh",
+      ".github/CODE_OF_CONDUCT.md",
+      ".github/ISSUE_TEMPLATE.md",
+      ".github/PULL_REQUEST_TEMPLATE.md",
+      ".github/dependabot.yml",
+      ".github/workflows/azure-dev-validation.yml",
+      ".github/workflows/azure-dev.yml",
+      ".gitignore",
+      ".lintstagedrc",
+      "CONTRIBUTING.md",
+      "LICENSE.md",
+      "README.md",
+      "SECURITY.md",
+      "azure.yaml",
+      "docs/assets/architecture.png",
+      "icon.svg",
+      "index.html",
+      "infra/abbreviations.json",
+      "infra/core/host/staticwebapp.bicep",
+      "infra/core/monitor/applicationinsights.bicep",
+      "infra/core/monitor/loganalytics.bicep",
+      "infra/core/monitor/monitoring.bicep",
+      "infra/core/security/role.bicep",
+      "infra/main.bicep",
+      "infra/main.parameters.json",
+      "package-lock.json",
+      "package.json",
+      "playwright.config.ts",
+      "src/components/chat-action-button.ts",
+      "src/components/chat-component.ts",
+      "src/components/chat-controller.ts",
+      "src/components/chat-history-controller.ts",
+      "src/components/chat-stage.ts",
+      "src/components/chat-thread-component.ts",
+      "src/components/citation-list.ts",
+      "src/components/document-previewer.ts",
+      "src/components/link-icon.ts",
+      "src/components/loading-indicator.ts",
+      "src/components/tab-component.ts",
+      "src/components/teaser-list-component.ts",
+      "src/components/voice-input-button.ts",
+      "src/config/global-config.js",
+      "src/core/http/index.ts",
+      "src/core/index.ts",
+      "src/core/parser/index.ts",
+      "src/core/stream/data-format/ndjson.ts",
+      "src/core/stream/index.ts",
+      "src/index.ts",
+      "src/styles/chat-action-button.ts",
+      "src/styles/chat-component.ts",
+      "src/styles/chat-stage.ts",
+      "src/styles/chat-thread-component.ts",
+      "src/styles/citation-list.ts",
+      "src/styles/link-icon.ts",
+      "src/styles/loading-indicator.ts",
+      "src/styles/tab-component.ts",
+      "src/styles/teaser-list-component.ts",
+      "src/styles/voice-input-button.ts",
+      "src/svg/branding/brand-logo.svg",
+      "src/svg/bubblequestion-icon.svg",
+      "src/svg/cancel-icon.svg",
+      "src/svg/chevron-up-icon.svg",
+      "src/svg/close-icon.svg",
+      "src/svg/copy-icon.svg",
+      "src/svg/delete-icon.svg",
+      "src/svg/history-dismiss-icon.svg",
+      "src/svg/history-icon.svg",
+      "src/svg/lightbulb-icon.svg",
+      "src/svg/mic-icon.svg",
+      "src/svg/mic-record-on-icon.svg",
+      "src/svg/question-icon.svg",
+      "src/svg/readme.md",
+      "src/svg/send-icon.svg",
+      "src/svg/spinner-icon.svg",
+      "src/svg/success-icon.svg",
+      "src/types.d.ts",
+      "src/utils/index.ts",
+      "src/vite-env.d.ts",
+      "swa-cli.config.json",
+      "tests/e2e/frontendchatapp.spec.ts",
+      "tests/e2e/hars/citation-content.har",
+      "tests/e2e/hars/default-ask-response.har",
+      "tests/e2e/hars/default-chat-response-nostream.har",
+      "tests/e2e/hars/default-chat-response-stream.har",
+      "tests/e2e/hars/error-chat-response-stream.har",
+      "tsconfig.json",
+      "vite.config.js"
+    ]
+  },
+  "src-serverless-chat-langchainjs": {
+    "kind": "source",
+    "purpose": "Recover Azure-Samples/serverless-chat-langchainjs",
+    "revision": 1,
+    "source": "bootstrap/index.json#/sources/serverless-chat-langchainjs",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/serverless-chat-langchainjs",
+    "commit": "263977144b2304fefb5a9740f85e110bfafe3c59",
+    "tree": "d0e501d1cef5124191f6f36afbfd984f45a99918",
+    "archived": false,
+    "paths": 115,
+    "inventory": "bootstrap/paths/serverless-chat-langchainjs.jsonl",
+    "submodule": "bootstrap/templates/serverless-chat-langchainjs",
+    "mirror": "bootstrap/originals/serverless-chat-langchainjs/",
+    "included": [
+      "packages/api/src/functions/chats-post.ts",
+      "packages/webapp/src/components/chat.ts",
+      "LICENSE",
+      "README.md",
+      "azure.yaml"
+    ]
+  },
+  "ref-microsoftdocs-mcp": {
+    "kind": "reference",
+    "purpose": "Generate a skill from official documentation and retrieve fresh code examples.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/MicrosoftDocs~1mcp",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "MicrosoftDocs/mcp",
+    "commit": "866ce7dc865ce2097309b0e400c8b83502674d5f",
+    "tree": "851ed5205c78e36558551b2e8a8aaaaf7b02ff76",
+    "track": "core",
+    "inventory": "reference/corpus/MicrosoftDocs--mcp.jsonl.gz",
+    "mirror": "reference/originals/MicrosoftDocs--mcp/",
+    "submodule": "reference/upstream/MicrosoftDocs/mcp"
+  },
+  "ref-microsoftdocs-agent-skills": {
+    "kind": "reference",
+    "purpose": "Explore Azure service skills generated from Microsoft Learn.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/MicrosoftDocs~1Agent-Skills",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "MicrosoftDocs/Agent-Skills",
+    "commit": "245898aba94172cac5b2853283b207299ad8dd01",
+    "tree": "d42c653232f481dcc0caca5235851e30bdc8ce9a",
+    "track": "core",
+    "inventory": "reference/corpus/MicrosoftDocs--Agent-Skills.jsonl.gz",
+    "mirror": "reference/originals/MicrosoftDocs--Agent-Skills/",
+    "submodule": "reference/upstream/MicrosoftDocs/Agent-Skills"
+  },
+  "ref-microsoft-skills": {
+    "kind": "reference",
+    "purpose": "Create, validate and evaluate SDK-specific coding skills.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1skills",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/skills",
+    "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+    "tree": "3fdb56daf6c01cd26c92da470e6ec294972c936c",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--skills.jsonl.gz",
+    "mirror": "reference/originals/microsoft--skills/",
+    "submodule": "reference/upstream/microsoft/skills"
+  },
+  "ref-microsoft-agent-framework": {
+    "kind": "reference",
+    "purpose": "Build typed workflows, load file skills and compare progress with final results.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1agent-framework",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/agent-framework",
+    "commit": "0a4e3ab5584aeb0db0d44340daa52047159e0da7",
+    "tree": "7a4d15ae652c68bbccaa33f6dac55a9e4190f6f3",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--agent-framework.jsonl.gz",
+    "mirror": "reference/originals/microsoft--agent-framework/",
+    "submodule": "reference/upstream/microsoft/agent-framework"
+  },
+  "ref-microsoft-agentschema": {
+    "kind": "reference",
+    "purpose": "Check the agent manifest and the selected agent type separately.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1AgentSchema",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/AgentSchema",
+    "commit": "b7833d1ff6888d655643de2f11355e791133b939",
+    "tree": "a8f8c4772f1e9a50d230cc8a541d46ded1f6d902",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--AgentSchema.jsonl.gz",
+    "mirror": "reference/originals/microsoft--AgentSchema/",
+    "submodule": "reference/upstream/microsoft/AgentSchema"
+  },
+  "ref-microsoft-agent-framework-samples": {
+    "kind": "reference",
+    "purpose": "Compare workflow, evaluation and tracing examples.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1Agent-Framework-Samples",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/Agent-Framework-Samples",
+    "commit": "5b854b7e1c3838f17f41bcf2412ef79d7662db37",
+    "tree": "49c5501aa064cda8c795a62524ecce4b94346f1b",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--Agent-Framework-Samples.jsonl.gz",
+    "mirror": "reference/originals/microsoft--Agent-Framework-Samples/",
+    "submodule": "reference/upstream/microsoft/Agent-Framework-Samples"
+  },
+  "ref-microsoft-waza": {
+    "kind": "reference",
+    "purpose": "Use Waza to define trials, graders, evidence and controlled comparisons.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1waza",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/waza",
+    "commit": "63ec49e3d05355cee376883b9e8bbb84e6c248a6",
+    "tree": "1fa1e080b6943ede31b31dcc6732894664144f95",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--waza.jsonl.gz",
+    "mirror": "reference/originals/microsoft--waza/",
+    "submodule": "reference/upstream/microsoft/waza"
+  },
+  "ref-microsoft-hve-core": {
+    "kind": "reference",
+    "purpose": "Build and review reusable instructions, agents and skills with HVE Core.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1hve-core",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/hve-core",
+    "commit": "9568b52ea42d65d97e4e37cf90b2054b110c4f6c",
+    "tree": "88182caaec8072a87ac1d91445522a6dab600bb7",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--hve-core.jsonl.gz",
+    "mirror": "reference/originals/microsoft--hve-core/",
+    "submodule": "reference/upstream/microsoft/hve-core"
+  },
+  "ref-microsoft-agentic-agile-template": {
+    "kind": "reference",
+    "purpose": "Frame a story with testable acceptance criteria.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1agentic-agile-template",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/agentic-agile-template",
+    "commit": "15efb47845ee5f39b256b01dae5b39facdfb4c8c",
+    "tree": "483b53600e988b492c32dd73d22840c5f07ce151",
+    "track": "core",
+    "inventory": "reference/corpus/microsoft--agentic-agile-template.jsonl.gz",
+    "mirror": "reference/originals/microsoft--agentic-agile-template/",
+    "submodule": "reference/upstream/microsoft/agentic-agile-template"
+  },
+  "ref-officedev-microsoft-365-agents-toolkit": {
+    "kind": "reference",
+    "purpose": "Scaffold a declarative agent containing a skill.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/OfficeDev~1microsoft-365-agents-toolkit",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "OfficeDev/microsoft-365-agents-toolkit",
+    "commit": "b77d77de19b591dfe0d6662e04883772bc65492d",
+    "tree": "29f9aa5036fe8495a5ba815c53d226a49766d7e5",
+    "track": "optional",
+    "inventory": "reference/corpus/OfficeDev--microsoft-365-agents-toolkit.jsonl.gz",
+    "mirror": "reference/originals/OfficeDev--microsoft-365-agents-toolkit/",
+    "submodule": "reference/upstream/OfficeDev/microsoft-365-agents-toolkit"
+  },
+  "ref-microsoft-m365-agent-templates": {
+    "kind": "reference",
+    "purpose": "Use real template structures with adversarial and multi-turn evaluation sets.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1m365-agent-templates",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/m365-agent-templates",
+    "commit": "d981551c891b16e439c1643133e95e1fbb971fdd",
+    "tree": "56afbb3b2d3cdceab6d01ebbf54309d89984e6b3",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--m365-agent-templates.jsonl.gz",
+    "mirror": "reference/originals/microsoft--m365-agent-templates/",
+    "submodule": "reference/upstream/microsoft/m365-agent-templates"
+  },
+  "ref-microsoft-azure-skills": {
+    "kind": "reference",
+    "purpose": "Use Azure-specific guidance for Foundry agents, datasets and regression review.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1azure-skills",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/azure-skills",
+    "commit": "e64f40c83efc03501dd1d264bc6d8a5df3eff10f",
+    "tree": "6b9cb1ab036a9181e71ba002299a40297d6d1264",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--azure-skills.jsonl.gz",
+    "mirror": "reference/originals/microsoft--azure-skills/",
+    "submodule": "reference/upstream/microsoft/azure-skills"
+  },
+  "ref-azure-samples-azd-ai-starter-basic": {
+    "kind": "reference",
+    "purpose": "Inspect a Foundry starter project before any Azure provisioning.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1azd-ai-starter-basic",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azd-ai-starter-basic",
+    "commit": "5bf59a056c41ff37801dea334ba6a141e2dc5f67",
+    "tree": "083a667f342eebf63541d451d962758eb4fcb097",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure-Samples--azd-ai-starter-basic.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--azd-ai-starter-basic/",
+    "submodule": "reference/upstream/Azure-Samples/azd-ai-starter-basic"
+  },
+  "ref-azure-azure-sdk-for-python": {
+    "kind": "reference",
+    "purpose": "Use the Azure AI evaluation SDK and agent samples. Scope is limited to two SDK folders.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure~1azure-sdk-for-python",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure/azure-sdk-for-python",
+    "commit": "9b1f2b0858d9f9b9f8c6018eeadb2edbf5fc9b8c",
+    "tree": "82cc16e4fe2186fe7f9206449fbae61f40b8c9bc",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure--azure-sdk-for-python.jsonl.gz",
+    "mirror": "reference/originals/Azure--azure-sdk-for-python/",
+    "submodule": "reference/upstream/Azure/azure-sdk-for-python"
+  },
+  "ref-azure-samples-agent-skills-dotnet-demo": {
+    "kind": "reference",
+    "purpose": "Look up historical .NET skill examples. Use the maintained framework samples for new work.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1agent-skills-dotnet-demo",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/agent-skills-dotnet-demo",
+    "commit": "6eb76d77b3c2990ddef8724b5571f5467b78ee27",
+    "tree": "ab5235abdccf9a3a6303ea1afc8973c7ef136524",
+    "track": "historical",
+    "inventory": "reference/corpus/Azure-Samples--agent-skills-dotnet-demo.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--agent-skills-dotnet-demo/",
+    "submodule": "reference/upstream/Azure-Samples/agent-skills-dotnet-demo"
+  },
+  "ref-azure-samples-app-service-agentic-5bb2e69e": {
+    "kind": "reference",
+    "purpose": "Compare two agent providers in a .NET app. Check reuse terms first.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1app-service-agentic-semantic-kernel-ai-foundry-agent",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent",
+    "commit": "5f31d5fd70256f29c9a4738a7352bc1969922b13",
+    "tree": "74f927872a850b158720aa36d5a1b424be177371",
+    "track": "check-terms",
+    "inventory": "reference/corpus/Azure-Samples--app-service-agentic-semantic-kernel-ai-foundry-agent.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--app-service-agentic-semantic-kernel-ai-foundry-agent/",
+    "submodule": "reference/upstream/Azure-Samples/app-service-agentic-semantic-kernel-ai-foundry-agent"
+  },
+  "ref-microsoft-ai-agents-for-beginners": {
+    "kind": "reference",
+    "purpose": "Walk through tool use, retrieval, memory and multi-agent lessons.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1ai-agents-for-beginners",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/ai-agents-for-beginners",
+    "commit": "f0de570ad689264df1af32b379bc1c1fce498363",
+    "tree": "59a687e610edb074bfa039b1f4e2199a2d3bbcd3",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--ai-agents-for-beginners.jsonl.gz",
+    "mirror": "reference/originals/microsoft--ai-agents-for-beginners/",
+    "submodule": "reference/upstream/microsoft/ai-agents-for-beginners"
+  },
+  "ref-github-spec-kit": {
+    "kind": "reference",
+    "purpose": "Compare spec-driven planning and tasks. Separate GitHub project.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/github~1spec-kit",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "github/spec-kit",
+    "commit": "571736d35db0f0611f2faf90bc0703f2eb632670",
+    "tree": "ee672ba8f24f5fb295ba61d39609052d8cc542cf",
+    "track": "comparison",
+    "inventory": "reference/corpus/github--spec-kit.jsonl.gz",
+    "mirror": "reference/originals/github--spec-kit/",
+    "submodule": "reference/comparisons/github/spec-kit"
+  },
+  "ref-github-awesome-copilot": {
+    "kind": "reference",
+    "purpose": "Browse community contributions as comparisons only.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/github~1awesome-copilot",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "tree": "b8316cb3e1a1d8d9c2710a2e20165a51f2eea1ad",
+    "track": "comparison",
+    "inventory": "reference/corpus/github--awesome-copilot.jsonl.gz",
+    "mirror": "reference/originals/github--awesome-copilot/",
+    "submodule": "reference/comparisons/github/awesome-copilot"
+  },
+  "ref-microsoft-mcp-interactiveui-samples": {
+    "kind": "reference",
+    "purpose": "Exercise approvals and interactive MCP responses.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1mcp-interactiveUI-samples",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/mcp-interactiveUI-samples",
+    "commit": "8c2cb6eed8d916dd4d8af355c55133be98da95fd",
+    "tree": "46c63050d2d31ab533568109c643d7148fe8ad17",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--mcp-interactiveUI-samples.jsonl.gz",
+    "mirror": "reference/originals/microsoft--mcp-interactiveUI-samples/",
+    "submodule": "reference/upstream/microsoft/mcp-interactiveUI-samples"
+  },
+  "ref-microsoft-skills-for-copilot-studio": {
+    "kind": "reference",
+    "purpose": "Inspect Copilot Studio authoring and card examples.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1skills-for-copilot-studio",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/skills-for-copilot-studio",
+    "commit": "9c42d3a612c6e06389b6e5b4eed579aaed1a8b63",
+    "tree": "0419de1702938af5a45ac13dd48afe93f3ca1200",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--skills-for-copilot-studio.jsonl.gz",
+    "mirror": "reference/originals/microsoft--skills-for-copilot-studio/",
+    "submodule": "reference/upstream/microsoft/skills-for-copilot-studio"
+  },
+  "ref-microsoft-mcp-for-beginners": {
+    "kind": "reference",
+    "purpose": "Practice MCP servers, clients and interactive apps.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1mcp-for-beginners",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/mcp-for-beginners",
+    "commit": "40306c75de1246bba17e5876abf37453b1b94637",
+    "tree": "65c9c9c2e72ed634ce2d22b33bf1d1d38c52a115",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--mcp-for-beginners.jsonl.gz",
+    "mirror": "reference/originals/microsoft--mcp-for-beginners/",
+    "submodule": "reference/upstream/microsoft/mcp-for-beginners"
+  },
+  "ref-azure-opendigitaltwins-dtdl": {
+    "kind": "reference",
+    "purpose": "Represent twin identity and relationships. DTDL alone cannot execute behavior.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure~1opendigitaltwins-dtdl",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure/opendigitaltwins-dtdl",
+    "commit": "d19669a438a63be377c3cfc2fcabeac2e16ad55b",
+    "tree": "5b9f7dfeae353f2e4f7e87f98eb12f256b211ab1",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure--opendigitaltwins-dtdl.jsonl.gz",
+    "mirror": "reference/originals/Azure--opendigitaltwins-dtdl/",
+    "submodule": "reference/upstream/Azure/opendigitaltwins-dtdl"
+  },
+  "ref-microsoft-graphrag": {
+    "kind": "reference",
+    "purpose": "Investigate graph-based retrieval and extraction when evidence spans documents.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1graphrag",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/graphrag",
+    "commit": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+    "tree": "cf58f35b8a262d62a8bc7ce3f197eb97a7beab80",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--graphrag.jsonl.gz",
+    "mirror": "reference/originals/microsoft--graphrag/",
+    "submodule": "reference/upstream/microsoft/graphrag"
+  },
+  "ref-microsoft-adaptivecards": {
+    "kind": "reference",
+    "purpose": "Check card payloads against versioned schemas.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1AdaptiveCards",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/AdaptiveCards",
+    "commit": "14ec47bea7210323245fff3308d1a83e83a59189",
+    "tree": "e71f89a82a189d103f759e66db5abbc0bb869f1f",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--AdaptiveCards.jsonl.gz",
+    "mirror": "reference/originals/microsoft--AdaptiveCards/",
+    "submodule": "reference/upstream/microsoft/AdaptiveCards"
+  },
+  "ref-microsoft-agent365-samples": {
+    "kind": "reference",
+    "purpose": "Explore how agents integrate with Agent 365.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1Agent365-Samples",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/Agent365-Samples",
+    "commit": "a4a00f011503b5b18b2ab7f116c6ec4f37e9c9c3",
+    "tree": "034b6c5c400c077c697a46c7481f6a2394f53b13",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--Agent365-Samples.jsonl.gz",
+    "mirror": "reference/originals/microsoft--Agent365-Samples/",
+    "submodule": "reference/upstream/microsoft/Agent365-Samples"
+  },
+  "ref-microsoft-agents": {
+    "kind": "reference",
+    "purpose": "Check configuration against the SDK schema.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1Agents",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/Agents",
+    "commit": "5457edb9e25900b261b402e0a6858a58caa52bea",
+    "tree": "df59236820ed0b57a430f167c2fd6eb26781ab26",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--Agents.jsonl.gz",
+    "mirror": "reference/originals/microsoft--Agents/",
+    "submodule": "reference/upstream/microsoft/Agents"
+  },
+  "ref-azure-samples-digital-twins-samples": {
+    "kind": "reference",
+    "purpose": "Inspect concrete Azure Digital Twins instances and relationships.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1digital-twins-samples",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/digital-twins-samples",
+    "commit": "b5558b7b320388b3a21018c1f15ac4cc16275523",
+    "tree": "dad3ef3e18e59c29ca956b158b471db5acd94518",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure-Samples--digital-twins-samples.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--digital-twins-samples/",
+    "submodule": "reference/upstream/Azure-Samples/digital-twins-samples"
+  },
+  "ref-microsoft-agents-for-js": {
+    "kind": "reference",
+    "purpose": "Compare the JavaScript agent SDK and card actions.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1Agents-for-js",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/Agents-for-js",
+    "commit": "f538d9672845eed1d34571d05264a593d78c7e89",
+    "tree": "851fc54cf1c877cfb49d16747c9665f881916285",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--Agents-for-js.jsonl.gz",
+    "mirror": "reference/originals/microsoft--Agents-for-js/",
+    "submodule": "reference/upstream/microsoft/Agents-for-js"
+  },
+  "ref-azure-opendigitaltwins-building": {
+    "kind": "reference",
+    "purpose": "Compare an older building ontology only.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure~1opendigitaltwins-building",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure/opendigitaltwins-building",
+    "commit": "9b6f5d8371f9428a2f79e68d717cdd490c0cbe24",
+    "tree": "2f0873f92c408f1bb61b0d531f1d5a3c445643d7",
+    "track": "historical",
+    "inventory": "reference/corpus/Azure--opendigitaltwins-building.jsonl.gz",
+    "mirror": "reference/originals/Azure--opendigitaltwins-building/",
+    "submodule": "reference/upstream/Azure/opendigitaltwins-building"
+  },
+  "ref-azure-samples-remote-mcp-function-37f8060e": {
+    "kind": "reference",
+    "purpose": "Inspect a remote MCP service and companion UI.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1remote-mcp-functions-javascript",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/remote-mcp-functions-javascript",
+    "commit": "553d2096dc7413a44d331db636fa786e73fab7b8",
+    "tree": "4f8e050f4822c96741c7de27b5882cab15c81fc4",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure-Samples--remote-mcp-functions-javascript.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--remote-mcp-functions-javascript/",
+    "submodule": "reference/upstream/Azure-Samples/remote-mcp-functions-javascript"
+  },
+  "ref-microsoft-wiqd": {
+    "kind": "reference",
+    "purpose": "Inspect Work IQ developer extensions and skill schema.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1wiqd",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/wiqd",
+    "commit": "8e35c573e629dd8f95027ce23f61ea9b1325fe51",
+    "tree": "2b7c23236df7e059d7cd535aab65ff0fb68ff76c",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--wiqd.jsonl.gz",
+    "mirror": "reference/originals/microsoft--wiqd/",
+    "submodule": "reference/upstream/microsoft/wiqd"
+  },
+  "ref-microsoft-fabric-samples": {
+    "kind": "reference",
+    "purpose": "Review Fabric ontology examples for linked entities.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1fabric-samples",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/fabric-samples",
+    "commit": "0fa6e469fb2192a1d5b78e641efccc2070361a7c",
+    "tree": "af629fc4af4db694e57e17bf6354433d8f412491",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--fabric-samples.jsonl.gz",
+    "mirror": "reference/originals/microsoft--fabric-samples/",
+    "submodule": "reference/upstream/microsoft/fabric-samples"
+  },
+  "ref-azure-samples-azure-ai-content-un-2984f53b": {
+    "kind": "reference",
+    "purpose": "Examine field extraction and confidence in Python.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1azure-ai-content-understanding-python",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-ai-content-understanding-python",
+    "commit": "19f1a9d68ef5de66abef056564f32e4bc49f4067",
+    "tree": "536a7e6aa56fb723eb4967796c86d98e3ad553b5",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure-Samples--azure-ai-content-understanding-python.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--azure-ai-content-understanding-python/",
+    "submodule": "reference/upstream/Azure-Samples/azure-ai-content-understanding-python"
+  },
+  "ref-azure-samples-azure-ai-content-un-18fb5781": {
+    "kind": "reference",
+    "purpose": "Compare field extraction examples and integration tests in .NET.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1azure-ai-content-understanding-dotnet",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azure-ai-content-understanding-dotnet",
+    "commit": "e3ee850666667b47d630404b4a50200e5bf7201b",
+    "tree": "2ab2bbd5b0ca16dcc31281d31ccef2bd57b62beb",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure-Samples--azure-ai-content-understanding-dotnet.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--azure-ai-content-understanding-dotnet/",
+    "submodule": "reference/upstream/Azure-Samples/azure-ai-content-understanding-dotnet"
+  },
+  "ref-microsoft-foundry-dev-tools": {
+    "kind": "reference",
+    "purpose": "Evaluate Foundry developer tooling for VS Code.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1foundry-dev-tools",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/foundry-dev-tools",
+    "commit": "46d109d8264b97108b62ae8610eb0c37cfebed7f",
+    "tree": "c46a836f0f75125974aa047cc1a89c002fd51dfb",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--foundry-dev-tools.jsonl.gz",
+    "mirror": "reference/originals/microsoft--foundry-dev-tools/",
+    "submodule": "reference/upstream/microsoft/foundry-dev-tools"
+  },
+  "ref-microsoft-mcp": {
+    "kind": "reference",
+    "purpose": "Look up Microsoft MCP servers, tool integration examples and tests.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1mcp",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/mcp",
+    "commit": "091634fb2aee8f56f60d11c5213fd67e0fafa019",
+    "tree": "dd43e61445a55ef34b26f06ca4fdf148a469dbd9",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--mcp.jsonl.gz",
+    "mirror": "reference/originals/microsoft--mcp/",
+    "submodule": "reference/upstream/microsoft/mcp"
+  },
+  "ref-microsoft-cat-agent-skills": {
+    "kind": "reference",
+    "purpose": "Compare Copilot Studio skill submissions and evaluation design.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1cat-agent-skills",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/cat-agent-skills",
+    "commit": "00aec0a5a4a69417b52e60a35785104a87dde729",
+    "tree": "f0e00a1b31fdec060cff3e81c03656c5de350e67",
+    "track": "comparison",
+    "inventory": "reference/corpus/microsoft--cat-agent-skills.jsonl.gz",
+    "mirror": "reference/originals/microsoft--cat-agent-skills/",
+    "submodule": "reference/upstream/microsoft/cat-agent-skills"
+  },
+  "ref-azure-samples-ai-gateway": {
+    "kind": "reference",
+    "purpose": "Study API Management patterns for tool and model routing.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1AI-Gateway",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/AI-Gateway",
+    "commit": "caa5f145a8fa60714e3063663601b26f86a288f2",
+    "tree": "9921a4915b6ac098fbd0fb9512313f03b6d6638d",
+    "track": "optional",
+    "inventory": "reference/corpus/Azure-Samples--AI-Gateway.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--AI-Gateway/",
+    "submodule": "reference/upstream/Azure-Samples/AI-Gateway"
+  },
+  "ref-azure-samples-azureai-samples": {
+    "kind": "reference",
+    "purpose": "Review community-led Azure AI samples, simulators and graders.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/Azure-Samples~1azureai-samples",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "Azure-Samples/azureai-samples",
+    "commit": "52c51ba6f9458745322f5ab2f1b19c1281393fe8",
+    "tree": "896d429c3dfe2d3d2caf24a2eab600ee177367f3",
+    "track": "comparison",
+    "inventory": "reference/corpus/Azure-Samples--azureai-samples.jsonl.gz",
+    "mirror": "reference/originals/Azure-Samples--azureai-samples/",
+    "submodule": "reference/upstream/Azure-Samples/azureai-samples"
+  },
+  "ref-microsoft-agent365-devtools": {
+    "kind": "reference",
+    "purpose": "Explore the CLI setup and workflow guidance.",
+    "revision": 1,
+    "source": "reference/sources.lock.json#/repositories/microsoft~1Agent365-devTools",
+    "links": [
+      [
+        "parent",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ],
+    "repo": "microsoft/Agent365-devTools",
+    "commit": "acaa86431a138a0ea556749dc4fa0899915b052c",
+    "tree": "4dbf4bd2f870c48021029aa6949daa21522f7339",
+    "track": "optional",
+    "inventory": "reference/corpus/microsoft--Agent365-devTools.jsonl.gz",
+    "mirror": "reference/originals/microsoft--Agent365-devTools/",
+    "submodule": "reference/upstream/microsoft/Agent365-devTools"
+  },
+  "a01": {
+    "kind": "application",
+    "purpose": "Search and chat over documents (.NET)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/0",
+    "links": [
+      [
+        "parent",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo-csharp"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ],
+      [
+        "maps_to",
+        "fn-display"
+      ]
+    ],
+    "application": "A01",
+    "symbol": "ReplyAsync",
+    "implementation": "bootstrap/originals/azure-search-openai-demo-csharp/app/backend/Services/ReadRetrieveReadChatService.cs",
+    "files": [
+      "bootstrap/originals/azure-search-openai-demo-csharp/app/backend/Program.cs",
+      "bootstrap/originals/azure-search-openai-demo-csharp/app/backend/Services/ReadRetrieveReadChatService.cs"
+    ],
+    "status": "source reviewed",
+    "input": "Question",
+    "output": "Grounded answer"
+  },
+  "guide-a01": {
+    "kind": "guide",
+    "purpose": "Start the .NET Search and chat over documents sample",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/learn-observation.json#/tutorials/A01",
+    "links": [
+      [
+        "parent",
+        "a01"
+      ],
+      [
+        "supports",
+        "a01"
+      ]
+    ],
+    "url": "https://learn.microsoft.com/en-us/dotnet/ai/get-started-app-chat-template"
+  },
+  "a02": {
+    "kind": "application",
+    "purpose": "Contoso retail assistant (.NET)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/1",
+    "links": [
+      [
+        "parent",
+        "goal-retail"
+      ],
+      [
+        "depends_on",
+        "src-contoso-chat-csharp-prompty"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-customer"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ]
+    ],
+    "application": "A02",
+    "symbol": "GetResponseAsync",
+    "implementation": "bootstrap/originals/contoso-chat-csharp-prompty/src/ContosoChatAPI/ContosoChatAPI/Services/ChatService.cs",
+    "files": [
+      "bootstrap/originals/contoso-chat-csharp-prompty/src/ContosoChatAPI/ContosoChatAPI/Program.cs",
+      "bootstrap/originals/contoso-chat-csharp-prompty/src/ContosoChatAPI/ContosoChatAPI/Services/ChatService.cs"
+    ],
+    "status": "source reviewed",
+    "input": "Customer question",
+    "output": "Product answer"
+  },
+  "a03": {
+    "kind": "application",
+    "purpose": "Transcribe and summarize incident reports (.NET)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/2",
+    "links": [
+      [
+        "parent",
+        "goal-field"
+      ],
+      [
+        "depends_on",
+        "src-summarization-openai-csharp-prompty"
+      ],
+      [
+        "maps_to",
+        "fn-audio"
+      ],
+      [
+        "maps_to",
+        "fn-transcribe"
+      ],
+      [
+        "maps_to",
+        "fn-summarize"
+      ]
+    ],
+    "application": "A03",
+    "symbol": "GetResponseAsync",
+    "implementation": "bootstrap/originals/summarization-openai-csharp-prompty/src/SummarizationAPI/SummarizationAPI/Services/SummarizationService.cs",
+    "files": [
+      "bootstrap/originals/summarization-openai-csharp-prompty/src/SummarizationAPI/SummarizationAPI/Program.cs",
+      "bootstrap/originals/summarization-openai-csharp-prompty/src/SummarizationAPI/SummarizationAPI/Services/SummarizationService.cs"
+    ],
+    "status": "source reviewed",
+    "input": "Recording",
+    "output": "Issue summary"
+  },
+  "a04": {
+    "kind": "application",
+    "purpose": "Search and chat over documents (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/3",
+    "links": [
+      [
+        "parent",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ],
+      [
+        "maps_to",
+        "fn-display"
+      ]
+    ],
+    "application": "A04",
+    "symbol": "ChatReadRetrieveReadApproach",
+    "implementation": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+    "files": [
+      "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+      "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+    ],
+    "status": "selected handlers only",
+    "input": "Question",
+    "output": "Grounded answer"
+  },
+  "guide-a04": {
+    "kind": "guide",
+    "purpose": "Start the Python Search and chat over documents sample",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/learn-observation.json#/tutorials/A04",
+    "links": [
+      [
+        "parent",
+        "a04"
+      ],
+      [
+        "supports",
+        "a04"
+      ]
+    ],
+    "url": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-template"
+  },
+  "a05": {
+    "kind": "application",
+    "purpose": "Contoso creative writer (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/4",
+    "links": [
+      [
+        "parent",
+        "goal-writer"
+      ],
+      [
+        "depends_on",
+        "src-contoso-creative-writer"
+      ],
+      [
+        "maps_to",
+        "fn-research"
+      ],
+      [
+        "maps_to",
+        "fn-compose"
+      ],
+      [
+        "maps_to",
+        "fn-revise"
+      ]
+    ],
+    "application": "A05",
+    "symbol": "create_article",
+    "implementation": "bootstrap/originals/contoso-creative-writer/src/api/main.py",
+    "files": [
+      "bootstrap/originals/contoso-creative-writer/src/api/main.py",
+      "bootstrap/originals/contoso-creative-writer/src/api/orchestrator.py"
+    ],
+    "status": "source reviewed",
+    "input": "Topic",
+    "output": "Article"
+  },
+  "a06": {
+    "kind": "application",
+    "purpose": "Contoso retail assistant (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/5",
+    "links": [
+      [
+        "parent",
+        "goal-retail"
+      ],
+      [
+        "depends_on",
+        "src-contoso-chat"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-customer"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ]
+    ],
+    "application": "A06",
+    "symbol": "get_response",
+    "implementation": "bootstrap/originals/contoso-chat/src/api/main.py",
+    "files": [
+      "bootstrap/originals/contoso-chat/src/api/main.py",
+      "bootstrap/originals/contoso-chat/src/api/contoso_chat/chat_request.py"
+    ],
+    "status": "source reviewed",
+    "input": "Customer question",
+    "output": "Product answer"
+  },
+  "a07": {
+    "kind": "application",
+    "purpose": "Transcribe and summarize incident reports (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/6",
+    "links": [
+      [
+        "parent",
+        "goal-field"
+      ],
+      [
+        "depends_on",
+        "src-summarization-openai-python-promptflow"
+      ],
+      [
+        "maps_to",
+        "fn-audio"
+      ],
+      [
+        "maps_to",
+        "fn-transcribe"
+      ],
+      [
+        "maps_to",
+        "fn-summarize"
+      ]
+    ],
+    "application": "A07",
+    "symbol": "flow_entry",
+    "implementation": "bootstrap/originals/summarization-openai-python-promptflow/src/summarizationapp/summarize.py",
+    "files": [
+      "bootstrap/originals/summarization-openai-python-promptflow/src/app.py",
+      "bootstrap/originals/summarization-openai-python-promptflow/src/summarizationapp/summarize.py"
+    ],
+    "status": "source reviewed",
+    "input": "Recording",
+    "output": "Issue summary"
+  },
+  "a08": {
+    "kind": "application",
+    "purpose": "Analyze orders with an assistant (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/7",
+    "links": [
+      [
+        "parent",
+        "goal-analytics"
+      ],
+      [
+        "depends_on",
+        "src-assistant-data-openai-python-promptflow"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-tools"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ]
+    ],
+    "application": "A08",
+    "symbol": "flow_entry_copilot_assistants",
+    "implementation": "bootstrap/originals/assistant-data-openai-python-promptflow/src/copilot_sdk_flow/entry.py",
+    "files": [
+      "bootstrap/originals/assistant-data-openai-python-promptflow/src/copilot_sdk_flow/entry.py",
+      "bootstrap/originals/assistant-data-openai-python-promptflow/src/copilot_sdk_flow/chat.py"
+    ],
+    "status": "source reviewed",
+    "input": "Order query",
+    "output": "Analysis"
+  },
+  "a09": {
+    "kind": "application",
+    "purpose": "Search and chat over documents (Java)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/8",
+    "links": [
+      [
+        "parent",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo-java"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ],
+      [
+        "maps_to",
+        "fn-display"
+      ]
+    ],
+    "application": "A09",
+    "symbol": "chatStream",
+    "implementation": "bootstrap/originals/azure-search-openai-demo-java/app/backend/src/main/java/com/microsoft/openai/samples/rag/chat/langchain4j/ChatController.java",
+    "files": [
+      "bootstrap/originals/azure-search-openai-demo-java/app/backend/src/main/java/com/microsoft/openai/samples/rag/Application.java",
+      "bootstrap/originals/azure-search-openai-demo-java/app/backend/src/main/java/com/microsoft/openai/samples/rag/chat/langchain4j/ChatController.java"
+    ],
+    "status": "source reviewed",
+    "input": "Question",
+    "output": "Grounded answer"
+  },
+  "guide-a09": {
+    "kind": "guide",
+    "purpose": "Start the Java Search and chat over documents sample",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/learn-observation.json#/tutorials/A09",
+    "links": [
+      [
+        "parent",
+        "a09"
+      ],
+      [
+        "supports",
+        "a09"
+      ]
+    ],
+    "url": "https://learn.microsoft.com/en-us/azure/developer/java/ai/get-started-app-chat-template"
+  },
+  "a10": {
+    "kind": "application",
+    "purpose": "Multi-agent banking assistant (Java)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/9",
+    "links": [
+      [
+        "parent",
+        "goal-banking"
+      ],
+      [
+        "depends_on",
+        "src-agent-openai-java-banking-assistant"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-route"
+      ],
+      [
+        "maps_to",
+        "fn-tools"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ]
+    ],
+    "application": "A10",
+    "symbol": "openAIAsk",
+    "implementation": "bootstrap/originals/agent-openai-java-banking-assistant/app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/controller/ChatController.java",
+    "files": [
+      "bootstrap/originals/agent-openai-java-banking-assistant/app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/CopilotApplication.java",
+      "bootstrap/originals/agent-openai-java-banking-assistant/app/copilot/copilot-backend/src/main/java/com/microsoft/openai/samples/assistant/controller/ChatController.java"
+    ],
+    "status": "source reviewed",
+    "input": "Customer question",
+    "output": "Assistant response"
+  },
+  "a11": {
+    "kind": "application",
+    "purpose": "Search and chat over documents (JavaScript)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/10",
+    "links": [
+      [
+        "parent",
+        "goal-rag"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-javascript"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ],
+      [
+        "maps_to",
+        "fn-display"
+      ]
+    ],
+    "application": "A11",
+    "symbol": "fastify.post('/chat'",
+    "implementation": "bootstrap/originals/azure-search-openai-javascript/packages/search/src/routes/root.ts",
+    "files": [
+      "bootstrap/originals/azure-search-openai-javascript/packages/search/src/app.ts",
+      "bootstrap/originals/azure-search-openai-javascript/packages/search/src/routes/root.ts"
+    ],
+    "status": "source reviewed",
+    "input": "Question",
+    "output": "Grounded answer"
+  },
+  "guide-a11": {
+    "kind": "guide",
+    "purpose": "Start the JavaScript Search and chat over documents sample",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/learn-observation.json#/tutorials/A11",
+    "links": [
+      [
+        "parent",
+        "a11"
+      ],
+      [
+        "supports",
+        "a11"
+      ]
+    ],
+    "url": "https://learn.microsoft.com/en-us/azure/developer/javascript/ai/get-started-app-chat-template"
+  },
+  "a12": {
+    "kind": "application",
+    "purpose": "Azure OpenAI chat frontend (JavaScript)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/11",
+    "links": [
+      [
+        "parent",
+        "goal-client"
+      ],
+      [
+        "depends_on",
+        "src-azure-openai-chat-frontend"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-history"
+      ],
+      [
+        "maps_to",
+        "fn-transport"
+      ],
+      [
+        "maps_to",
+        "fn-display"
+      ]
+    ],
+    "application": "A12",
+    "symbol": "ChatComponent",
+    "implementation": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts",
+    "files": [
+      "bootstrap/originals/azure-openai-chat-frontend/index.html",
+      "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts"
+    ],
+    "status": "browser control",
+    "input": "Draft",
+    "output": "Conversation"
+  },
+  "a13": {
+    "kind": "application",
+    "purpose": "Serverless chat with LangChain.js (JavaScript)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/applications/12",
+    "links": [
+      [
+        "parent",
+        "goal-serverless"
+      ],
+      [
+        "depends_on",
+        "src-serverless-chat-langchainjs"
+      ],
+      [
+        "maps_to",
+        "fn-capture"
+      ],
+      [
+        "maps_to",
+        "fn-history"
+      ],
+      [
+        "maps_to",
+        "fn-retrieve"
+      ],
+      [
+        "maps_to",
+        "fn-generate"
+      ],
+      [
+        "maps_to",
+        "fn-display"
+      ]
+    ],
+    "application": "A13",
+    "symbol": "postChats",
+    "implementation": "bootstrap/originals/serverless-chat-langchainjs/packages/api/src/functions/chats-post.ts",
+    "files": [
+      "bootstrap/originals/serverless-chat-langchainjs/packages/api/src/functions/chats-post.ts",
+      "bootstrap/originals/serverless-chat-langchainjs/packages/webapp/src/components/chat.ts"
+    ],
+    "status": "source reviewed",
+    "input": "Messages",
+    "output": "Conversation"
+  },
+  "guide-a13": {
+    "kind": "guide",
+    "purpose": "Start the JavaScript Serverless chat with LangChain.js sample",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/learn-observation.json#/tutorials/A13",
+    "links": [
+      [
+        "parent",
+        "a13"
+      ],
+      [
+        "supports",
+        "a13"
+      ]
+    ],
+    "url": "https://learn.microsoft.com/en-us/azure/developer/javascript/ai/get-started-app-chat-template-langchainjs"
+  },
+  "block-aca-balance": {
+    "kind": "capability",
+    "purpose": "Container Apps load balancing",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/blockinterfaces/aca-balance",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Requests and replicas",
+    "output": "Routed traffic"
+  },
+  "b01": {
+    "kind": "building-block",
+    "purpose": "Container Apps load balancing (.NET)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/building_blocks/0",
+    "links": [
+      [
+        "parent",
+        "block-aca-balance"
+      ],
+      [
+        "depends_on",
+        "src-openai-aca-lb"
+      ],
+      [
+        "depends_on",
+        "a01"
+      ]
+    ],
+    "guide": "https://learn.microsoft.com/en-us/dotnet/ai/get-started-app-chat-scaling-with-azure-container-apps",
+    "status": "redirect",
+    "files": [
+      "bootstrap/originals/openai-aca-lb/src/Program.cs",
+      "bootstrap/originals/openai-aca-lb/src/RetryMiddleware.cs",
+      "bootstrap/originals/openai-aca-lb/src/YarpConfiguration.cs"
+    ],
+    "input": "Requests and replicas",
+    "output": "Routed traffic"
+  },
+  "block-document-permissions": {
+    "kind": "capability",
+    "purpose": "Filter documents by user permissions",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/blockinterfaces/document-permissions",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "User entitlements",
+    "output": "Eligible documents"
+  },
+  "b02": {
+    "kind": "building-block",
+    "purpose": "Filter documents by user permissions (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/building_blocks/1",
+    "links": [
+      [
+        "parent",
+        "block-document-permissions"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "guide": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-document-security-trim",
+    "status": "direct",
+    "files": [
+      "bootstrap/originals/azure-search-openai-demo/scripts/manageacl.py",
+      "bootstrap/originals/azure-search-openai-demo/scripts/verify_search_index_acls.py",
+      "bootstrap/originals/azure-search-openai-demo/app/backend/core/authentication.py",
+      "bootstrap/originals/azure-search-openai-demo/docs/login_and_acl.md"
+    ],
+    "input": "User entitlements",
+    "output": "Eligible documents"
+  },
+  "b03": {
+    "kind": "building-block",
+    "purpose": "Container Apps load balancing (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/building_blocks/2",
+    "links": [
+      [
+        "parent",
+        "block-aca-balance"
+      ],
+      [
+        "depends_on",
+        "src-openai-aca-lb"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "guide": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-scaling-with-azure-container-apps",
+    "status": "redirect",
+    "files": [
+      "bootstrap/originals/openai-aca-lb/src/Program.cs",
+      "bootstrap/originals/openai-aca-lb/src/RetryMiddleware.cs",
+      "bootstrap/originals/openai-aca-lb/src/YarpConfiguration.cs",
+      "bootstrap/originals/azure-search-openai-demo/scripts/load-balance-aca-setup.sh"
+    ],
+    "input": "Requests and replicas",
+    "output": "Routed traffic"
+  },
+  "block-load-test": {
+    "kind": "capability",
+    "purpose": "Exercise chat requests with Locust",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/blockinterfaces/load-test",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Users and workload",
+    "output": "Service measures"
+  },
+  "b04": {
+    "kind": "building-block",
+    "purpose": "Exercise chat requests with Locust (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/building_blocks/3",
+    "links": [
+      [
+        "parent",
+        "block-load-test"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "guide": "https://learn.microsoft.com/en-us/azure/developer/python/get-started-app-chat-app-load-test-locust",
+    "status": "direct",
+    "files": [
+      "bootstrap/originals/azure-search-openai-demo/locustfile.py"
+    ],
+    "input": "Users and workload",
+    "output": "Service measures"
+  },
+  "block-keyless": {
+    "kind": "capability",
+    "purpose": "Use the Responses API with Entra ID",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/blockinterfaces/keyless",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Identity and deployment",
+    "output": "Authenticated response"
+  },
+  "b05": {
+    "kind": "building-block",
+    "purpose": "Use the Responses API with Entra ID (Python)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/building_blocks/4",
+    "links": [
+      [
+        "parent",
+        "block-keyless"
+      ],
+      [
+        "depends_on",
+        "src-azure-openai-starter"
+      ]
+    ],
+    "guide": "https://learn.microsoft.com/en-us/azure/developer/ai/get-started-azure-openai-starter-kit?pivots=python",
+    "status": "direct",
+    "files": [
+      "bootstrap/originals/azure-openai-starter/src/python/responses_example_entra.py",
+      "bootstrap/originals/azure-openai-starter/src/python/requirements.txt",
+      "bootstrap/originals/azure-openai-starter/tests/test_python_credentials.py"
+    ],
+    "input": "Identity and deployment",
+    "output": "Authenticated response"
+  },
+  "block-apim-balance": {
+    "kind": "capability",
+    "purpose": "API Management load balancing",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/blockinterfaces/apim-balance",
+    "links": [
+      [
+        "parent",
+        "bootstrap"
+      ]
+    ],
+    "input": "Request and backend pool",
+    "output": "Gateway routing decision"
+  },
+  "b06": {
+    "kind": "building-block",
+    "purpose": "API Management load balancing (JavaScript)",
+    "revision": 1,
+    "source": "bootstrap/index.json#/building_blocks/5",
+    "links": [
+      [
+        "parent",
+        "block-apim-balance"
+      ],
+      [
+        "depends_on",
+        "src-openai-apim-lb"
+      ],
+      [
+        "depends_on",
+        "a11"
+      ]
+    ],
+    "guide": "https://learn.microsoft.com/en-us/azure/developer/javascript/ai/get-started-app-chat-scaling-with-azure-api-management",
+    "status": "redirect",
+    "files": [
+      "bootstrap/originals/openai-apim-lb/apim-policy.xml",
+      "bootstrap/originals/openai-apim-lb/infra/modules/apim/policies/api_policy.xml",
+      "bootstrap/originals/openai-apim-lb/docs/how-the-policy-works.md",
+      "bootstrap/originals/openai-apim-lb/infra/main.bicep"
+    ],
+    "input": "Request and backend pool",
+    "output": "Gateway routing decision"
+  },
+  "control": {
+    "kind": "requirement",
+    "purpose": "Maintain a stable Microsoft control across comparisons",
+    "revision": 1,
+    "source": "bootstrap/catalog.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "bootstrap"
+      ],
+      [
+        "depends_on",
+        "preserve"
+      ]
+    ]
+  },
+  "skills": {
+    "kind": "experiment",
+    "purpose": "Compare revision matching directly and through a workflow",
+    "revision": 1,
+    "source": "compatibility/skills-lab/state.json",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "reference"
+      ],
+      [
+        "depends_on",
+        "ref-microsoft-agent-framework"
+      ]
+    ]
+  },
+  "browser": {
+    "kind": "experiment",
+    "purpose": "Reconstruct a chat client independently",
+    "revision": 1,
+    "source": "compatibility/twin-01/state.json",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "control"
+      ],
+      [
+        "depends_on",
+        "isolate"
+      ]
+    ],
+    "identity": {
+      "id": "twin-01",
+      "version": 1
+    }
+  },
+  "interface": {
+    "kind": "problem",
+    "purpose": "A working client and a working server can still disagree on the wire",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ]
+  },
+  "adapter": {
+    "kind": "intervention",
+    "purpose": "Join the two interfaces without changing either original",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "interface"
+      ],
+      [
+        "depends_on",
+        "authority"
+      ]
+    ]
+  },
+  "field-intake-prompts": {
+    "kind": "field",
+    "purpose": "Bind intake/prompts",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/intake~1prompts/value",
+    "links": [
+      [
+        "parent",
+        "intake"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "intake/prompts",
+    "value": [
+      "How to search and book rentals?",
+      "What is the refund policy?",
+      "How to contact a representative?"
+    ],
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/config/global-config.js",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/config/global-config.js"
+  },
+  "field-intake-empty": {
+    "kind": "field",
+    "purpose": "Bind intake/empty",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/intake~1empty/value",
+    "links": [
+      [
+        "parent",
+        "intake"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "intake/empty",
+    "value": "skip-request",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/config/global-config.js",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-controller.ts"
+  },
+  "intake": {
+    "kind": "operation",
+    "purpose": "Collect the draft",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/intake",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-intake-prompts"
+      ],
+      [
+        "depends_on",
+        "field-intake-empty"
+      ],
+      [
+        "implements",
+        "fn-capture"
+      ]
+    ],
+    "accept": "A suggestion fills the draft.",
+    "defeat": "Blank input submits.",
+    "input": "Draft",
+    "output": "Question"
+  },
+  "field-history-priorsuffix": {
+    "kind": "field",
+    "purpose": "Bind history/priorSuffix",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/history~1priorSuffix/value",
+    "links": [
+      [
+        "parent",
+        "history"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "history/priorSuffix",
+    "value": "\n\n",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/utils/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/utils/index.ts"
+  },
+  "field-history-roles": {
+    "kind": "field",
+    "purpose": "Bind history/roles",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/history~1roles/value",
+    "links": [
+      [
+        "parent",
+        "history"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "history/roles",
+    "value": [
+      "user",
+      "assistant"
+    ],
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/utils/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/utils/index.ts"
+  },
+  "history": {
+    "kind": "operation",
+    "purpose": "Preserve conversation history",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/history",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-history-priorsuffix"
+      ],
+      [
+        "depends_on",
+        "field-history-roles"
+      ],
+      [
+        "implements",
+        "fn-history"
+      ]
+    ],
+    "accept": "Prior messages retain roles and separators.",
+    "defeat": "Context disappears.",
+    "input": "Question",
+    "output": "History"
+  },
+  "field-request-method": {
+    "kind": "field",
+    "purpose": "Bind request/method",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1method/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/method",
+    "value": "POST",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/config/global-config.js"
+  },
+  "field-request-resource": {
+    "kind": "field",
+    "purpose": "Bind request/resource",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1resource/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/resource",
+    "value": "chat",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-stream": {
+    "kind": "field",
+    "purpose": "Bind request/stream",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1stream/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/stream",
+    "value": true,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-retrieval-mode": {
+    "kind": "field",
+    "purpose": "Bind request/context/retrieval_mode",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1retrieval_mode/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/retrieval_mode",
+    "value": "hybrid",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-semantic-ranker": {
+    "kind": "field",
+    "purpose": "Bind request/context/semantic_ranker",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1semantic_ranker/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/semantic_ranker",
+    "value": true,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-semantic-captions": {
+    "kind": "field",
+    "purpose": "Bind request/context/semantic_captions",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1semantic_captions/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/semantic_captions",
+    "value": false,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-suggest-followup--d3076f17": {
+    "kind": "field",
+    "purpose": "Bind request/context/suggest_followup_questions",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1suggest_followup_questions/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/suggest_followup_questions",
+    "value": true,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-top": {
+    "kind": "field",
+    "purpose": "Bind request/context/top",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1top/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/top",
+    "value": 3,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-exclude-category": {
+    "kind": "field",
+    "purpose": "Bind request/context/exclude_category",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1exclude_category/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/exclude_category",
+    "value": "",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-prompt-template": {
+    "kind": "field",
+    "purpose": "Bind request/context/prompt_template",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1prompt_template/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/prompt_template",
+    "value": "",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-prompt-template-prefix": {
+    "kind": "field",
+    "purpose": "Bind request/context/prompt_template_prefix",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1prompt_template_prefix/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/prompt_template_prefix",
+    "value": "",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-prompt-template-suffix": {
+    "kind": "field",
+    "purpose": "Bind request/context/prompt_template_suffix",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1prompt_template_suffix/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/prompt_template_suffix",
+    "value": "",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/index.html"
+  },
+  "field-request-context-approach": {
+    "kind": "field",
+    "purpose": "Bind request/context/approach",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/request~1context~1approach/value",
+    "links": [
+      [
+        "parent",
+        "request"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "request/context/approach",
+    "value": "rrr",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/http/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/config/global-config.js"
+  },
+  "request": {
+    "kind": "operation",
+    "purpose": "Send the request",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/request",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-request-method"
+      ],
+      [
+        "depends_on",
+        "field-request-resource"
+      ],
+      [
+        "depends_on",
+        "field-request-stream"
+      ],
+      [
+        "depends_on",
+        "field-request-context-retrieval-mode"
+      ],
+      [
+        "depends_on",
+        "field-request-context-semantic-ranker"
+      ],
+      [
+        "depends_on",
+        "field-request-context-semantic-captions"
+      ],
+      [
+        "depends_on",
+        "field-request-context-suggest-followup--d3076f17"
+      ],
+      [
+        "depends_on",
+        "field-request-context-top"
+      ],
+      [
+        "depends_on",
+        "field-request-context-exclude-category"
+      ],
+      [
+        "depends_on",
+        "field-request-context-prompt-template"
+      ],
+      [
+        "depends_on",
+        "field-request-context-prompt-template-prefix"
+      ],
+      [
+        "depends_on",
+        "field-request-context-prompt-template-suffix"
+      ],
+      [
+        "depends_on",
+        "field-request-context-approach"
+      ],
+      [
+        "implements",
+        "fn-transport"
+      ]
+    ],
+    "accept": "Messages and settings agree.",
+    "defeat": "An option falls back silently.",
+    "input": "History",
+    "output": "ChatRequest"
+  },
+  "field-stream-choice": {
+    "kind": "field",
+    "purpose": "Bind stream/choice",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/stream~1choice/value",
+    "links": [
+      [
+        "parent",
+        "stream"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "stream/choice",
+    "value": 0,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts"
+  },
+  "field-stream-blockedreason": {
+    "kind": "field",
+    "purpose": "Bind stream/blockedReason",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/stream~1blockedReason/value",
+    "links": [
+      [
+        "parent",
+        "stream"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "stream/blockedReason",
+    "value": "content_filter",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts"
+  },
+  "stream": {
+    "kind": "operation",
+    "purpose": "Read answer fragments",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/stream",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-stream-choice"
+      ],
+      [
+        "depends_on",
+        "field-stream-blockedreason"
+      ],
+      [
+        "implements",
+        "fn-transport"
+      ]
+    ],
+    "accept": "Text arrives in order.",
+    "defeat": "Unknown event appears as a valid blank reply.",
+    "input": "ClientFrames",
+    "output": "Answer"
+  },
+  "field-format-list": {
+    "kind": "field",
+    "purpose": "Bind format/list",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/format~1list/value",
+    "links": [
+      [
+        "parent",
+        "format"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "format/list",
+    "value": "ordered",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts"
+  },
+  "field-format-citation": {
+    "kind": "field",
+    "purpose": "Bind format/citation",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/format~1citation/value",
+    "links": [
+      [
+        "parent",
+        "format"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "format/citation",
+    "value": "brackets",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts"
+  },
+  "field-format-questionmarkers": {
+    "kind": "field",
+    "purpose": "Bind format/questionMarkers",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/format~1questionMarkers/value",
+    "links": [
+      [
+        "parent",
+        "format"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "format/questionMarkers",
+    "value": [
+      "<<",
+      ">>"
+    ],
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/core/parser/index.ts"
+  },
+  "format": {
+    "kind": "operation",
+    "purpose": "Render steps, citations and follow-ups",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/format",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-format-list"
+      ],
+      [
+        "depends_on",
+        "field-format-citation"
+      ],
+      [
+        "depends_on",
+        "field-format-questionmarkers"
+      ],
+      [
+        "implements",
+        "fn-display"
+      ]
+    ],
+    "accept": "Follow-up becomes the next question.",
+    "defeat": "Formatting changes the next request.",
+    "input": "Answer",
+    "output": "Presentation"
+  },
+  "field-failure-messages-400": {
+    "kind": "field",
+    "purpose": "Bind failure/messages/400",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/failure~1messages~1400/value",
+    "links": [
+      [
+        "parent",
+        "failure"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "failure/messages/400",
+    "value": "Unable to generate answer for this query. Please modify your question and try again.",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-controller.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-controller.ts"
+  },
+  "field-failure-messages-default": {
+    "kind": "field",
+    "purpose": "Bind failure/messages/default",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/failure~1messages~1default/value",
+    "links": [
+      [
+        "parent",
+        "failure"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "failure/messages/default",
+    "value": "Sorry, we are having some problems. Please try again later.",
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-controller.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-controller.ts"
+  },
+  "failure": {
+    "kind": "operation",
+    "purpose": "Report failures and preserve partial text",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/failure",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-failure-messages-400"
+      ],
+      [
+        "depends_on",
+        "field-failure-messages-default"
+      ],
+      [
+        "implements",
+        "fn-display"
+      ]
+    ],
+    "accept": "Filtered text stops at the right point.",
+    "defeat": "A failure becomes an answer.",
+    "input": "Presentation",
+    "output": "Outcome"
+  },
+  "field-reset-restoreprompts": {
+    "kind": "field",
+    "purpose": "Bind reset/restorePrompts",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/reset~1restorePrompts/value",
+    "links": [
+      [
+        "parent",
+        "reset"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "reset/restorePrompts",
+    "value": true,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts"
+  },
+  "field-reset-clearthread": {
+    "kind": "field",
+    "purpose": "Bind reset/clearThread",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fields.json#/reset~1clearThread/value",
+    "links": [
+      [
+        "parent",
+        "reset"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ]
+    ],
+    "path": "reset/clearThread",
+    "value": true,
+    "origin": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts",
+    "definition": "bootstrap/originals/azure-openai-chat-frontend/src/components/chat-component.ts"
+  },
+  "reset": {
+    "kind": "operation",
+    "purpose": "Clear the active conversation",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/client/reset",
+    "links": [
+      [
+        "parent",
+        "browser"
+      ],
+      [
+        "depends_on",
+        "a12"
+      ],
+      [
+        "depends_on",
+        "field-reset-restoreprompts"
+      ],
+      [
+        "depends_on",
+        "field-reset-clearthread"
+      ],
+      [
+        "implements",
+        "fn-history"
+      ]
+    ],
+    "accept": "Next request omits old history.",
+    "defeat": "Only the display clears.",
+    "input": "Outcome",
+    "output": "Ready"
+  },
+  "field-select-method": {
+    "kind": "field",
+    "purpose": "Bind select/method",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/select/5/method",
+    "links": [
+      [
+        "parent",
+        "select"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "select/method",
+    "value": "POST",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py"
+  },
+  "field-select-from": {
+    "kind": "field",
+    "purpose": "Bind select/from",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/select/5/from",
+    "links": [
+      [
+        "parent",
+        "select"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "select/from",
+    "value": "/chat",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py"
+  },
+  "field-select-to": {
+    "kind": "field",
+    "purpose": "Bind select/to",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/select/5/to",
+    "links": [
+      [
+        "parent",
+        "select"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "select/to",
+    "value": "/chat/stream",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py"
+  },
+  "field-select-stream": {
+    "kind": "field",
+    "purpose": "Bind select/stream",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/select/5/stream",
+    "links": [
+      [
+        "parent",
+        "select"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "select/stream",
+    "value": true,
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py"
+  },
+  "select": {
+    "kind": "operation",
+    "purpose": "Select the streaming route",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/select",
+    "links": [
+      [
+        "parent",
+        "adapter"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ],
+      [
+        "depends_on",
+        "field-select-method"
+      ],
+      [
+        "depends_on",
+        "field-select-from"
+      ],
+      [
+        "depends_on",
+        "field-select-to"
+      ],
+      [
+        "depends_on",
+        "field-select-stream"
+      ],
+      [
+        "implements",
+        "fn-transport"
+      ]
+    ],
+    "accept": "Streaming reaches the correct handler.",
+    "defeat": "A successful HTTP status conceals a non-streaming reply.",
+    "input": "ChatRequest",
+    "output": "Routed"
+  },
+  "field-nest-into": {
+    "kind": "field",
+    "purpose": "Bind nest/into",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/nest/5/into",
+    "links": [
+      [
+        "parent",
+        "nest"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "nest/into",
+    "value": "overrides",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "field-nest-allow": {
+    "kind": "field",
+    "purpose": "Bind nest/allow",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/nest/5/allow",
+    "links": [
+      [
+        "parent",
+        "nest"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "nest/allow",
+    "value": [
+      "retrieval_mode",
+      "top",
+      "semantic_ranker",
+      "semantic_captions",
+      "suggest_followup_questions"
+    ],
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "field-nest-ignoredefaults": {
+    "kind": "field",
+    "purpose": "Bind nest/ignoreDefaults",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/nest/5/ignoreDefaults",
+    "links": [
+      [
+        "parent",
+        "nest"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "nest/ignoreDefaults",
+    "value": {
+      "approach": "rrr",
+      "exclude_category": "",
+      "prompt_template": "",
+      "prompt_template_prefix": "",
+      "prompt_template_suffix": ""
+    },
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "nest": {
+    "kind": "operation",
+    "purpose": "Carry retrieval options to the service",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/nest",
+    "links": [
+      [
+        "parent",
+        "adapter"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ],
+      [
+        "depends_on",
+        "field-nest-into"
+      ],
+      [
+        "depends_on",
+        "field-nest-allow"
+      ],
+      [
+        "depends_on",
+        "field-nest-ignoredefaults"
+      ],
+      [
+        "implements",
+        "fn-transport"
+      ]
+    ],
+    "accept": "Retain ordered messages and authorized settings.",
+    "defeat": "Controls are lost or the client supplies server identity.",
+    "input": "Routed",
+    "output": "PythonRequest"
+  },
+  "field-serve-contenttype": {
+    "kind": "field",
+    "purpose": "Bind serve/contentType",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/serve/5/contentType",
+    "links": [
+      [
+        "parent",
+        "serve"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "serve/contentType",
+    "value": "application/json-lines",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/app.py"
+  },
+  "serve": {
+    "kind": "operation",
+    "purpose": "Use the Python chat handler",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/serve",
+    "links": [
+      [
+        "parent",
+        "adapter"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ],
+      [
+        "depends_on",
+        "field-serve-contenttype"
+      ],
+      [
+        "implements",
+        "fn-transport"
+      ]
+    ],
+    "accept": "Actual route receives settings and emits typed records.",
+    "defeat": "A test bypasses the handler.",
+    "input": "PythonRequest",
+    "output": "PythonFrames"
+  },
+  "field-translate-context": {
+    "kind": "field",
+    "purpose": "Bind translate/context",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/translate/5/context",
+    "links": [
+      [
+        "parent",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "translate/context",
+    "value": "response.context",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "field-translate-text": {
+    "kind": "field",
+    "purpose": "Bind translate/text",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/translate/5/text",
+    "links": [
+      [
+        "parent",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "translate/text",
+    "value": "response.output_text.delta",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "field-translate-field": {
+    "kind": "field",
+    "purpose": "Bind translate/field",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/translate/5/field",
+    "links": [
+      [
+        "parent",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "translate/field",
+    "value": "delta",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "field-translate-destination": {
+    "kind": "field",
+    "purpose": "Bind translate/destination",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/translate/5/destination",
+    "links": [
+      [
+        "parent",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "translate/destination",
+    "value": [
+      "choices",
+      0,
+      "delta",
+      "content"
+    ],
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "field-translate-followups": {
+    "kind": "field",
+    "purpose": "Bind translate/followups",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/translate/5/followups",
+    "links": [
+      [
+        "parent",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ]
+    ],
+    "path": "translate/followups",
+    "value": "followup_questions",
+    "origin": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py",
+    "definition": "bootstrap/originals/azure-search-openai-demo/app/backend/approaches/chatreadretrieveread.py"
+  },
+  "translate": {
+    "kind": "operation",
+    "purpose": "Return text and withhold internal context",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/design.json#/bridge/translate",
+    "links": [
+      [
+        "parent",
+        "adapter"
+      ],
+      [
+        "depends_on",
+        "a04"
+      ],
+      [
+        "depends_on",
+        "field-translate-context"
+      ],
+      [
+        "depends_on",
+        "field-translate-text"
+      ],
+      [
+        "depends_on",
+        "field-translate-field"
+      ],
+      [
+        "depends_on",
+        "field-translate-destination"
+      ],
+      [
+        "depends_on",
+        "field-translate-followups"
+      ],
+      [
+        "implements",
+        "fn-transport"
+      ]
+    ],
+    "accept": "Only answer content reaches the client.",
+    "defeat": "Metadata crosses the boundary or unknown events disappear.",
+    "input": "PythonFrames",
+    "output": "ClientFrames"
+  },
+  "recipe-client": {
+    "kind": "assembly",
+    "purpose": "Recreate the client model",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/build.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "intake"
+      ],
+      [
+        "depends_on",
+        "history"
+      ],
+      [
+        "depends_on",
+        "request"
+      ],
+      [
+        "depends_on",
+        "stream"
+      ],
+      [
+        "depends_on",
+        "format"
+      ],
+      [
+        "depends_on",
+        "failure"
+      ],
+      [
+        "depends_on",
+        "reset"
+      ]
+    ],
+    "order": [
+      "intake",
+      "history",
+      "request",
+      "stream",
+      "format",
+      "failure",
+      "reset"
+    ],
+    "input": "Draft",
+    "output": "Ready"
+  },
+  "recipe-join": {
+    "kind": "assembly",
+    "purpose": "Translate the streaming exchange",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/build.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "select"
+      ],
+      [
+        "depends_on",
+        "nest"
+      ],
+      [
+        "depends_on",
+        "serve"
+      ],
+      [
+        "depends_on",
+        "translate"
+      ]
+    ],
+    "order": [
+      "select",
+      "nest",
+      "serve",
+      "translate"
+    ],
+    "input": "ChatRequest",
+    "output": "ClientFrames"
+  },
+  "recipe-conversation": {
+    "kind": "assembly",
+    "purpose": "Run the combined lifecycle, including recovery and reset",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/build.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "intake"
+      ],
+      [
+        "depends_on",
+        "history"
+      ],
+      [
+        "depends_on",
+        "request"
+      ],
+      [
+        "depends_on",
+        "select"
+      ],
+      [
+        "depends_on",
+        "nest"
+      ],
+      [
+        "depends_on",
+        "serve"
+      ],
+      [
+        "depends_on",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "stream"
+      ],
+      [
+        "depends_on",
+        "format"
+      ],
+      [
+        "depends_on",
+        "failure"
+      ],
+      [
+        "depends_on",
+        "reset"
+      ]
+    ],
+    "order": [
+      "intake",
+      "history",
+      "request",
+      "select",
+      "nest",
+      "serve",
+      "translate",
+      "stream",
+      "format",
+      "failure",
+      "reset"
+    ],
+    "input": "Draft",
+    "output": "Ready"
+  },
+  "test-clean": {
+    "kind": "test",
+    "purpose": "Verify all pins, source paths and selected bytes",
+    "revision": 1,
+    "source": "bootstrap/catalog.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "control"
+      ],
+      [
+        "depends_on",
+        "reference"
+      ]
+    ]
+  },
+  "test-original": {
+    "kind": "test",
+    "purpose": "Reproduce the 27 first comparison cases",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "recipe-client"
+      ]
+    ]
+  },
+  "test-raw": {
+    "kind": "test",
+    "purpose": "Detect the direct protocol mismatch",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/exercise.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "interface"
+      ],
+      [
+        "depends_on",
+        "request"
+      ],
+      [
+        "depends_on",
+        "serve"
+      ]
+    ]
+  },
+  "test-fit": {
+    "kind": "test",
+    "purpose": "Confirm the adapted conversation",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/exercise.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "recipe-join"
+      ]
+    ]
+  },
+  "test-recorded": {
+    "kind": "test",
+    "purpose": "Preserve citations and suggestions in a recorded Python response",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/fixtures/chat-followup.jsonlines",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "translate"
+      ],
+      [
+        "depends_on",
+        "format"
+      ],
+      [
+        "depends_on",
+        "stream"
+      ]
+    ]
+  },
+  "test-exchange": {
+    "kind": "test",
+    "purpose": "Return evidence to the model through typed ports",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/exchange.py",
+    "links": [
+      [
+        "parent",
+        "compatibility"
+      ],
+      [
+        "depends_on",
+        "skills"
+      ],
+      [
+        "depends_on",
+        "feedback"
+      ],
+      [
+        "depends_on",
+        "recipe-conversation"
+      ],
+      [
+        "depends_on",
+        "test-original"
+      ],
+      [
+        "depends_on",
+        "test-fit"
+      ],
+      [
+        "depends_on",
+        "test-raw"
+      ],
+      [
+        "depends_on",
+        "test-recorded"
+      ]
+    ]
+  },
+  "case-initial": {
+    "kind": "observation",
+    "purpose": "initial",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/0",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-suggestion": {
+    "kind": "observation",
+    "purpose": "suggestion",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/1",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-refund": {
+    "kind": "observation",
+    "purpose": "refund",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/2",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-follow-up": {
+    "kind": "observation",
+    "purpose": "follow-up",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/3",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-reset": {
+    "kind": "observation",
+    "purpose": "reset",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/4",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-after-reset": {
+    "kind": "observation",
+    "purpose": "after-reset",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/5",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-filtered": {
+    "kind": "observation",
+    "purpose": "filtered",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/6",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-unavailable": {
+    "kind": "observation",
+    "purpose": "unavailable",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/7",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-recovery": {
+    "kind": "observation",
+    "purpose": "recovery",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/8",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-clear": {
+    "kind": "observation",
+    "purpose": "clear",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/9",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-empty": {
+    "kind": "observation",
+    "purpose": "empty",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/10",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-restart": {
+    "kind": "observation",
+    "purpose": "restart",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/11",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-1": {
+    "kind": "observation",
+    "purpose": "repeat-1",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/12",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-2": {
+    "kind": "observation",
+    "purpose": "repeat-2",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/13",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-3": {
+    "kind": "observation",
+    "purpose": "repeat-3",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/14",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-4": {
+    "kind": "observation",
+    "purpose": "repeat-4",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/15",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-5": {
+    "kind": "observation",
+    "purpose": "repeat-5",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/16",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-6": {
+    "kind": "observation",
+    "purpose": "repeat-6",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/17",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-7": {
+    "kind": "observation",
+    "purpose": "repeat-7",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/18",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-8": {
+    "kind": "observation",
+    "purpose": "repeat-8",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/19",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-9": {
+    "kind": "observation",
+    "purpose": "repeat-9",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/20",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-10": {
+    "kind": "observation",
+    "purpose": "repeat-10",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/21",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-11": {
+    "kind": "observation",
+    "purpose": "repeat-11",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/22",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "case-repeat-12": {
+    "kind": "observation",
+    "purpose": "repeat-12",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/observations/23",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "recorded-partial": {
+    "kind": "observation",
+    "purpose": "partial",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/recorded_checks/0",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "recorded-rental": {
+    "kind": "observation",
+    "purpose": "rental",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/recorded_checks/1",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "recorded-follow-up": {
+    "kind": "observation",
+    "purpose": "follow-up",
+    "revision": 1,
+    "source": "compatibility/twin-01/results.json#/recorded_checks/2",
+    "links": [
+      [
+        "parent",
+        "test-original"
+      ],
+      [
+        "supports",
+        "test-original"
+      ]
+    ],
+    "status": "previous observation"
+  },
+  "learn-check": {
+    "kind": "observation",
+    "purpose": "Recheck the listings and current source revisions",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/learn-observation.json",
+    "links": [
+      [
+        "parent",
+        "test-clean"
+      ],
+      [
+        "depends_on",
+        "src-openai-aca-lb"
+      ],
+      [
+        "depends_on",
+        "src-azure-openai-starter"
+      ],
+      [
+        "depends_on",
+        "src-openai-apim-lb"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo-csharp"
+      ],
+      [
+        "depends_on",
+        "src-contoso-chat-csharp-prompty"
+      ],
+      [
+        "depends_on",
+        "src-summarization-openai-csharp-prompty"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo"
+      ],
+      [
+        "depends_on",
+        "src-contoso-creative-writer"
+      ],
+      [
+        "depends_on",
+        "src-contoso-chat"
+      ],
+      [
+        "depends_on",
+        "src-summarization-openai-python-promptflow"
+      ],
+      [
+        "depends_on",
+        "src-assistant-data-openai-python-promptflow"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-demo-java"
+      ],
+      [
+        "depends_on",
+        "src-agent-openai-java-banking-assistant"
+      ],
+      [
+        "depends_on",
+        "src-azure-search-openai-javascript"
+      ],
+      [
+        "depends_on",
+        "src-azure-openai-chat-frontend"
+      ],
+      [
+        "depends_on",
+        "src-serverless-chat-langchainjs"
+      ],
+      [
+        "supports",
+        "test-clean"
+      ]
+    ]
+  },
+  "observed-direct": {
+    "kind": "observation",
+    "purpose": "A successful status concealed an unusable reply",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/direct",
+    "links": [
+      [
+        "parent",
+        "test-raw"
+      ],
+      [
+        "supports",
+        "test-raw"
+      ]
+    ],
+    "status": "reopen"
+  },
+  "observed-adapted": {
+    "kind": "observation",
+    "purpose": "Three local turns preserved settings and history",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/adapted",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "keep"
+  },
+  "observed-rebuilt": {
+    "kind": "observation",
+    "purpose": "Compare the assembled model to the control",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/model_reconstruction",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "keep"
+  },
+  "observed-rich": {
+    "kind": "observation",
+    "purpose": "Protect answers with citations and follow-up questions",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/recorded",
+    "links": [
+      [
+        "parent",
+        "test-recorded"
+      ],
+      [
+        "supports",
+        "test-recorded"
+      ]
+    ],
+    "status": "held"
+  },
+  "observed-digit": {
+    "kind": "observation",
+    "purpose": "Change one character in the citation and compare the visible answer",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/recorded/counterfactual",
+    "links": [
+      [
+        "parent",
+        "test-recorded"
+      ],
+      [
+        "supports",
+        "test-recorded"
+      ]
+    ],
+    "status": "diagnostic"
+  },
+  "guard-unknown-field": {
+    "kind": "observation",
+    "purpose": "Decline unknown field",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/0",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-client-identity": {
+    "kind": "observation",
+    "purpose": "Decline client identity",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/1",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-custom-prompt": {
+    "kind": "observation",
+    "purpose": "Decline custom prompt",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/2",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-unknown-frame": {
+    "kind": "observation",
+    "purpose": "Decline unknown frame",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/3",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-numeric-delta": {
+    "kind": "observation",
+    "purpose": "Decline numeric delta",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/4",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-empty-output": {
+    "kind": "observation",
+    "purpose": "Decline empty output",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/5",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-unmapped-citations": {
+    "kind": "observation",
+    "purpose": "Decline unmapped citations",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/6",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-unmapped-suggestions": {
+    "kind": "observation",
+    "purpose": "Decline unmapped suggestions",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/7",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "guard-wrong-type": {
+    "kind": "observation",
+    "purpose": "Decline wrong type",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/results.json#/refused/8",
+    "links": [
+      [
+        "parent",
+        "test-fit"
+      ],
+      [
+        "supports",
+        "test-fit"
+      ]
+    ],
+    "status": "refused"
+  },
+  "return-case": {
+    "kind": "observation",
+    "purpose": "Return evidence and reopen only the unsupported claims",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/exchange.json#/response",
+    "links": [
+      [
+        "parent",
+        "test-exchange"
+      ],
+      [
+        "depends_on",
+        "observed-direct"
+      ],
+      [
+        "depends_on",
+        "observed-adapted"
+      ],
+      [
+        "depends_on",
+        "observed-rebuilt"
+      ],
+      [
+        "depends_on",
+        "observed-rich"
+      ],
+      [
+        "supports",
+        "test-exchange"
+      ]
+    ],
+    "status": "revise"
+  },
+  "return-stale": {
+    "kind": "observation",
+    "purpose": "Hold an answer for a different run",
+    "revision": 1,
+    "source": "compatibility/microsoft-twin/exchange.json#/challenges/stale_run",
+    "links": [
+      [
+        "parent",
+        "test-exchange"
+      ],
+      [
+        "supports",
+        "test-exchange"
+      ]
+    ],
+    "status": "held"
+  }
+}

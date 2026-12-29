@@ -1,0 +1,52 @@
+{
+  "objects": 225,
+  "relationships": 604,
+  "root_reachable": 225,
+  "kinds": {
+    "intent": 9,
+    "scope": 3,
+    "constraint": 4,
+    "capability": 20,
+    "source": 16,
+    "reference": 41,
+    "application": 13,
+    "guide": 5,
+    "building-block": 6,
+    "requirement": 1,
+    "experiment": 2,
+    "problem": 1,
+    "intervention": 1,
+    "field": 39,
+    "operation": 11,
+    "assembly": 3,
+    "test": 6,
+    "observation": 44
+  },
+  "indexed_paths": {
+    "source": 2990,
+    "reference": 90325
+  },
+  "handoff_round_trip": true,
+  "traceable_fields": 39,
+  "fresh_process_reconstruction": true,
+  "isolated_change": {
+    "object": "field-request-context-top",
+    "recheck": [
+      "recipe-client",
+      "recipe-conversation",
+      "request",
+      "test-exchange",
+      "test-fit",
+      "test-original",
+      "test-raw"
+    ],
+    "stable": [
+      "server",
+      "adapter",
+      "test-clean"
+    ]
+  },
+  "invalid_assemblies_rejected": 4,
+  "verified_pins": 16,
+  "private_index_updated": false
+}
